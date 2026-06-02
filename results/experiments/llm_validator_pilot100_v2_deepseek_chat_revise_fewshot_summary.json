@@ -1,0 +1,19 @@
+{
+  "examples": 100,
+  "accuracy": 0.76,
+  "false_acceptance_rate": 0.04,
+  "parse_failure_rate": 0.0,
+  "defer_recall": 1.0,
+  "revise_recall": 0.8,
+  "avg_latency_ms": 2047.5016999999998,
+  "total_prompt_tokens": 55483,
+  "total_completion_tokens": 5005,
+  "total_estimated_cost_rmb": 0.065493,
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "prompt_variant": "revise_fewshot",
+  "base_url": "https://api.deepseek.com",
+  "input": "data\\processed\\llm_validator_sample100_v2.csv",
+  "output": "results\\experiments\\llm_validator_pilot100_v2_deepseek_chat_revise_fewshot.csv",
+  "generated_at_utc": "2026-05-16T15:39:13.155029+00:00"
+}

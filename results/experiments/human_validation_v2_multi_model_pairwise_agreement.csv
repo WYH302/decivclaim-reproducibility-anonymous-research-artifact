@@ -1,0 +1,7 @@
+model_a,model_b,common_cases,agreement,disagreements
+anthropic:claude-sonnet-4-5-20250929-thinking,deepseek:deepseek-chat,100,0.74,26
+anthropic:claude-sonnet-4-5-20250929-thinking,openai:gemini-3.1-flash-lite-preview,100,0.81,19
+anthropic:claude-sonnet-4-5-20250929-thinking,responses:gpt-5.5,100,0.83,17
+deepseek:deepseek-chat,openai:gemini-3.1-flash-lite-preview,100,0.8,20
+deepseek:deepseek-chat,responses:gpt-5.5,100,0.85,15
+openai:gemini-3.1-flash-lite-preview,responses:gpt-5.5,100,0.84,16

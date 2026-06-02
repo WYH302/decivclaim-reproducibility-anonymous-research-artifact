@@ -1,0 +1,7 @@
+variant,removed_component,accuracy,false_acceptance_rate,performance_drop
+Full De-Civ Lite,None,0.7337,0.0925,0.0000
+No slashing,slashing,0.7185,0.0943,0.0152
+No reputation,reputation,0.6985,0.1018,0.0352
+No validator diversity,validator diversity,0.6646,0.1063,0.0691
+No AI-human weighting,AI-human weighting,0.6384,0.1139,0.0953
+No revision/rollback rule,revision/rollback rule,0.7076,0.1075,0.0261

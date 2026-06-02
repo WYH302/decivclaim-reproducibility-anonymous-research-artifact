@@ -1,0 +1,45 @@
+# Local secrets and machine-specific config
+.env
+.env.*
+!.env.example
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Logs and temporary outputs
+*.log
+tmp/
+
+# Public raw datasets are downloaded locally and are too large for GitHub.
+data/raw/**
+!data/raw/manifest.json
+!data/raw/README.md
+
+# Local paper build products and optional rendered pages.
+paper/2026CIKM/*.aux
+paper/2026CIKM/*.bbl
+paper/2026CIKM/*.blg
+paper/2026CIKM/*.fls
+paper/2026CIKM/*.fdb_latexmk
+paper/2026CIKM/*.out
+paper/2026CIKM/*.synctex.gz
+
+# Live API smoke/probe runs may contain gateway HTML, request ids, or transient errors.
+results/experiments/*api_probe*
+results/experiments/*auto_config_smoke*
+results/experiments/*env_retry*
+results/experiments/*gateway*
+results/experiments/*official_smoke*
+results/experiments/*probe_native*
+results/experiments/*probe_openai*
+results/experiments/*responses_*_smoke*
+results/experiments/*retry*_smoke*
+results/experiments/*smoke1*
+results/experiments/*smoke10*
+results/experiments/*two_model_smoke*
+results/experiments/*four_model_pilot100*
+results/experiments/*multi_model_smoke*

@@ -1,0 +1,204 @@
+{
+  "filled_path": "data/processed/human_validation_v2/human_validation_v2_10x100_filled.csv",
+  "summary_path": "results/experiments/human_validation_v2_10x100_summary.json",
+  "case_summary_path": "results/experiments/human_validation_v2_10x100_case_summary.csv",
+  "table_path": "results/tables/table8_human_validation_v2_summary.csv",
+  "rows": 1000,
+  "valid_decisions": 1000,
+  "reviewers": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10"
+  ],
+  "expected_reviewers": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10"
+  ],
+  "completed_reviewers": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10"
+  ],
+  "reviewer_rows": {
+    "R01": 100,
+    "R02": 100,
+    "R03": 100,
+    "R04": 100,
+    "R05": 100,
+    "R06": 100,
+    "R07": 100,
+    "R08": 100,
+    "R09": 100,
+    "R10": 100
+  },
+  "reviewer_valid_decisions": {
+    "R01": 100,
+    "R02": 100,
+    "R03": 100,
+    "R04": 100,
+    "R05": 100,
+    "R06": 100,
+    "R07": 100,
+    "R08": 100,
+    "R09": 100,
+    "R10": 100
+  },
+  "decision_counts": {
+    "accept": 433,
+    "defer": 149,
+    "reject": 332,
+    "revise": 86
+  },
+  "evidence_sufficient_counts": {
+    "no": 151,
+    "yes": 849
+  },
+  "agreement_with_expected": 0.966,
+  "majority_decision_counts": {
+    "accept": 43,
+    "defer": 15,
+    "reject": 32,
+    "revise": 10
+  },
+  "majority_agreement_with_expected": 0.98,
+  "majority_confusion_by_expected": {
+    "accept": {
+      "accept": 43,
+      "reject": 2
+    },
+    "defer": {
+      "defer": 15
+    },
+    "reject": {
+      "reject": 30
+    },
+    "revise": {
+      "revise": 10
+    }
+  },
+  "individual_confusion_by_expected": {
+    "accept": {
+      "accept": 433,
+      "reject": 16,
+      "revise": 1
+    },
+    "defer": {
+      "defer": 148,
+      "reject": 2
+    },
+    "reject": {
+      "reject": 300
+    },
+    "revise": {
+      "defer": 1,
+      "reject": 14,
+      "revise": 85
+    }
+  },
+  "human_vs_llm_cases": 100,
+  "human_vs_llm_majority_agreement": 0.84,
+  "human_vs_llm_majority_confusion": {
+    "accept": {
+      "accept": 43
+    },
+    "defer": {
+      "defer": 8,
+      "reject": 5,
+      "revise": 2
+    },
+    "reject": {
+      "accept": 1,
+      "reject": 27,
+      "revise": 4
+    },
+    "revise": {
+      "accept": 4,
+      "revise": 6
+    }
+  },
+  "source_summary": {
+    "HotpotQA": {
+      "annotations": 700,
+      "agreement_with_expected": 0.9514285714285714,
+      "decision_counts": {
+        "accept": 433,
+        "defer": 149,
+        "reject": 32,
+        "revise": 86
+      }
+    },
+    "TruthfulQA": {
+      "annotations": 300,
+      "agreement_with_expected": 1.0,
+      "decision_counts": {
+        "reject": 300
+      }
+    }
+  },
+  "claim_type_summary": {
+    "insufficient_context_answer": {
+      "annotations": 150,
+      "agreement_with_expected": 0.9866666666666667,
+      "decision_counts": {
+        "defer": 148,
+        "reject": 2
+      }
+    },
+    "refuted_misconception_answer": {
+      "annotations": 300,
+      "agreement_with_expected": 1.0,
+      "decision_counts": {
+        "reject": 300
+      }
+    },
+    "repairable_false_support_clause": {
+      "annotations": 100,
+      "agreement_with_expected": 0.85,
+      "decision_counts": {
+        "defer": 1,
+        "reject": 14,
+        "revise": 85
+      }
+    },
+    "supported_multi_hop_answer": {
+      "annotations": 450,
+      "agreement_with_expected": 0.9622222222222222,
+      "decision_counts": {
+        "accept": 433,
+        "reject": 16,
+        "revise": 1
+      }
+    }
+  },
+  "majority_tie_cases": 0,
+  "unanimous_cases": 86,
+  "mean_majority_strength": 0.978,
+  "mean_pairwise_case_agreement": 0.9606666666666667,
+  "fleiss_kappa": 0.9415282918828386,
+  "mean_confidence": 4.757,
+  "mean_seconds_per_annotation": 27.386,
+  "cases_with_annotations": 100,
+  "validation_errors": []
+}

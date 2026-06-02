@@ -1,0 +1,5 @@
+provider,model,examples,accuracy,human_majority_agreement,false_acceptance_rate,parse_failure_rate,defer_recall,revise_recall,avg_latency_ms,prompt_tokens,completion_tokens,estimated_cost_rmb
+deepseek,deepseek-chat,100,0.8400,0.8300,0.0727,0.0000,0.4667,0.6000,2424.85,49725,7036,0.063797
+openai,gemini-3.1-flash-lite-preview,100,0.8400,0.8400,0.0000,0.0000,0.4667,0.8000,2652.76,49623,6224,0.000000
+anthropic,claude-sonnet-4-5-20250929-thinking,100,0.8400,0.8600,0.0000,0.0000,0.8667,0.8000,10373.83,5590,44465,0.000000
+responses,gpt-5.5,100,0.9800,0.9600,0.0000,0.0000,0.9333,1.0000,5434.77,68225,13430,0.000000

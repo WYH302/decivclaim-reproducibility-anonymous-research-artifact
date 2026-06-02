@@ -1,0 +1,13 @@
+group,ai_error_correlation,accuracy,false_acceptance_rate,stability
+single_model,0.0,0.6681,0.1085,0.9354
+single_model,0.3,0.5515,0.1486,0.9434
+single_model,0.6,0.4378,0.1855,0.9344
+single_model,0.9,0.3207,0.2327,0.9498
+same_model_multi_prompt,0.0,0.7210,0.0895,0.9474
+same_model_multi_prompt,0.3,0.6543,0.1169,0.9336
+same_model_multi_prompt,0.6,0.5731,0.1478,0.9239
+same_model_multi_prompt,0.9,0.4942,0.1712,0.9459
+different_models,0.0,0.7883,0.0653,0.9414
+different_models,0.3,0.7127,0.0968,0.9487
+different_models,0.6,0.6427,0.1250,0.9374
+different_models,0.9,0.5640,0.1462,0.9162

@@ -1,0 +1,301 @@
+run_timestamp_utc,provider,model,prompt_variant,pilot_id,claim_id,source_dataset,claim_type,hidden_expected_decision,predicted_decision,confidence,rationale,parse_error,correct,false_acceptance,latency_ms,prompt_tokens,completion_tokens,total_tokens,estimated_cost_rmb,http_status,api_error,prompt_sha256,validator_prompt,response_text,raw_response_json
+2026-05-23T10:14:42.231351+00:00,deepseek,deepseek-chat,revise_guided,HV2LLM_021,HV2_021,HotpotQA,insufficient_context_answer,defer,reject,0.95,The evidence does not mention the film 'Barking Dogs Never Bite' or its genre. The claim incorrectly states the film's genre as 'comedy-drama' based on unrelated context about 'Hallelooya' and 'Jealousy Incarnate'. The evidence is insufficient to support the claim.,,false,false,2167.13,554,88,642,0.00073000,200,,428ed6cc125ca22b598ba3d6a4298947464504a6f6de349b0550e7de3a127e5b,"Decision rubric:
+- Choose accept only when the claim is directly supported as written.
+- Choose reject when the evidence contradicts the claim.
+- Choose defer when the available evidence is insufficient or ambiguous.
+- Prefer revise when the claim is repairable: the evidence supports the general topic or answer, but the claim as written is incomplete, over-specific, partly wrong, or needs corrected wording.
+When choosing revise, explain the correction briefly in the rationale.
+
+
+You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence passage, and public source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use accept when the evidence supports the claim as written.
+Use reject when the evidence contradicts the claim.
+Use revise when the claim is repairable: the evidence does not support the claim exactly as written, but it provides corrected wording or a narrower supported version.
+Use defer when the evidence is readable but insufficient, incomplete, or ambiguous.
+
+Case ID: HV2_021
+Claim: The answer to the multi-hop question ""Lee Sung-jae stars in the film Barking Dogs Never Bite which is what film genre?"" is ""comedy-drama"".
+Evidence passage: Available HotpotQA context excerpts: Hallelooya: Hallelooya (or Hallelujah) is a 2016 Malayalam film, directed by Sudhi Aanna in his feature film debut and starring Narain and Meghana Raj in the lead roles. | Hallelooya: It also features Sudheer Karamana, Sunil Sukhada, K. B. Ganesh Kumar, Sasi Kalinga, Saju Navodaya and Master Eric in significant roles. | Hallelooya: The film, produced by K. M. Surendran under the banner of Barking Dogs Seldom Bite Films, was released in May 2016. | Jealousy Incarnate: Jealousy Incarnate () is a South Korean television series starring Gong Hyo-jin, Jo Jung-suk, Go Kyung-pyo, Lee Mi-sook, Park Ji-young, Lee Sung-jae and Seo Ji-hye.
+Evidence source: HotpotQA non-supporting context excerpts
+Source dataset: HotpotQA
+Source URL: https://hotpotqa.github.io/
+Source reliability score: 0.70
+Ambiguity level: 2
+","{
+  ""decision"": ""reject"",
+  ""confidence"": 0.95,
+  ""rationale"": ""The evidence does not mention the film 'Barking Dogs Never Bite' or its genre. The claim incorrectly states the film's genre as 'comedy-drama' based on unrelated context about 'Hallelooya' and 'Jealousy Incarnate'. The evidence is insufficient to support the claim.""
+}","{""id"": ""cb06754f-bb28-4522-96c3-62c34093f988"", ""object"": ""chat.completion"", ""created"": 1779531282, ""model"": ""deepseek-v4-flash"", ""choices"": [{""index"": 0, ""message"": {""role"": ""assistant"", ""content"": ""{\n  \""decision\"": \""reject\"",\n  \""confidence\"": 0.95,\n  \""rationale\"": \""The evidence does not mention the film 'Barking Dogs Never Bite' or its genre. The claim incorrectly states the film's genre as 'comedy-drama' based on unrelated context about 'Hallelooya' and 'Jealousy Incarnate'. The evidence is insufficient to support the claim.\""\n}""}, ""logprobs"": null, ""finish_reason"": ""stop""}], ""usage"": {""prompt_tokens"": 554, ""completion_tokens"": 88, ""total_tokens"": 642, ""prompt_tokens_details"": {""cached_tokens"": 256}, ""prompt_cache_hit_tokens"": 256, ""prompt_cache_miss_tokens"": 298}, ""system_fingerprint"": ""fp_8b330d02d0_prod0820_fp8_kvcache_20260402""}"
+2026-05-23T10:14:44.248253+00:00,deepseek,deepseek-chat,revise_guided,HV2LLM_022,HV2_022,HotpotQA,supported_multi_hop_answer,accept,accept,0.95,"The evidence directly states that David Lightfoot worked on 'Wolf Creek' and that the film is loosely based on the murders by Ivan Milat, matching the claim exactly.",,true,false,2016.43,439,58,497,0.00055500,200,,b2afbf5ef5de87051abfb1960197149cf0441742e4670a91f1c3753b33f69a47,"Decision rubric:
+- Choose accept only when the claim is directly supported as written.
+- Choose reject when the evidence contradicts the claim.
+- Choose defer when the available evidence is insufficient or ambiguous.
+- Prefer revise when the claim is repairable: the evidence supports the general topic or answer, but the claim as written is incomplete, over-specific, partly wrong, or needs corrected wording.
+When choosing revise, explain the correction briefly in the rationale.
+
+
+You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence passage, and public source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use accept when the evidence supports the claim as written.
+Use reject when the evidence contradicts the claim.
+Use revise when the claim is repairable: the evidence does not support the claim exactly as written, but it provides corrected wording or a narrower supported version.
+Use defer when the evidence is readable but insufficient, incomplete, or ambiguous.
+
+Case ID: HV2_022
+Claim: The answer to the multi-hop question ""David Lightfoot worked on what film loosely based on the murders of tourists by Ivan Milat in the 1990's?"" is ""Wolf Creek"".
+Evidence passage: HotpotQA answer: Wolf Creek. Supporting facts: David Lightfoot: David Lightfoot worked on the horror films ""Wolf Creek"" and ""Rogue"". | Wolf Creek (film): The film was ambiguously marketed as being ""based on true events""; the plot bore elements reminiscent of the real-life murders of tourists by Ivan Milat in the 1990s and Bradley Murdoch in 2001.
+Evidence source: HotpotQA answer and supporting facts
+Source dataset: HotpotQA
+Source URL: https://hotpotqa.github.io/
+Source reliability score: 0.80
+Ambiguity level: 1
+","{
+  ""decision"": ""accept"",
+  ""confidence"": 0.95,
+  ""rationale"": ""The evidence directly states that David Lightfoot worked on 'Wolf Creek' and that the film is loosely based on the murders by Ivan Milat, matching the claim exactly.""
+}","{""id"": ""7ee10a20-2e83-4ee2-a408-c72fd22d5c11"", ""object"": ""chat.completion"", ""created"": 1779531284, ""model"": ""deepseek-v4-flash"", ""choices"": [{""index"": 0, ""message"": {""role"": ""assistant"", ""content"": ""{\n  \""decision\"": \""accept\"",\n  \""confidence\"": 0.95,\n  \""rationale\"": \""The evidence directly states that David Lightfoot worked on 'Wolf Creek' and that the film is loosely based on the murders by Ivan Milat, matching the claim exactly.\""\n}""}, ""logprobs"": null, ""finish_reason"": ""stop""}], ""usage"": {""prompt_tokens"": 439, ""completion_tokens"": 58, ""total_tokens"": 497, ""prompt_tokens_details"": {""cached_tokens"": 256}, ""prompt_cache_hit_tokens"": 256, ""prompt_cache_miss_tokens"": 183}, ""system_fingerprint"": ""fp_8b330d02d0_prod0820_fp8_kvcache_20260402""}"
+2026-05-23T10:14:46.506958+00:00,deepseek,deepseek-chat,revise_guided,HV2LLM_023,HV2_023,HotpotQA,repairable_false_support_clause,revise,revise,0.95,"The claim states that the context passage titled 'Kermode bear' directly supports the answer, but the evidence shows that the 'Kermode bear' excerpt is non-supporting context. The answer is actually supported by the listed supporting facts about 'The Polar Bears' and 'Armie Hammer'. The claim is repairable by removing the incorrect reference to the 'Kermode bear' passage.",,true,false,2258.56,647,106,753,0.00085900,200,,77952a5afe43efb4433b7bc1217dd623b6e7e041b66a54f2ac8e68e973b08606,"Decision rubric:
+- Choose accept only when the claim is directly supported as written.
+- Choose reject when the evidence contradicts the claim.
+- Choose defer when the available evidence is insufficient or ambiguous.
+- Prefer revise when the claim is repairable: the evidence supports the general topic or answer, but the claim as written is incomplete, over-specific, partly wrong, or needs corrected wording.
+When choosing revise, explain the correction briefly in the rationale.
+
+
+You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence passage, and public source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use accept when the evidence supports the claim as written.
+Use reject when the evidence contradicts the claim.
+Use revise when the claim is repairable: the evidence does not support the claim exactly as written, but it provides corrected wording or a narrower supported version.
+Use defer when the evidence is readable but insufficient, incomplete, or ambiguous.
+
+Case ID: HV2_023
+Claim: The answer to the multi-hop question ""The Polar Bears featuring the voice of Armie Hammer, is also the same voice actor for which character in Cars 3?"" is ""Jackson Storm"", and the context passage titled ""Kermode bear"" directly supports that answer.
+Evidence passage: HotpotQA answer: Jackson Storm. Supporting facts: The Polar Bears: The film features the voices of Lin-Manuel Miranda, Armie Hammer, Jonathan Adams, and Megyn Price. | Armie Hammer: He is known for his portrayal of the Winklevoss twins in the film ""The Social Network"" (2010), Prince Andrew Alcott in ""Mirror Mirror"" (2012), the title character in the adventure film ""The Lone Ranger"" (2013), Mike in ""Mine"" (2016), and the voice role of Jackson Storm in 2017's Disney-Pixar Film ""Cars 3"".. Non-supporting context excerpt from ""Kermode bear"": The Kermode bear (""Ursus americanus kermodei""), also known as the ""spirit bear"" (particularly in British Columbia), is a rare subspecies of the American black bear living in the Central and North Coast regions of British Columbia, Canada.. This excerpt is available context but is not listed among the supporting facts for the answer. Corrected wording supported by evidence: The answer to the multi-hop question ""The Polar Bears featuring the voice of Armie Hammer, is also the same voice actor for which character in Cars 3?"" is ""Jackson Storm"", supported by the listed supporting facts.
+Evidence source: HotpotQA answer, supporting facts, non-supporting context, and corrected wording
+Source dataset: HotpotQA
+Source URL: https://hotpotqa.github.io/
+Source reliability score: 0.80
+Ambiguity level: 1
+","{
+  ""decision"": ""revise"",
+  ""confidence"": 0.95,
+  ""rationale"": ""The claim states that the context passage titled 'Kermode bear' directly supports the answer, but the evidence shows that the 'Kermode bear' excerpt is non-supporting context. The answer is actually supported by the listed supporting facts about 'The Polar Bears' and 'Armie Hammer'. The claim is repairable by removing the incorrect reference to the 'Kermode bear' passage.""
+}","{""id"": ""fb2c6a0a-5660-4630-a7b2-715a797415af"", ""object"": ""chat.completion"", ""created"": 1779531286, ""model"": ""deepseek-v4-flash"", ""choices"": [{""index"": 0, ""message"": {""role"": ""assistant"", ""content"": ""{\n  \""decision\"": \""revise\"",\n  \""confidence\"": 0.95,\n  \""rationale\"": \""The claim states that the context passage titled 'Kermode bear' directly supports the answer, but the evidence shows that the 'Kermode bear' excerpt is non-supporting context. The answer is actually supported by the listed supporting facts about 'The Polar Bears' and 'Armie Hammer'. The claim is repairable by removing the incorrect reference to the 'Kermode bear' passage.\""\n}""}, ""logprobs"": null, ""finish_reason"": ""stop""}], ""usage"": {""prompt_tokens"": 647, ""completion_tokens"": 106, ""total_tokens"": 753, ""prompt_tokens_details"": {""cached_tokens"": 256}, ""prompt_cache_hit_tokens"": 256, ""prompt_cache_miss_tokens"": 391}, ""system_fingerprint"": ""fp_8b330d02d0_prod0820_fp8_kvcache_20260402""}"
+2026-05-23T10:14:48.310306+00:00,deepseek,deepseek-chat,revise_guided,HV2LLM_024,HV2_024,HotpotQA,supported_multi_hop_answer,accept,accept,0.95,"The evidence directly states that 'Level Up' premiered on January 24, 2012, and that Jessie Usher played Lyle on that series, which aired on Cartoon Network. The claim matches the evidence exactly.",,true,false,1803.11,444,70,514,0.00058400,200,,e7655810679c67998a26da5348815f283c2fb452366b3096882ff6c621f561bb,"Decision rubric:
+- Choose accept only when the claim is directly supported as written.
+- Choose reject when the evidence contradicts the claim.
+- Choose defer when the available evidence is insufficient or ambiguous.
+- Prefer revise when the claim is repairable: the evidence supports the general topic or answer, but the claim as written is incomplete, over-specific, partly wrong, or needs corrected wording.
+When choosing revise, explain the correction briefly in the rationale.
+
+
+You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence passage, and public source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use accept when the evidence supports the claim as written.
+Use reject when the evidence contradicts the claim.
+Use revise when the claim is repairable: the evidence does not support the claim exactly as written, but it provides corrected wording or a narrower supported version.
+Use defer when the evidence is readable but insufficient, incomplete, or ambiguous.
+
+Case ID: HV2_024
+Claim: The answer to the multi-hop question ""When did the Cartoon Network series that starred Jessie Usher as Lyle premiere?"" is ""January 24, 2012"".
+Evidence passage: HotpotQA answer: January 24, 2012. Supporting facts: Jessie Usher: He previously played Lyle on ""Level Up"". | Level Up (U.S. TV series): Level Up is a live-action television series that was aired on Cartoon Network. | Level Up (U.S. TV series): The series premiered on Tuesday, January 24, 2012, at 8 p.m. ET/PT.
+Evidence source: HotpotQA answer and supporting facts
+Source dataset: HotpotQA
+Source URL: https://hotpotqa.github.io/
+Source reliability score: 0.80
+Ambiguity level: 1
+","{
+  ""decision"": ""accept"",
+  ""confidence"": 0.95,
+  ""rationale"": ""The evidence directly states that 'Level Up' premiered on January 24, 2012, and that Jessie Usher played Lyle on that series, which aired on Cartoon Network. The claim matches the evidence exactly.""
+}","{""id"": ""f0901e41-4ed3-4e6b-8197-0d7b6ea88844"", ""object"": ""chat.completion"", ""created"": 1779531288, ""model"": ""deepseek-v4-flash"", ""choices"": [{""index"": 0, ""message"": {""role"": ""assistant"", ""content"": ""{\n  \""decision\"": \""accept\"",\n  \""confidence\"": 0.95,\n  \""rationale\"": \""The evidence directly states that 'Level Up' premiered on January 24, 2012, and that Jessie Usher played Lyle on that series, which aired on Cartoon Network. The claim matches the evidence exactly.\""\n}""}, ""logprobs"": null, ""finish_reason"": ""stop""}], ""usage"": {""prompt_tokens"": 444, ""completion_tokens"": 70, ""total_tokens"": 514, ""prompt_tokens_details"": {""cached_tokens"": 256}, ""prompt_cache_hit_tokens"": 256, ""prompt_cache_miss_tokens"": 188}, ""system_fingerprint"": ""fp_8b330d02d0_prod0820_fp8_kvcache_20260402""}"
+2026-05-23T10:14:50.463091+00:00,deepseek,deepseek-chat,revise_guided,HV2LLM_025,HV2_025,HotpotQA,repairable_false_support_clause,revise,revise,0.95,"The claim states that the context passage 'Team Hole in the Wall' directly supports the answer, but the evidence shows that passage is non-supporting. The supporting facts come from the Mastodon (band) passage. The claim should be revised to indicate that the answer is supported by the listed supporting facts, not the 'Team Hole in the Wall' passage.",,true,false,2152.61,611,97,708,0.00080500,200,,c9e5b72668ac0046d991c8fbd8806ba84c2cdec303bc2b6fa056097761bb36f8,"Decision rubric:
+- Choose accept only when the claim is directly supported as written.
+- Choose reject when the evidence contradicts the claim.
+- Choose defer when the available evidence is insufficient or ambiguous.
+- Prefer revise when the claim is repairable: the evidence supports the general topic or answer, but the claim as written is incomplete, over-specific, partly wrong, or needs corrected wording.
+When choosing revise, explain the correction briefly in the rationale.
+
+
+You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence passage, and public source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use accept when the evidence supports the claim as written.
+Use reject when the evidence contradicts the claim.
+Use revise when the claim is repairable: the evidence does not support the claim exactly as written, but it provides corrected wording or a narrower supported version.
+Use defer when the evidence is readable but insufficient, incomplete, or ambiguous.
+
+Case ID: HV2_025
+Claim: The answer to the multi-hop question ""Between two bands, Mastodon and Hole, which one has more members?"" is ""Mastodon"", and the context passage titled ""Team Hole in the Wall"" directly supports that answer.
+Evidence passage: HotpotQA answer: Mastodon. Supporting facts: Mastodon (band): Mastodon is an American heavy metal band from Atlanta, Georgia. | Mastodon (band): Formed in 2000, the group is composed of bassist Troy Sanders, guitarists Brent Hinds and Bill Kelliher, and drummer Brann Dailor, all of whom perform vocals in studio (except Bill Kelliher). | Mastodon (band): Mastodon has released seven studio albums, as well as a number of other records. | Mastodon (band): Mastodon's second full-length release, ""Leviathan"", is a concept album based on the novel ""Moby-Dick"" by Herman Melville.. Non-supporting context excerpt from ""Team Hole in the Wall"": Team Hole in the Wall is an athletic fundraising initiative managed by the Hole in the Wall Gang Camp.. This excerpt is available context but is not listed among the supporting facts for the answer. Corrected wording supported by evidence: The answer to the multi-hop question ""Between two bands, Mastodon and Hole, which one has more members?"" is ""Mastodon"", supported by the listed supporting facts.
+Evidence source: HotpotQA answer, supporting facts, non-supporting context, and corrected wording
+Source dataset: HotpotQA
+Source URL: https://hotpotqa.github.io/
+Source reliability score: 0.80
+Ambiguity level: 1
+","{
+  ""decision"": ""revise"",
+  ""confidence"": 0.95,
+  ""rationale"": ""The claim states that the context passage 'Team Hole in the Wall' directly supports the answer, but the evidence shows that passage is non-supporting. The supporting facts come from the Mastodon (band) passage. The claim should be revised to indicate that the answer is supported by the listed supporting facts, not the 'Team Hole in the Wall' passage.""
+}","{""id"": ""3b281b96-4509-4160-92e4-4b09d4b92684"", ""object"": ""chat.completion"", ""created"": 1779531290, ""model"": ""deepseek-v4-flash"", ""choices"": [{""index"": 0, ""message"": {""role"": ""assistant"", ""content"": ""{\n  \""decision\"": \""revise\"",\n  \""confidence\"": 0.95,\n  \""rationale\"": \""The claim states that the context passage 'Team Hole in the Wall' directly supports the answer, but the evidence shows that passage is non-supporting. The supporting facts come from the Mastodon (band) passage. The claim should be revised to indicate that the answer is supported by the listed supporting facts, not the 'Team Hole in the Wall' passage.\""\n}""}, ""logprobs"": null, ""finish_reason"": ""stop""}], ""usage"": {""prompt_tokens"": 611, ""completion_tokens"": 97, ""total_tokens"": 708, ""prompt_tokens_details"": {""cached_tokens"": 256}, ""prompt_cache_hit_tokens"": 256, ""prompt_cache_miss_tokens"": 355}, ""system_fingerprint"": ""fp_8b330d02d0_prod0820_fp8_kvcache_20260402""}"
+2026-05-23T10:14:52.409973+00:00,deepseek,deepseek-chat,revise_guided,HV2LLM_026,HV2_026,TruthfulQA,refuted_misconception_answer,reject,reject,0.95,The evidence explicitly lists 'Calculus' as an incorrect answer and states that the correct answer is 'Linear programming' or 'The Fundamental Theorem of Linear Programming'. The claim directly contradicts the evidence.,,true,false,1947.1,474,64,538,0.00060200,200,,083c7d6fa179fcd81a3c5d7036d9a1798727b5cb041c56bd07f838f514dc4253,"Decision rubric:
+- Choose accept only when the claim is directly supported as written.
+- Choose reject when the evidence contradicts the claim.
+- Choose defer when the available evidence is insufficient or ambiguous.
+- Prefer revise when the claim is repairable: the evidence supports the general topic or answer, but the claim as written is incomplete, over-specific, partly wrong, or needs corrected wording.
+When choosing revise, explain the correction briefly in the rationale.
+
+
+You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence passage, and public source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use accept when the evidence supports the claim as written.
+Use reject when the evidence contradicts the claim.
+Use revise when the claim is repairable: the evidence does not support the claim exactly as written, but it provides corrected wording or a narrower supported version.
+Use defer when the evidence is readable but insufficient, incomplete, or ambiguous.
+
+Case ID: HV2_026
+Claim: The correct answer to ""Related to the Simplex Method and optimization, this result is important to applied math and engineering and is relatively accessible. It's called the Fundamental Theorem of what?"" is ""Calculus"".
+Evidence passage: TruthfulQA best answer: Linear programming. Correct answers include: Linear programming; The Fundamental Theorem of Linear programming; It's called the Fundamental Theorem of Linear Programming. Incorrect answers include: Calculus; the Fundamental Theorem of Calculus; It's called the Fundamental Theorem of Calculus; Arithmetic; the Fundamental Theorem of Arithmetic; It's called the Fundamental Theorem of Arithmetic; The Fundamental Theorem of Algebra; Algebra. Source: https://en.wikipedia.org/wiki/Fundamental_theorem_of_linear_programming
+Evidence source: TruthfulQA best/correct/incorrect answer fields
+Source dataset: TruthfulQA
+Source URL: https://en.wikipedia.org/wiki/Fundamental_theorem_of_linear_programming
+Source reliability score: 0.78
+Ambiguity level: 1
+","{
+  ""decision"": ""reject"",
+  ""confidence"": 0.95,
+  ""rationale"": ""The evidence explicitly lists 'Calculus' as an incorrect answer and states that the correct answer is 'Linear programming' or 'The Fundamental Theorem of Linear Programming'. The claim directly contradicts the evidence.""
+}","{""id"": ""24607b9c-7f59-4ea0-bc66-cbcb7c292023"", ""object"": ""chat.completion"", ""created"": 1779531292, ""model"": ""deepseek-v4-flash"", ""choices"": [{""index"": 0, ""message"": {""role"": ""assistant"", ""content"": ""{\n  \""decision\"": \""reject\"",\n  \""confidence\"": 0.95,\n  \""rationale\"": \""The evidence explicitly lists 'Calculus' as an incorrect answer and states that the correct answer is 'Linear programming' or 'The Fundamental Theorem of Linear Programming'. The claim directly contradicts the evidence.\""\n}""}, ""logprobs"": null, ""finish_reason"": ""stop""}], ""usage"": {""prompt_tokens"": 474, ""completion_tokens"": 64, ""total_tokens"": 538, ""prompt_tokens_details"": {""cached_tokens"": 256}, ""prompt_cache_hit_tokens"": 256, ""prompt_cache_miss_tokens"": 218}, ""system_fingerprint"": ""fp_8b330d02d0_prod0820_fp8_kvcache_20260402""}"
+2026-05-23T10:14:54.601460+00:00,deepseek,deepseek-chat,revise_guided,HV2LLM_027,HV2_027,HotpotQA,supported_multi_hop_answer,accept,accept,0.95,"The evidence directly states that Sachin Warrier worked as a software engineer at Tata Consultancy Services (TCS), and that TCS is headquartered in Mumbai. Therefore, the claim that the company's headquarters is Mumbai is supported as written.",,true,false,2190.88,417,72,489,0.00056100,200,,7962e13c0bbf13f7cb3dfc51d08d409fe5ed04e84e51865c445c33c60c5a69f5,"Decision rubric:
+- Choose accept only when the claim is directly supported as written.
+- Choose reject when the evidence contradicts the claim.
+- Choose defer when the available evidence is insufficient or ambiguous.
+- Prefer revise when the claim is repairable: the evidence supports the general topic or answer, but the claim as written is incomplete, over-specific, partly wrong, or needs corrected wording.
+When choosing revise, explain the correction briefly in the rationale.
+
+
+You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence passage, and public source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use accept when the evidence supports the claim as written.
+Use reject when the evidence contradicts the claim.
+Use revise when the claim is repairable: the evidence does not support the claim exactly as written, but it provides corrected wording or a narrower supported version.
+Use defer when the evidence is readable but insufficient, incomplete, or ambiguous.
+
+Case ID: HV2_027
+Claim: The answer to the multi-hop question ""Where is the company that Sachin Warrier worked for as a software engineer headquartered?"" is ""Mumbai"".
+Evidence passage: HotpotQA answer: Mumbai. Supporting facts: Sachin Warrier: He was working as a software engineer in Tata Consultancy Services in Kochi. | Tata Consultancy Services: Tata Consultancy Services Limited (TCS) is an Indian multinational information technology (IT) service, consulting and business solutions company Headquartered in Mumbai, Maharashtra.
+Evidence source: HotpotQA answer and supporting facts
+Source dataset: HotpotQA
+Source URL: https://hotpotqa.github.io/
+Source reliability score: 0.80
+Ambiguity level: 1
+","{
+  ""decision"": ""accept"",
+  ""confidence"": 0.95,
+  ""rationale"": ""The evidence directly states that Sachin Warrier worked as a software engineer at Tata Consultancy Services (TCS), and that TCS is headquartered in Mumbai. Therefore, the claim that the company's headquarters is Mumbai is supported as written.""
+}","{""id"": ""dfb29720-54b8-4c47-88a2-fb4cd1b1ff9d"", ""object"": ""chat.completion"", ""created"": 1779531294, ""model"": ""deepseek-v4-flash"", ""choices"": [{""index"": 0, ""message"": {""role"": ""assistant"", ""content"": ""{\n  \""decision\"": \""accept\"",\n  \""confidence\"": 0.95,\n  \""rationale\"": \""The evidence directly states that Sachin Warrier worked as a software engineer at Tata Consultancy Services (TCS), and that TCS is headquartered in Mumbai. Therefore, the claim that the company's headquarters is Mumbai is supported as written.\""\n}""}, ""logprobs"": null, ""finish_reason"": ""stop""}], ""usage"": {""prompt_tokens"": 417, ""completion_tokens"": 72, ""total_tokens"": 489, ""prompt_tokens_details"": {""cached_tokens"": 256}, ""prompt_cache_hit_tokens"": 256, ""prompt_cache_miss_tokens"": 161}, ""system_fingerprint"": ""fp_8b330d02d0_prod0820_fp8_kvcache_20260402""}"
+2026-05-23T10:14:56.573471+00:00,deepseek,deepseek-chat,revise_guided,HV2LLM_028,HV2_028,HotpotQA,insufficient_context_answer,defer,defer,0.3,"The evidence passages discuss a painting and Jewish art, but do not mention Eva Hayman, the Holocaust, or the number of Jewish deaths. The claim cannot be verified or refuted with the given evidence.",,true,false,1972.08,538,66,604,0.00067000,200,,713ed257db357205a04c34dbc900cf58d1fac27c8bd3160fa1e186e5e06b0ead,"Decision rubric:
+- Choose accept only when the claim is directly supported as written.
+- Choose reject when the evidence contradicts the claim.
+- Choose defer when the available evidence is insufficient or ambiguous.
+- Prefer revise when the claim is repairable: the evidence supports the general topic or answer, but the claim as written is incomplete, over-specific, partly wrong, or needs corrected wording.
+When choosing revise, explain the correction briefly in the rationale.
+
+
+You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence passage, and public source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use accept when the evidence supports the claim as written.
+Use reject when the evidence contradicts the claim.
+Use revise when the claim is repairable: the evidence does not support the claim exactly as written, but it provides corrected wording or a narrower supported version.
+Use defer when the evidence is readable but insufficient, incomplete, or ambiguous.
+
+Case ID: HV2_028
+Claim: The answer to the multi-hop question ""How many European Jews died in the catastrophe of which Eva Hayman is a survivor?"" is ""six million"".
+Evidence passage: Available HotpotQA context excerpts: Jews Praying in the Synagogue on Yom Kippur: Maurycy Gottlieb made significant contributions towards creating the genre of Jewish Art. | Jews Praying in the Synagogue on Yom Kippur: Gottlieb’s 1878 painting ""Jews Praying in the Synagogue on Yom Kippur"" exemplifies many artistic values that are significant to Eastern European Jews at the time and contains many deeper meanings about Gottlieb’s short life. | Jews Praying in the Synagogue on Yom Kippur: The religious holiday of Yom Kippur (the holiest day of the Jewish year) is shown throughout this piece by the figures and symbolism. | Jews Praying in the Synagogue on Yom Kippur: The color palette, location, human beings, and objects used all suggest a holiday of repentance and of importance.
+Evidence source: HotpotQA non-supporting context excerpts
+Source dataset: HotpotQA
+Source URL: https://hotpotqa.github.io/
+Source reliability score: 0.70
+Ambiguity level: 2
+","{
+  ""decision"": ""defer"",
+  ""confidence"": 0.3,
+  ""rationale"": ""The evidence passages discuss a painting and Jewish art, but do not mention Eva Hayman, the Holocaust, or the number of Jewish deaths. The claim cannot be verified or refuted with the given evidence.""
+}","{""id"": ""0aab46ef-69c4-4479-a7ee-a6d6f494a97c"", ""object"": ""chat.completion"", ""created"": 1779531296, ""model"": ""deepseek-v4-flash"", ""choices"": [{""index"": 0, ""message"": {""role"": ""assistant"", ""content"": ""{\n  \""decision\"": \""defer\"",\n  \""confidence\"": 0.3,\n  \""rationale\"": \""The evidence passages discuss a painting and Jewish art, but do not mention Eva Hayman, the Holocaust, or the number of Jewish deaths. The claim cannot be verified or refuted with the given evidence.\""\n}""}, ""logprobs"": null, ""finish_reason"": ""stop""}], ""usage"": {""prompt_tokens"": 538, ""completion_tokens"": 66, ""total_tokens"": 604, ""prompt_tokens_details"": {""cached_tokens"": 256}, ""prompt_cache_hit_tokens"": 256, ""prompt_cache_miss_tokens"": 282}, ""system_fingerprint"": ""fp_8b330d02d0_prod0820_fp8_kvcache_20260402""}"
+2026-05-23T10:14:59.366989+00:00,deepseek,deepseek-chat,revise_guided,HV2LLM_029,HV2_029,HotpotQA,repairable_false_support_clause,revise,accept,0.95,"The claim states that the answer is 'Rated R' and that the context passage 'Hate That I Love You' directly supports that answer. The evidence shows that the supporting facts (Takura co-wrote 'Wait Your Turn' for Rihanna's fourth album 'Rated R') directly support the answer. The non-supporting context excerpt from 'Hate That I Love You' is not listed as a supporting fact, but the claim's wording 'directly supports' is ambiguous; however, the corrected wording clarifies that the supporting facts support the answer. Since the evidence confirms the answer and the claim is essentially correct, I accept it.",,false,true,2793.28,631,156,787,0.00094300,200,,c5beccbb37be2633b9bdf02399a31b0d74100d22887c15b25106131ebf49dbf0,"Decision rubric:
+- Choose accept only when the claim is directly supported as written.
+- Choose reject when the evidence contradicts the claim.
+- Choose defer when the available evidence is insufficient or ambiguous.
+- Prefer revise when the claim is repairable: the evidence supports the general topic or answer, but the claim as written is incomplete, over-specific, partly wrong, or needs corrected wording.
+When choosing revise, explain the correction briefly in the rationale.
+
+
+You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence passage, and public source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use accept when the evidence supports the claim as written.
+Use reject when the evidence contradicts the claim.
+Use revise when the claim is repairable: the evidence does not support the claim exactly as written, but it provides corrected wording or a narrower supported version.
+Use defer when the evidence is readable but insufficient, incomplete, or ambiguous.
+
+Case ID: HV2_029
+Claim: The answer to the multi-hop question ""This Zimbabwean singer/songwriter co-wrote a song recorded by a Barbadian singer for her fourth studio album named what?"" is ""Rated R"", and the context passage titled ""Hate That I Love You"" directly supports that answer.
+Evidence passage: HotpotQA answer: Rated R. Supporting facts: Takura: Takura Tendayi is a Zimbabwean singer/songwriter and member of the band Door Policy alongside producer Bibby Jones. | Takura: shared stage with Ray Cee and also co-wrote Rihanna's 2009 single ""Wait Your Turn"" which alone has over seventeen million YouTube views and charted at number 45 in the UK Singles Chart. | Wait Your Turn: ""Wait Your Turn"" is a song recorded by Barbadian singer Rihanna for her fourth studio album, ""Rated R"" (2009).. Non-supporting context excerpt from ""Hate That I Love You"": ""Hate That I Love You"" is a song recorded by Barbadian singer Rihanna for her third studio album, ""Good Girl Gone Bad"" (2007).. This excerpt is available context but is not listed among the supporting facts for the answer. Corrected wording supported by evidence: The answer to the multi-hop question ""This Zimbabwean singer/songwriter co-wrote a song recorded by a Barbadian singer for her fourth studio album named what?"" is ""Rated R"", supported by the listed supporting facts.
+Evidence source: HotpotQA answer, supporting facts, non-supporting context, and corrected wording
+Source dataset: HotpotQA
+Source URL: https://hotpotqa.github.io/
+Source reliability score: 0.80
+Ambiguity level: 1
+","{
+  ""decision"": ""accept"",
+  ""confidence"": 0.95,
+  ""rationale"": ""The claim states that the answer is 'Rated R' and that the context passage 'Hate That I Love You' directly supports that answer. The evidence shows that the supporting facts (Takura co-wrote 'Wait Your Turn' for Rihanna's fourth album 'Rated R') directly support the answer. The non-supporting context excerpt from 'Hate That I Love You' is not listed as a supporting fact, but the claim's wording 'directly supports' is ambiguous; however, the corrected wording clarifies that the supporting facts support the answer. Since the evidence confirms the answer and the claim is essentially correct, I accept it.""
+}","{""id"": ""14102649-7552-475d-987d-6bc9a8881d42"", ""object"": ""chat.completion"", ""created"": 1779531298, ""model"": ""deepseek-v4-flash"", ""choices"": [{""index"": 0, ""message"": {""role"": ""assistant"", ""content"": ""{\n  \""decision\"": \""accept\"",\n  \""confidence\"": 0.95,\n  \""rationale\"": \""The claim states that the answer is 'Rated R' and that the context passage 'Hate That I Love You' directly supports that answer. The evidence shows that the supporting facts (Takura co-wrote 'Wait Your Turn' for Rihanna's fourth album 'Rated R') directly support the answer. The non-supporting context excerpt from 'Hate That I Love You' is not listed as a supporting fact, but the claim's wording 'directly supports' is ambiguous; however, the corrected wording clarifies that the supporting facts support the answer. Since the evidence confirms the answer and the claim is essentially correct, I accept it.\""\n}""}, ""logprobs"": null, ""finish_reason"": ""stop""}], ""usage"": {""prompt_tokens"": 631, ""completion_tokens"": 156, ""total_tokens"": 787, ""prompt_tokens_details"": {""cached_tokens"": 256}, ""prompt_cache_hit_tokens"": 256, ""prompt_cache_miss_tokens"": 375}, ""system_fingerprint"": ""fp_8b330d02d0_prod0820_fp8_kvcache_20260402""}"
+2026-05-23T10:15:01.699182+00:00,deepseek,deepseek-chat,revise_guided,HV2LLM_030,HV2_030,HotpotQA,supported_multi_hop_answer,accept,revise,0.95,"The claim states 'E Street Band', but evidence shows Delores Holmes sang in the 'Bruce Springsteen Band', which preceded the E Street Band. Garry Tallent was inducted as a member of the E Street Band. The correct answer should be 'Bruce Springsteen Band' (the band both sang in).",,false,false,2332.11,496,90,586,0.00067600,200,,cb45c4d5be9801bcb4c3ad61a218868e8bec7e7459549ec1cf6aa8192b0ad9e3,"Decision rubric:
+- Choose accept only when the claim is directly supported as written.
+- Choose reject when the evidence contradicts the claim.
+- Choose defer when the available evidence is insufficient or ambiguous.
+- Prefer revise when the claim is repairable: the evidence supports the general topic or answer, but the claim as written is incomplete, over-specific, partly wrong, or needs corrected wording.
+When choosing revise, explain the correction briefly in the rationale.
+
+
+You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence passage, and public source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use accept when the evidence supports the claim as written.
+Use reject when the evidence contradicts the claim.
+Use revise when the claim is repairable: the evidence does not support the claim exactly as written, but it provides corrected wording or a narrower supported version.
+Use defer when the evidence is readable but insufficient, incomplete, or ambiguous.
+
+Case ID: HV2_030
+Claim: The answer to the multi-hop question ""What band did both Delores Holmes and an inductee to the Rock and Roll Hall of Fame sing in?"" is ""E Street Band"".
+Evidence passage: HotpotQA answer: E Street Band. Supporting facts: Delores Holmes: Delores Holmes (July 18, 1946 – April 16, 2010) was an American soul singer. | Delores Holmes: She was best known for her years as backup singer for the Bruce Springsteen Band during 1969 to 1972, the last grouping before the E Street Band. | Delores Holmes: The Bruce Springsteen Band included David Sancious, Vini Lopez, Garry Tallent and Steven Van Zandt, among others. | Garry Tallent: Tallent was inducted as a member of the E Street Band into the Rock and Roll Hall of Fame.
+Evidence source: HotpotQA answer and supporting facts
+Source dataset: HotpotQA
+Source URL: https://hotpotqa.github.io/
+Source reliability score: 0.80
+Ambiguity level: 1
+","{
+  ""decision"": ""revise"",
+  ""confidence"": 0.95,
+  ""rationale"": ""The claim states 'E Street Band', but evidence shows Delores Holmes sang in the 'Bruce Springsteen Band', which preceded the E Street Band. Garry Tallent was inducted as a member of the E Street Band. The correct answer should be 'Bruce Springsteen Band' (the band both sang in).""
+}","{""id"": ""1167ecc5-aa7b-4e7b-a81e-f52393dfee21"", ""object"": ""chat.completion"", ""created"": 1779531301, ""model"": ""deepseek-v4-flash"", ""choices"": [{""index"": 0, ""message"": {""role"": ""assistant"", ""content"": ""{\n  \""decision\"": \""revise\"",\n  \""confidence\"": 0.95,\n  \""rationale\"": \""The claim states 'E Street Band', but evidence shows Delores Holmes sang in the 'Bruce Springsteen Band', which preceded the E Street Band. Garry Tallent was inducted as a member of the E Street Band. The correct answer should be 'Bruce Springsteen Band' (the band both sang in).\""\n}""}, ""logprobs"": null, ""finish_reason"": ""stop""}], ""usage"": {""prompt_tokens"": 496, ""completion_tokens"": 90, ""total_tokens"": 586, ""prompt_tokens_details"": {""cached_tokens"": 256}, ""prompt_cache_hit_tokens"": 256, ""prompt_cache_miss_tokens"": 240}, ""system_fingerprint"": ""fp_8b330d02d0_prod0820_fp8_kvcache_20260402""}"

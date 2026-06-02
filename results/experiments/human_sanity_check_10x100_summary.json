@@ -1,0 +1,171 @@
+﻿{
+  "filled_path": "data\\processed\\human_sanity_check_forms\\human_sanity_check_10x100_filled.csv",
+  "rows": 1000,
+  "valid_decisions": 1000,
+  "reviewers": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10"
+  ],
+  "expected_reviewers": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10"
+  ],
+  "completed_reviewers": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10"
+  ],
+  "reviewer_rows": {
+    "R01": 100,
+    "R02": 100,
+    "R03": 100,
+    "R04": 100,
+    "R05": 100,
+    "R06": 100,
+    "R07": 100,
+    "R08": 100,
+    "R09": 100,
+    "R10": 100
+  },
+  "reviewer_valid_decisions": {
+    "R01": 100,
+    "R02": 100,
+    "R03": 100,
+    "R04": 100,
+    "R05": 100,
+    "R06": 100,
+    "R07": 100,
+    "R08": 100,
+    "R09": 100,
+    "R10": 100
+  },
+  "decision_counts": {
+    "accept": 179,
+    "defer": 508,
+    "reject": 299,
+    "revise": 14
+  },
+  "evidence_sufficient_counts": {
+    "no": 583,
+    "partial": 58,
+    "yes": 359
+  },
+  "agreement_with_expected": 0.194,
+  "individual_confusion_by_expected": {
+    "accept": {
+      "defer": 160
+    },
+    "defer": {
+      "defer": 180
+    },
+    "reject": {
+      "defer": 160
+    },
+    "revise": {
+      "accept": 179,
+      "defer": 8,
+      "reject": 299,
+      "revise": 14
+    }
+  },
+  "majority_decision_counts": {
+    "accept": 18,
+    "defer": 50,
+    "reject": 31,
+    "tie": 1
+  },
+  "majority_agreement_with_expected": 0.18,
+  "majority_confusion_by_expected": {
+    "accept": {
+      "defer": 16
+    },
+    "defer": {
+      "defer": 18
+    },
+    "reject": {
+      "defer": 16
+    },
+    "revise": {
+      "accept": 18,
+      "reject": 31,
+      "tie": 1
+    }
+  },
+  "source_summary": {
+    "FEVER": {
+      "annotations": 500,
+      "agreement_with_expected": 0.36,
+      "decision_counts": {
+        "defer": 500
+      },
+      "evidence_sufficient_counts": {
+        "no": 500
+      }
+    },
+    "WikipediaRevision": {
+      "annotations": 500,
+      "agreement_with_expected": 0.028,
+      "decision_counts": {
+        "accept": 179,
+        "defer": 8,
+        "reject": 299,
+        "revise": 14
+      },
+      "evidence_sufficient_counts": {
+        "no": 83,
+        "partial": 58,
+        "yes": 359
+      }
+    }
+  },
+  "majority_source_summary": {
+    "FEVER": {
+      "cases": 50,
+      "majority_agreement_with_expected": 0.36,
+      "majority_decision_counts": {
+        "defer": 50
+      }
+    },
+    "WikipediaRevision": {
+      "cases": 50,
+      "majority_agreement_with_expected": 0.0,
+      "majority_decision_counts": {
+        "accept": 18,
+        "reject": 31,
+        "tie": 1
+      }
+    }
+  },
+  "majority_tie_cases": 1,
+  "unanimous_cases": 90,
+  "mean_majority_strength": 0.971,
+  "mean_pairwise_case_agreement": 0.9553333333333334,
+  "fleiss_kappa": 0.9279915997364708,
+  "mean_confidence": 4.486,
+  "mean_seconds_per_annotation": 17.355,
+  "cases_with_annotations": 100,
+  "validation_errors": []
+}

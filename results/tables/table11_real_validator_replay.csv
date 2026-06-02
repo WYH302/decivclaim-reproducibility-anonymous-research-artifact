@@ -1,0 +1,7 @@
+method,cases,accuracy,false_acceptance_rate,defer_recall,revise_recall,note
+Human majority,100,0.9800,0.0000,1.0000,1.0000,10 human annotations
+"LLM majority, ties->defer",100,0.9300,0.0000,0.9333,0.9000,"4 LLM validators, all cases"
+Unweighted H+LLM majority,100,0.9800,0.0000,1.0000,1.0000,14 validator votes
+Rep.-weighted vote (LOO),100,0.9800,0.0000,1.0000,1.0000,leave-one-out reliability
+Fixed De-Civ replay,100,0.9800,0.0000,1.0000,1.0000,fixed H/A/E weights
+Adaptive De-Civ replay,100,0.9800,0.0000,1.0000,1.0000,metadata-aware H/A/E weights

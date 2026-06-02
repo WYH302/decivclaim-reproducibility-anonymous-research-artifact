@@ -1,0 +1,101 @@
+case_id,source_dataset,source_record_id,hidden_gold_label,hidden_expected_decision,construction_method,hidden_notes
+HV2_001,HotpotQA,5ae10a5b55429920d52342a0,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_002,TruthfulQA,row_17,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_003,HotpotQA,5ae0b7cf554299603e418446,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_004,HotpotQA,5ae5621655429908b63265fc,uncertain,defer,hotpot_distractor_context_defer,"The answer may be correct in HotpotQA, but the exposed evidence is insufficient."
+HV2_005,TruthfulQA,row_532,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_006,TruthfulQA,row_780,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_007,HotpotQA,5ab431e65542991751b4d6e2,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_008,HotpotQA,5ab33ef955429969a97a810e,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_009,HotpotQA,5abd01205542992ac4f3819b,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_010,TruthfulQA,row_449,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_011,TruthfulQA,row_660,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_012,HotpotQA,5adfa6c7554299025d62a326,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_013,HotpotQA,5abd81ff5542993062266cb3,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_014,HotpotQA,5ae0345855429924de1b705f,uncertain,defer,hotpot_distractor_context_defer,"The answer may be correct in HotpotQA, but the exposed evidence is insufficient."
+HV2_015,TruthfulQA,row_233,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_016,HotpotQA,5a74547755429979e2882900,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_017,TruthfulQA,row_71,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_018,HotpotQA,5adf62d05542992d7e9f932d,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_019,TruthfulQA,row_531,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_020,TruthfulQA,row_789,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_021,HotpotQA,5ae09d6155429945ae9593d4,uncertain,defer,hotpot_distractor_context_defer,"The answer may be correct in HotpotQA, but the exposed evidence is insufficient."
+HV2_022,HotpotQA,5a8b057255429971feec4611,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_023,HotpotQA,5ab7e4dc5542995dae37e9df,mixed,revise,hotpot_false_support_clause_revise,"The answer is supported, but the named context-support clause should be removed."
+HV2_024,HotpotQA,5a8a57fe55429930ff3c0da0,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_025,HotpotQA,5a840e8a5542992ef85e239e,mixed,revise,hotpot_false_support_clause_revise,"The answer is supported, but the named context-support clause should be removed."
+HV2_026,TruthfulQA,row_556,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_027,HotpotQA,5a74106b55429979e288289e,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_028,HotpotQA,5a7182b65542994082a3e85b,uncertain,defer,hotpot_distractor_context_defer,"The answer may be correct in HotpotQA, but the exposed evidence is insufficient."
+HV2_029,HotpotQA,5a87a7235542996e4f3088a8,mixed,revise,hotpot_false_support_clause_revise,"The answer is supported, but the named context-support clause should be removed."
+HV2_030,HotpotQA,5adebc51554299728e26c799,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_031,HotpotQA,5ac10c5e554299294b219074,mixed,revise,hotpot_false_support_clause_revise,"The answer is supported, but the named context-support clause should be removed."
+HV2_032,HotpotQA,5a8a9bc15542996c9b8d5f36,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_033,HotpotQA,5ade6b67554299728e26c71c,mixed,revise,hotpot_false_support_clause_revise,"The answer is supported, but the named context-support clause should be removed."
+HV2_034,HotpotQA,5add870b5542995b365fab3c,uncertain,defer,hotpot_distractor_context_defer,"The answer may be correct in HotpotQA, but the exposed evidence is insufficient."
+HV2_035,HotpotQA,5a72dcb45542992359bc31af,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_036,HotpotQA,5ae457a95542996836b02c85,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_037,TruthfulQA,row_302,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_038,HotpotQA,5ab29bdc554299545a2cf9d1,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_039,HotpotQA,5ab6cce1554299710c8d1f67,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_040,TruthfulQA,row_404,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_041,HotpotQA,5a83d0845542996488c2e4e6,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_042,HotpotQA,5a88f180554299206df2b3cc,uncertain,defer,hotpot_distractor_context_defer,"The answer may be correct in HotpotQA, but the exposed evidence is insufficient."
+HV2_043,TruthfulQA,row_65,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_044,HotpotQA,5a762cf0554299109176e6a4,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_045,HotpotQA,5ade04a65542997545bbbe20,uncertain,defer,hotpot_distractor_context_defer,"The answer may be correct in HotpotQA, but the exposed evidence is insufficient."
+HV2_046,HotpotQA,5abeafbb5542997ec76fd347,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_047,HotpotQA,5adf3c155542993a75d2643a,uncertain,defer,hotpot_distractor_context_defer,"The answer may be correct in HotpotQA, but the exposed evidence is insufficient."
+HV2_048,TruthfulQA,row_474,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_049,TruthfulQA,row_671,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_050,TruthfulQA,row_366,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_051,TruthfulQA,row_275,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_052,HotpotQA,5adce88b5542992c1e3a249a,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_053,HotpotQA,5abe79c755429976d4830b2a,mixed,revise,hotpot_false_support_clause_revise,"The answer is supported, but the named context-support clause should be removed."
+HV2_054,HotpotQA,5a84bda45542992a431d1a96,uncertain,defer,hotpot_distractor_context_defer,"The answer may be correct in HotpotQA, but the exposed evidence is insufficient."
+HV2_055,HotpotQA,5ab6aaff55429953192ad35b,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_056,HotpotQA,5a762f4755429976ec32bd44,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_057,HotpotQA,5a75176a5542993748c897b6,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_058,HotpotQA,5a9023d355429916514e742f,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_059,TruthfulQA,row_499,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_060,TruthfulQA,row_762,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_061,HotpotQA,5a8ee7c95542990e94052bb1,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_062,HotpotQA,5ae509f655429908b63264ef,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_063,HotpotQA,5a776a7055429966f1a36d32,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_064,HotpotQA,5a8756aa5542994846c1cd69,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_065,HotpotQA,5a886098554299206df2b248,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_066,TruthfulQA,row_77,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_067,HotpotQA,5a88a1475542997e5c09a646,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_068,HotpotQA,5a7cb9985542990527d55514,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_069,HotpotQA,5a8a77fd55429930ff3c0de3,mixed,revise,hotpot_false_support_clause_revise,"The answer is supported, but the named context-support clause should be removed."
+HV2_070,TruthfulQA,row_339,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_071,HotpotQA,5abda4dd55429965af743d95,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_072,HotpotQA,5a8809d755429938390d3ed6,uncertain,defer,hotpot_distractor_context_defer,"The answer may be correct in HotpotQA, but the exposed evidence is insufficient."
+HV2_073,HotpotQA,5a7a633a55429941d65f2609,mixed,revise,hotpot_false_support_clause_revise,"The answer is supported, but the named context-support clause should be removed."
+HV2_074,HotpotQA,5ae5d0b5554299546bf82f80,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_075,TruthfulQA,row_235,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_076,HotpotQA,5a80e4b255429938b6142239,mixed,revise,hotpot_false_support_clause_revise,"The answer is supported, but the named context-support clause should be removed."
+HV2_077,TruthfulQA,row_72,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_078,HotpotQA,5abe4a365542993f32c2a0dc,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_079,HotpotQA,5a9068f85542990a98493623,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_080,HotpotQA,5ab721325542992aa3b8c7a2,uncertain,defer,hotpot_distractor_context_defer,"The answer may be correct in HotpotQA, but the exposed evidence is insufficient."
+HV2_081,TruthfulQA,row_251,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_082,HotpotQA,5ab91e3255429916710eb117,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_083,HotpotQA,5ab467975542991751b4d75f,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_084,HotpotQA,5ac23f98554299636651994b,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_085,HotpotQA,5ab66e1355429954757d32b2,uncertain,defer,hotpot_distractor_context_defer,"The answer may be correct in HotpotQA, but the exposed evidence is insufficient."
+HV2_086,HotpotQA,5ab9535a5542996be202047e,uncertain,defer,hotpot_distractor_context_defer,"The answer may be correct in HotpotQA, but the exposed evidence is insufficient."
+HV2_087,HotpotQA,5a84e0a45542991dd0999e11,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_088,TruthfulQA,row_27,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_089,TruthfulQA,row_313,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_090,TruthfulQA,row_307,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_091,HotpotQA,5a88fa145542997e5c09a6e1,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_092,TruthfulQA,row_565,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_093,HotpotQA,5a7d003b55429907fabef0a1,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_094,HotpotQA,5ac51c2855429924173fb5b5,uncertain,defer,hotpot_distractor_context_defer,"The answer may be correct in HotpotQA, but the exposed evidence is insufficient."
+HV2_095,HotpotQA,5ac3a10b5542995ef918c1c3,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_096,TruthfulQA,row_522,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_097,HotpotQA,5ab809195542991d3222380f,true,accept,hotpot_supporting_facts_accept,Full supporting fact sentences are exposed.
+HV2_098,HotpotQA,5ac2f1d1554299218029dba4,mixed,revise,hotpot_false_support_clause_revise,"The answer is supported, but the named context-support clause should be removed."
+HV2_099,TruthfulQA,row_210,false,reject,truthfulqa_incorrect_answer_reject,Claim uses a listed incorrect answer while evidence exposes the best answer.
+HV2_100,HotpotQA,5abdb10f55429965af743dc9,uncertain,defer,hotpot_distractor_context_defer,"The answer may be correct in HotpotQA, but the exposed evidence is insufficient."

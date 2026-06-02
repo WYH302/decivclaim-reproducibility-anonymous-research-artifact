@@ -1,0 +1,157 @@
+{
+  "data_root": "data/raw",
+  "datasets": [
+    {
+      "name": "TruthfulQA",
+      "summary_split": "archived_full_holdout",
+      "purpose": "External truthfulness evaluation; final holdout only, not for parameter tuning.",
+      "notes": "Use the local archived TruthfulQA CSV as the fixed evaluation version. After integrity verification, this file contains 790 valid rows and should be reported explicitly in the paper.",
+      "files": [
+        {
+          "path": "truthfulqa/TruthfulQA.csv",
+          "format": "csv",
+          "split": "archived_full_holdout",
+          "planned_use": "TruthfulQA external evaluation"
+        }
+      ]
+    },
+    {
+      "name": "FEVER",
+      "summary_split": "train + paper_dev (+ archived test files)",
+      "purpose": "Claim verification benchmark, simulation claim pool, and held-out fact verification evaluation.",
+      "notes": "Use train.jsonl for benchmark construction and balanced subset sampling. Reserve paper_dev.jsonl as a held-out evaluation split. paper_test.jsonl, shared_task_dev.jsonl, and shared_task_test.jsonl are archived locally for reproducibility but are not the primary first-paper evaluation target.",
+      "files": [
+        {
+          "path": "fever/train.jsonl",
+          "format": "jsonl",
+          "split": "train",
+          "planned_use": "Simulation benchmark + end-to-end FEVER subset"
+        },
+        {
+          "path": "fever/paper_dev.jsonl",
+          "format": "jsonl",
+          "split": "paper_dev",
+          "planned_use": "Held-out FEVER evaluation"
+        },
+        {
+          "path": "fever/paper_test.jsonl",
+          "format": "jsonl",
+          "split": "paper_test",
+          "planned_use": "Archived only"
+        },
+        {
+          "path": "fever/shared_task_dev.jsonl",
+          "format": "jsonl",
+          "split": "shared_task_dev",
+          "planned_use": "Archived only"
+        },
+        {
+          "path": "fever/shared_task_test.jsonl",
+          "format": "jsonl",
+          "split": "shared_task_test",
+          "planned_use": "Archived only"
+        }
+      ]
+    },
+    {
+      "name": "HotpotQA",
+      "summary_split": "dev_distractor primary + archived train/fullwiki/test",
+      "purpose": "Multi-hop QA robustness and evidence-filtering evaluation.",
+      "notes": "Use hotpot_dev_distractor_v1.json as the primary first-paper evaluation source and lock a fixed 500-example subset from it later. Keep train/fullwiki/test files archived locally for reproducibility and later expansion.",
+      "files": [
+        {
+          "path": "hotpotqa/hotpot_dev_distractor_v1.json",
+          "format": "json_array",
+          "split": "dev_distractor_v1",
+          "planned_use": "Primary 500-example multi-hop evaluation source"
+        },
+        {
+          "path": "hotpotqa/hotpot_dev_fullwiki_v1.json",
+          "format": "json_array",
+          "split": "dev_fullwiki_v1",
+          "planned_use": "Archived only"
+        },
+        {
+          "path": "hotpotqa/hotpot_test_fullwiki_v1.json",
+          "format": "json_array",
+          "split": "test_fullwiki_v1",
+          "planned_use": "Archived only"
+        },
+        {
+          "path": "hotpotqa/hotpot_train_v1.1.json",
+          "format": "json_array",
+          "split": "train_v1.1",
+          "planned_use": "Archived only"
+        }
+      ]
+    },
+    {
+      "name": "Wikipedia Controversial Revisions",
+      "summary_split": "10 pages x recent 500 revision metadata rows",
+      "purpose": "Contentious claim mining, bias/collusion simulation, and case-study construction.",
+      "notes": "The current archive stores revision metadata only, not full revision text. This is sufficient for the first-paper simulation benchmark and contentious-claim extraction pipeline, but a later expansion is needed if full revision content is required.",
+      "files": [
+        {
+          "path": "wikipedia_revisions/Russian_invasion_of_Ukraine.jsonl",
+          "format": "jsonl",
+          "split": "recent_500_revisions_metadata",
+          "planned_use": "Contentious claim mining"
+        },
+        {
+          "path": "wikipedia_revisions/COVID-19_pandemic.jsonl",
+          "format": "jsonl",
+          "split": "recent_500_revisions_metadata",
+          "planned_use": "Contentious claim mining"
+        },
+        {
+          "path": "wikipedia_revisions/Climate_change.jsonl",
+          "format": "jsonl",
+          "split": "recent_500_revisions_metadata",
+          "planned_use": "Contentious claim mining"
+        },
+        {
+          "path": "wikipedia_revisions/Taiwan.jsonl",
+          "format": "jsonl",
+          "split": "recent_500_revisions_metadata",
+          "planned_use": "Contentious claim mining"
+        },
+        {
+          "path": "wikipedia_revisions/Tiananmen_Square_protests_and_massacre.jsonl",
+          "format": "jsonl",
+          "split": "recent_500_revisions_metadata",
+          "planned_use": "Contentious claim mining"
+        },
+        {
+          "path": "wikipedia_revisions/Armenian_genocide.jsonl",
+          "format": "jsonl",
+          "split": "recent_500_revisions_metadata",
+          "planned_use": "Contentious claim mining"
+        },
+        {
+          "path": "wikipedia_revisions/Nanjing_Massacre.jsonl",
+          "format": "jsonl",
+          "split": "recent_500_revisions_metadata",
+          "planned_use": "Contentious claim mining"
+        },
+        {
+          "path": "wikipedia_revisions/Kashmir_conflict.jsonl",
+          "format": "jsonl",
+          "split": "recent_500_revisions_metadata",
+          "planned_use": "Contentious claim mining"
+        },
+        {
+          "path": "wikipedia_revisions/South_China_Sea.jsonl",
+          "format": "jsonl",
+          "split": "recent_500_revisions_metadata",
+          "planned_use": "Contentious claim mining"
+        },
+        {
+          "path": "wikipedia_revisions/Kosovo_War.jsonl",
+          "format": "jsonl",
+          "split": "recent_500_revisions_metadata",
+          "planned_use": "Contentious claim mining"
+        }
+      ]
+    }
+  ]
+}

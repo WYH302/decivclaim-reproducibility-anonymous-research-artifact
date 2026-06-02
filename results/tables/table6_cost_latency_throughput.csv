@@ -1,0 +1,6 @@
+method,human_validators,ai_validators,cost_per_claim_usd,average_validation_rounds,median_latency_ms,storage_bytes_per_claim,throughput_under_100_usd
+human_only,60,0,60.0000,1.00,1800,1140,1.67
+ai_only,0,5,0.0100,1.00,350,900,10000.00
+fixed_hybrid,20,5,5.0100,1.00,900,1140,19.96
+adaptive_hybrid,16,6,4.0120,1.30,820,1188,24.93
+adaptive_hybrid_high_review,30,6,7.5120,1.50,1150,1356,13.31

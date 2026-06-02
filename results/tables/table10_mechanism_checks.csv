@@ -1,0 +1,5 @@
+check,purpose,accuracy,false_acceptance_rate,result
+majority_hybrid_baseline,Unweighted human/AI/evidence vote with shared correlated-error stress,0.7267,0.0962,Stronger than fixed hybrid; adaptive remains higher
+randomized_evidence_reliability,Replace source reliability with deterministic label-independent pseudo-random values,0.5918,0.1395,Evidence-only accuracy drop 0.0958
+masked_evidence_metadata,"Mask source dataset, reliability, and ambiguity to constants for evidence-only",0.6413,0.1151,Evidence-only accuracy drop 0.0463
+correlated_ai_stress,Raise AI error correlation from 0.30 to 0.60 for adaptive hybrid,0.7404,0.0769,Accuracy degrades under correlated-error stress

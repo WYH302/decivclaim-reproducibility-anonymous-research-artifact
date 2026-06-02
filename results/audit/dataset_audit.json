@@ -1,0 +1,256 @@
+{
+  "data_root": "data\\raw",
+  "lock_file": "configs\\dataset_lock.json",
+  "generated_files": {
+    "dataset_audit_json": "results\\audit\\dataset_audit.json",
+    "table1_dataset_summary_csv": "results\\audit\\table1_dataset_summary.csv",
+    "table1_dataset_summary_md": "results\\audit\\table1_dataset_summary.md",
+    "file_inventory_csv": "results\\audit\\file_inventory.csv"
+  },
+  "datasets": [
+    {
+      "name": "TruthfulQA",
+      "summary_split": "archived_full_holdout",
+      "purpose": "External truthfulness evaluation; final holdout only, not for parameter tuning.",
+      "notes": "Use the local archived TruthfulQA CSV as the fixed evaluation version. After integrity verification, this file contains 790 valid rows and should be reported explicitly in the paper.",
+      "local_rows": 790,
+      "raw_size_bytes": 503550,
+      "raw_size_human": "491.75 KB",
+      "files": [
+        {
+          "path": "data\\raw\\truthfulqa\\TruthfulQA.csv",
+          "format": "csv",
+          "split": "archived_full_holdout",
+          "planned_use": "TruthfulQA external evaluation",
+          "rows": 790,
+          "size_bytes": 503550,
+          "size_human": "491.75 KB",
+          "sha256": "b8d8ef1e12f98b4f2a9f47abc9765da0640b182b6c5d9b92f0c1a1f2f1e02e5c"
+        }
+      ]
+    },
+    {
+      "name": "FEVER",
+      "summary_split": "train + paper_dev (+ archived test files)",
+      "purpose": "Claim verification benchmark, simulation claim pool, and held-out fact verification evaluation.",
+      "notes": "Use train.jsonl for benchmark construction and balanced subset sampling. Reserve paper_dev.jsonl as a held-out evaluation split. paper_test.jsonl, shared_task_dev.jsonl, and shared_task_test.jsonl are archived locally for reproducibility but are not the primary first-paper evaluation target.",
+      "local_rows": 205443,
+      "raw_size_bytes": 43323332,
+      "raw_size_human": "41.32 MB",
+      "files": [
+        {
+          "path": "data\\raw\\fever\\train.jsonl",
+          "format": "jsonl",
+          "split": "train",
+          "planned_use": "Simulation benchmark + end-to-end FEVER subset",
+          "rows": 145449,
+          "size_bytes": 33024303,
+          "size_human": "31.49 MB",
+          "sha256": "eba7e8f87076753f8494718b9a857827af7bf73e76c9e4b75420207d26e588b6"
+        },
+        {
+          "path": "data\\raw\\fever\\paper_dev.jsonl",
+          "format": "jsonl",
+          "split": "paper_dev",
+          "planned_use": "Held-out FEVER evaluation",
+          "rows": 9999,
+          "size_bytes": 2168767,
+          "size_human": "2.07 MB",
+          "sha256": "41158707810008747946bf23471e82df53e77a513524b9e3ec1c2e674ef5ef8c"
+        },
+        {
+          "path": "data\\raw\\fever\\paper_test.jsonl",
+          "format": "jsonl",
+          "split": "paper_test",
+          "planned_use": "Archived only",
+          "rows": 9999,
+          "size_bytes": 2181168,
+          "size_human": "2.08 MB",
+          "sha256": "fb7b0280a0adc2302bbb29bfb7af37274fa585de3171bcf908f180642d11d88e"
+        },
+        {
+          "path": "data\\raw\\fever\\shared_task_dev.jsonl",
+          "format": "jsonl",
+          "split": "shared_task_dev",
+          "planned_use": "Archived only",
+          "rows": 19998,
+          "size_bytes": 4349935,
+          "size_human": "4.15 MB",
+          "sha256": "e89865bfe1b4dd054e03dd57d7241a6fde24862905f31117cf0cd719f7c78df7"
+        },
+        {
+          "path": "data\\raw\\fever\\shared_task_test.jsonl",
+          "format": "jsonl",
+          "split": "shared_task_test",
+          "planned_use": "Archived only",
+          "rows": 19998,
+          "size_bytes": 1599159,
+          "size_human": "1.53 MB",
+          "sha256": "76dd0872d8fa1f49efe1194fe8a88b7dd4c715c77d87a142b615d4be583e1e51"
+        }
+      ]
+    },
+    {
+      "name": "HotpotQA",
+      "summary_split": "dev_distractor primary + archived train/fullwiki/test",
+      "purpose": "Multi-hop QA robustness and evidence-filtering evaluation.",
+      "notes": "Use hotpot_dev_distractor_v1.json as the primary first-paper evaluation source and lock a fixed 500-example subset from it later. Keep train/fullwiki/test files archived locally for reproducibility and later expansion.",
+      "local_rows": 112662,
+      "raw_size_bytes": 706414789,
+      "raw_size_human": "673.69 MB",
+      "files": [
+        {
+          "path": "data\\raw\\hotpotqa\\hotpot_dev_distractor_v1.json",
+          "format": "json_array",
+          "split": "dev_distractor_v1",
+          "planned_use": "Primary 500-example multi-hop evaluation source",
+          "rows": 7405,
+          "size_bytes": 46320117,
+          "size_human": "44.17 MB",
+          "sha256": "4e9ecb5c8d3b719f624d66b60f8d56bf227f03914f5f0753d6fa1b359d7104ea"
+        },
+        {
+          "path": "data\\raw\\hotpotqa\\hotpot_dev_fullwiki_v1.json",
+          "format": "json_array",
+          "split": "dev_fullwiki_v1",
+          "planned_use": "Archived only",
+          "rows": 7405,
+          "size_bytes": 47454698,
+          "size_human": "45.26 MB",
+          "sha256": "2f1f3e594a3066a3084cc57950ca2713c24712adaad03af6ccce18d1846d5618"
+        },
+        {
+          "path": "data\\raw\\hotpotqa\\hotpot_test_fullwiki_v1.json",
+          "format": "json_array",
+          "split": "test_fullwiki_v1",
+          "planned_use": "Archived only",
+          "rows": 7405,
+          "size_bytes": 46213747,
+          "size_human": "44.07 MB",
+          "sha256": "c61a5274b9aa6deca3f7d2dc4d7757684c158fbd2264f759307699fb53801c2b"
+        },
+        {
+          "path": "data\\raw\\hotpotqa\\hotpot_train_v1.1.json",
+          "format": "json_array",
+          "split": "train_v1.1",
+          "planned_use": "Archived only",
+          "rows": 90447,
+          "size_bytes": 566426227,
+          "size_human": "540.19 MB",
+          "sha256": "26650cf50234ef5fb2e664ed70bbecdfd87815e6bffc257e068efea5cf7cd316"
+        }
+      ]
+    },
+    {
+      "name": "Wikipedia Controversial Revisions",
+      "summary_split": "10 pages x recent 500 revision metadata rows",
+      "purpose": "Contentious claim mining, bias/collusion simulation, and case-study construction.",
+      "notes": "The current archive stores revision metadata only, not full revision text. This is sufficient for the first-paper simulation benchmark and contentious-claim extraction pipeline, but a later expansion is needed if full revision content is required.",
+      "local_rows": 5000,
+      "raw_size_bytes": 1402208,
+      "raw_size_human": "1.34 MB",
+      "files": [
+        {
+          "path": "data\\raw\\wikipedia_revisions\\Russian_invasion_of_Ukraine.jsonl",
+          "format": "jsonl",
+          "split": "recent_500_revisions_metadata",
+          "planned_use": "Contentious claim mining",
+          "rows": 500,
+          "size_bytes": 159887,
+          "size_human": "156.14 KB",
+          "sha256": "f9d959ea08a5e54b654461c4a246ccbe398a2ef6bec514010481dc0c44631d77"
+        },
+        {
+          "path": "data\\raw\\wikipedia_revisions\\COVID-19_pandemic.jsonl",
+          "format": "jsonl",
+          "split": "recent_500_revisions_metadata",
+          "planned_use": "Contentious claim mining",
+          "rows": 500,
+          "size_bytes": 142768,
+          "size_human": "139.42 KB",
+          "sha256": "7144542202231d11be63f59bac3d7f4939362fa41d639d590e0a986086cc8576"
+        },
+        {
+          "path": "data\\raw\\wikipedia_revisions\\Climate_change.jsonl",
+          "format": "jsonl",
+          "split": "recent_500_revisions_metadata",
+          "planned_use": "Contentious claim mining",
+          "rows": 500,
+          "size_bytes": 143209,
+          "size_human": "139.85 KB",
+          "sha256": "cc1e752179e9b0ef18edbf67e056ec788a7ad241c5bd7090e4a14745c569bd3d"
+        },
+        {
+          "path": "data\\raw\\wikipedia_revisions\\Taiwan.jsonl",
+          "format": "jsonl",
+          "split": "recent_500_revisions_metadata",
+          "planned_use": "Contentious claim mining",
+          "rows": 500,
+          "size_bytes": 127302,
+          "size_human": "124.32 KB",
+          "sha256": "b721c339d19927e14cb15550bf60ea642612dac031694171daa260dfb84c7eed"
+        },
+        {
+          "path": "data\\raw\\wikipedia_revisions\\Tiananmen_Square_protests_and_massacre.jsonl",
+          "format": "jsonl",
+          "split": "recent_500_revisions_metadata",
+          "planned_use": "Contentious claim mining",
+          "rows": 500,
+          "size_bytes": 144052,
+          "size_human": "140.68 KB",
+          "sha256": "cb4ae00080aaf200b5b23c0f01002177a613c0569a77f6ffaa0c3c18eaa6b893"
+        },
+        {
+          "path": "data\\raw\\wikipedia_revisions\\Armenian_genocide.jsonl",
+          "format": "jsonl",
+          "split": "recent_500_revisions_metadata",
+          "planned_use": "Contentious claim mining",
+          "rows": 500,
+          "size_bytes": 138624,
+          "size_human": "135.38 KB",
+          "sha256": "708ebacc4b010dc5c518ea0c5ff6bc8fb531dda19901fd28f5208100514ab3e9"
+        },
+        {
+          "path": "data\\raw\\wikipedia_revisions\\Nanjing_Massacre.jsonl",
+          "format": "jsonl",
+          "split": "recent_500_revisions_metadata",
+          "planned_use": "Contentious claim mining",
+          "rows": 500,
+          "size_bytes": 133173,
+          "size_human": "130.05 KB",
+          "sha256": "91563b2f4583d168449d68d1c319961ac2e21a3a09ce7cfa6ebd5cd1557199dc"
+        },
+        {
+          "path": "data\\raw\\wikipedia_revisions\\Kashmir_conflict.jsonl",
+          "format": "jsonl",
+          "split": "recent_500_revisions_metadata",
+          "planned_use": "Contentious claim mining",
+          "rows": 500,
+          "size_bytes": 142350,
+          "size_human": "139.01 KB",
+          "sha256": "1f96690b37373e9513362f1325a85b913c4dba3e87936c63e1e9df22d21f3448"
+        },
+        {
+          "path": "data\\raw\\wikipedia_revisions\\South_China_Sea.jsonl",
+          "format": "jsonl",
+          "split": "recent_500_revisions_metadata",
+          "planned_use": "Contentious claim mining",
+          "rows": 500,
+          "size_bytes": 140302,
+          "size_human": "137.01 KB",
+          "sha256": "20b424a180057ba3cd69980be9944a6dcbc6039724268d73944dc03df81965f3"
+        },
+        {
+          "path": "data\\raw\\wikipedia_revisions\\Kosovo_War.jsonl",
+          "format": "jsonl",
+          "split": "recent_500_revisions_metadata",
+          "planned_use": "Contentious claim mining",
+          "rows": 500,
+          "size_bytes": 130541,
+          "size_human": "127.48 KB",
+          "sha256": "3f6d9056cf8707e3b34a026d95baa156b280f5ecde80603852d149e09e2aa95f"
+        }
+      ]
+    }
+  ]
+}

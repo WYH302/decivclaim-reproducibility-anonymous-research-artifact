@@ -1,0 +1,93 @@
+﻿{
+  "suite": "De-Civ Lite first-paper local experiment suite",
+  "version": "v1",
+  "seed": "deciv-lite-experiment-suite-v1-2026-05-15",
+  "input_dataset": "data\\processed\\decivclaim450.csv",
+  "input_rows": 450,
+  "experiments": [
+    {
+      "id": "exp1_monte_carlo",
+      "status": "complete",
+      "artifacts": [
+        "tables/table2_main_simulation_results.csv",
+        "experiments/exp1_weight_sweep.csv",
+        "experiments/exp1_bias_adversarial_heatmap.csv",
+        "plots/figure2_ai_weight_vs_accuracy.svg",
+        "plots/figure3_bias_adversarial_heatmap.svg"
+      ]
+    },
+    {
+      "id": "exp2_ablation",
+      "status": "complete",
+      "artifacts": [
+        "tables/table3_ablation_study.csv",
+        "plots/figure4_ablation_study.svg"
+      ]
+    },
+    {
+      "id": "exp3_fever_end_to_end",
+      "status": "complete",
+      "artifacts": [
+        "tables/table4_fever_end_to_end.csv",
+        "plots/figure5_fever_end_to_end.svg"
+      ]
+    },
+    {
+      "id": "exp4_hotpotqa_multi_hop",
+      "status": "complete",
+      "artifacts": [
+        "tables/table5_hotpotqa_multi_hop.csv",
+        "plots/figure5_hotpotqa_filtered_vs_raw.svg"
+      ]
+    },
+    {
+      "id": "exp5_truthfulqa_holdout",
+      "status": "complete",
+      "artifacts": [
+        "experiments/exp5_truthfulqa_holdout.csv",
+        "tables/appendix_table_a1_truthfulqa.csv",
+        "plots/figure6_truthfulqa_holdout.svg"
+      ]
+    },
+    {
+      "id": "exp6_ai_diversity",
+      "status": "complete",
+      "artifacts": [
+        "experiments/exp6_ai_diversity_correlated_error.csv",
+        "plots/figure7_ai_diversity.svg"
+      ]
+    },
+    {
+      "id": "exp7_cost_latency",
+      "status": "complete",
+      "artifacts": [
+        "tables/table6_cost_latency_throughput.csv",
+        "plots/figure8_cost_latency.svg"
+      ]
+    },
+    {
+      "id": "exp8_human_sanity_check",
+      "status": "complete",
+      "artifacts": [
+        "experiments/exp8_human_sanity_check_packet.csv",
+        "tables/table7_human_sanity_check_summary.csv",
+        "experiments/exp8_case_studies.md"
+      ]
+    },
+    {
+      "id": "exp9_model_collapse_review",
+      "status": "not_applicable",
+      "artifacts": [
+        "experiments/exp9_model_collapse_claim_review.md"
+      ]
+    },
+    {
+      "id": "exp10_mechanism_checks",
+      "status": "complete",
+      "artifacts": [
+        "tables/table10_mechanism_checks.csv"
+      ]
+    }
+  ],
+  "suite_summary_artifact": "experiments/experiment_results_summary.md"
+}

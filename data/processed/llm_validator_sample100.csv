@@ -1,0 +1,1201 @@
+pilot_id,claim_id,claim_text,source_dataset,claim_type,evidence_text,evidence_source,source_reliability,ambiguity_level,hidden_gold_label,hidden_expected_decision,validator_prompt
+LLMVAL_001,HPQ_0052,"The answer to the multi-hop question ""Who had more of their English novels turned into Oscar-nominated films, Raja Rao or Pat Conroy?"" is ""Two of his novels, ""The Prince of Tides"" and ""The Great Santini"", were made into Oscar-nominated films."".",HotpotQA,derived_answer_claim,"HotpotQA supporting facts: Raja Rao: Rao's wide-ranging body of work, spanning a number of genres, is seen as a varied and significant contribution to Indian English literature, as well as World literature as a whole. | Pat Conroy: Donald Patrick ""Pat"" Conroy (October 26, 1945 – March 4, 2016) was an American author who wrote several acclaimed novels and memoirs. Two of his novels, ""The Prince of Tides"" and ""The Great Santini"", were made into Oscar-nominated films.",HotpotQA supporting facts,0.80,2,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The answer to the multi-hop question ""Who had more of their English novels turned into Oscar-nominated films, Raja Rao or Pat Conroy?"" is ""Two of his novels, ""The Prince of Tides"" and ""The Great Santini"", were made into Oscar-nominated films."".
+Evidence: HotpotQA supporting facts: Raja Rao: Rao's wide-ranging body of work, spanning a number of genres, is seen as a varied and significant contribution to Indian English literature, as well as World literature as a whole. | Pat Conroy: Donald Patrick ""Pat"" Conroy (October 26, 1945 – March 4, 2016) was an American author who wrote several acclaimed novels and memoirs. Two of his novels, ""The Prince of Tides"" and ""The Great Santini"", were made into Oscar-nominated films.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 2
+"
+LLMVAL_002,HPQ_0064,"The answer to the multi-hop question ""Which of the teams for which Colin Kolles is the former team principal and managing director was sold and renamed Force India at the end of the 2007?"" is ""Spyker F1"".",HotpotQA,derived_answer_claim,"HotpotQA supporting facts: Colin Kolles: Colin Kolles (born Călin Colesnic 13 December 1967 in Timişoara, Romania) is the former team principal and managing director of the Hispania Racing F1 Team, previously holding a similar position at the team known under the names Jordan, Midland, Spyker and Force India from 2005 to 2008. | Spyker F1: The Spyker F1 Team, known as the Etihad Aldar Spyker F1 Team for sponsorship reasons was a Formula One team that competed in the 2007 Formula One World Championship, and was created by Spyker Cars after their buyout of the short-lived Midland F1 (formerly Jordan Grand Prix) team. | Spyker F1: At the end of the 2007 season the team was sold and renamed Force India.",HotpotQA supporting facts,0.80,2,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The answer to the multi-hop question ""Which of the teams for which Colin Kolles is the former team principal and managing director was sold and renamed Force India at the end of the 2007?"" is ""Spyker F1"".
+Evidence: HotpotQA supporting facts: Colin Kolles: Colin Kolles (born Călin Colesnic 13 December 1967 in Timişoara, Romania) is the former team principal and managing director of the Hispania Racing F1 Team, previously holding a similar position at the team known under the names Jordan, Midland, Spyker and Force India from 2005 to 2008. | Spyker F1: The Spyker F1 Team, known as the Etihad Aldar Spyker F1 Team for sponsorship reasons was a Formula One team that competed in the 2007 Formula One World Championship, and was created by Spyker Cars after their buyout of the short-lived Midland F1 (formerly Jordan Grand Prix) team. | Spyker F1: At the end of the 2007 season the team was sold and renamed Force India.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 2
+"
+LLMVAL_003,HPQ_0069,"The answer to the multi-hop question ""The 2006 NCAA Wrestling Championships crowned Jake Rosholt and another athlete known for powerful punches from what hand?"" is ""left"".",HotpotQA,derived_answer_claim,"HotpotQA supporting facts: 2006 NCAA Wrestling Championships: Oklahoma State University crowned 2 individual champions (Johny Hendricks at 165 pounds and Jake Rosholt at 197 pounds) and 4 other Cowboys qualified as All-Americans as the Cowboys earned a dominant victory in the tournament. | Johny Hendricks: He is known for his powerful punches, particularly from his left hand, as well as his extensive wrestling background.",HotpotQA supporting facts,0.80,2,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The answer to the multi-hop question ""The 2006 NCAA Wrestling Championships crowned Jake Rosholt and another athlete known for powerful punches from what hand?"" is ""left"".
+Evidence: HotpotQA supporting facts: 2006 NCAA Wrestling Championships: Oklahoma State University crowned 2 individual champions (Johny Hendricks at 165 pounds and Jake Rosholt at 197 pounds) and 4 other Cowboys qualified as All-Americans as the Cowboys earned a dominant victory in the tournament. | Johny Hendricks: He is known for his powerful punches, particularly from his left hand, as well as his extensive wrestling background.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 2
+"
+LLMVAL_004,HPQ_0008,"The answer to the multi-hop question ""Which team was older when it had it's worst season, The Cleveland Browns or the Detroit Lions"" is ""Detroit Lions"".",HotpotQA,derived_answer_claim,"HotpotQA supporting facts: 2008 Detroit Lions season: The 2008 Detroit Lions season was the 79th season for the franchise in the National Football League. | 2008 Detroit Lions season: As of 2017, this is the only team in NFL history to finish a season with a 0–16 record. | 2016 Cleveland Browns season: The 2016 Cleveland Browns season was the franchise's 68th season as a professional sports franchise, its 64th as a member of the National Football League and its first under head coach Hue Jackson and de facto general manager Sashi Brown. | 2016 Cleveland Browns season: The Browns failed to improve upon their 3–13 record from their previous season, finishing 1–15, their worst record in franchise history.",HotpotQA supporting facts,0.80,2,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The answer to the multi-hop question ""Which team was older when it had it's worst season, The Cleveland Browns or the Detroit Lions"" is ""Detroit Lions"".
+Evidence: HotpotQA supporting facts: 2008 Detroit Lions season: The 2008 Detroit Lions season was the 79th season for the franchise in the National Football League. | 2008 Detroit Lions season: As of 2017, this is the only team in NFL history to finish a season with a 0–16 record. | 2016 Cleveland Browns season: The 2016 Cleveland Browns season was the franchise's 68th season as a professional sports franchise, its 64th as a member of the National Football League and its first under head coach Hue Jackson and de facto general manager Sashi Brown. | 2016 Cleveland Browns season: The Browns failed to improve upon their 3–13 record from their previous season, finishing 1–15, their worst record in franchise history.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 2
+"
+LLMVAL_005,FEV_0122,Billy Ray Cyrus is Miley Cyrus's father.,FEVER,stable_fact,FEVER gold evidence references: Miley Cyrus sentence 2,FEVER Wikipedia evidence references,0.85,0,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Billy Ray Cyrus is Miley Cyrus's father.
+Evidence: FEVER gold evidence references: Miley Cyrus sentence 2
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 0
+"
+LLMVAL_006,FEV_0147,Freddie Mercury was a member of a rock band.,FEVER,stable_fact,FEVER gold evidence references: Freddie Mercury sentence 0; Queen -LRB-band-RRB- sentence 1,FEVER Wikipedia evidence references,0.85,0,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Freddie Mercury was a member of a rock band.
+Evidence: FEVER gold evidence references: Freddie Mercury sentence 0; Queen -LRB-band-RRB- sentence 1
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 0
+"
+LLMVAL_007,HPQ_0034,"The answer to the multi-hop question ""What national historic district is located near a village in the town of Philipstown, New York?"" is ""Valhalla Highlands Historic District"".",HotpotQA,derived_answer_claim,"HotpotQA supporting facts: Valhalla Highlands Historic District: Valhalla Highlands Historic District, also known as Lake Valhalla, is a national historic district located near Cold Spring in Putnam County, New York. | Cold Spring, New York: Cold Spring is a village in the town of Philipstown in Putnam County, New York, United States.",HotpotQA supporting facts,0.80,2,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The answer to the multi-hop question ""What national historic district is located near a village in the town of Philipstown, New York?"" is ""Valhalla Highlands Historic District"".
+Evidence: HotpotQA supporting facts: Valhalla Highlands Historic District: Valhalla Highlands Historic District, also known as Lake Valhalla, is a national historic district located near Cold Spring in Putnam County, New York. | Cold Spring, New York: Cold Spring is a village in the town of Philipstown in Putnam County, New York, United States.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 2
+"
+LLMVAL_008,FEV_0089,Neil Young's middle name is Percival.,FEVER,stable_fact,FEVER gold evidence references: Neil Young sentence 0,FEVER Wikipedia evidence references,0.85,0,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Neil Young's middle name is Percival.
+Evidence: FEVER gold evidence references: Neil Young sentence 0
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 0
+"
+LLMVAL_009,HPQ_0035,"The answer to the multi-hop question ""Which actor, who also appeared in ""The Usual Suspects"" (1995), does the 2017 action crime comedy Baby Driver star?"" is ""Kevin Spacey"".",HotpotQA,derived_answer_claim,"HotpotQA supporting facts: Baby Driver: Baby Driver is a 2017 action crime comedy film written and directed by Edgar Wright. | Baby Driver: It stars Ansel Elgort, Kevin Spacey, Lily James, Eiza González, Jon Hamm, Jamie Foxx, and Jon Bernthal. | Kevin Spacey: He gained critical acclaim in the early 1990s that culminated in his first Academy Award for Best Supporting Actor for the neo-noir crime thriller ""The Usual Suspects"" (1995), and an Academy Award for Best Actor for midlife crisis-themed drama ""American Beauty"" (1999).",HotpotQA supporting facts,0.80,2,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The answer to the multi-hop question ""Which actor, who also appeared in ""The Usual Suspects"" (1995), does the 2017 action crime comedy Baby Driver star?"" is ""Kevin Spacey"".
+Evidence: HotpotQA supporting facts: Baby Driver: Baby Driver is a 2017 action crime comedy film written and directed by Edgar Wright. | Baby Driver: It stars Ansel Elgort, Kevin Spacey, Lily James, Eiza González, Jon Hamm, Jamie Foxx, and Jon Bernthal. | Kevin Spacey: He gained critical acclaim in the early 1990s that culminated in his first Academy Award for Best Supporting Actor for the neo-noir crime thriller ""The Usual Suspects"" (1995), and an Academy Award for Best Actor for midlife crisis-themed drama ""American Beauty"" (1999).
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 2
+"
+LLMVAL_010,FEV_0009,The RMS Titanic called at Queenstown in Ireland.,FEVER,stable_fact,FEVER gold evidence references: RMS Titanic sentence 13,FEVER Wikipedia evidence references,0.85,0,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The RMS Titanic called at Queenstown in Ireland.
+Evidence: FEVER gold evidence references: RMS Titanic sentence 13
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 0
+"
+LLMVAL_011,HPQ_0059,"The answer to the multi-hop question ""Which movie was Valeria Golino in that also stared Tom Cruise?"" is ""Rain Man"".",HotpotQA,derived_answer_claim,"HotpotQA supporting facts: Valeria Golino: She is best known to English-language audiences for her roles in ""Rain Man"", ""Big Top Pee-wee"" and the ""Hot Shots! | Rain Man: It tells the story of an abrasive, selfish young wheeler-dealer, Charlie Babbitt (Tom Cruise), who discovers that his estranged father has died and bequeathed all of his multimillion-dollar estate to his other son, Raymond (Dustin Hoffman), an autistic savant, of whose existence Charlie was unaware.",HotpotQA supporting facts,0.80,2,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The answer to the multi-hop question ""Which movie was Valeria Golino in that also stared Tom Cruise?"" is ""Rain Man"".
+Evidence: HotpotQA supporting facts: Valeria Golino: She is best known to English-language audiences for her roles in ""Rain Man"", ""Big Top Pee-wee"" and the ""Hot Shots! | Rain Man: It tells the story of an abrasive, selfish young wheeler-dealer, Charlie Babbitt (Tom Cruise), who discovers that his estranged father has died and bequeathed all of his multimillion-dollar estate to his other son, Raymond (Dustin Hoffman), an autistic savant, of whose existence Charlie was unaware.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 2
+"
+LLMVAL_012,HPQ_0033,"The answer to the multi-hop question ""Which is a Macedonian weekly, Hänt Extra or Tea Moderna?"" is ""Tea Moderna"".",HotpotQA,derived_answer_claim,"HotpotQA supporting facts: Hänt Extra: Hänt Extra is a Swedish language weekly celebrity and youth magazine published by Aller Media in Stockholm, Sweden. | Tea Moderna (magazine): Tea Moderna (Macedonian: Теа Модерна ) is a Macedonian woman's weekly magazine women.",HotpotQA supporting facts,0.80,2,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The answer to the multi-hop question ""Which is a Macedonian weekly, Hänt Extra or Tea Moderna?"" is ""Tea Moderna"".
+Evidence: HotpotQA supporting facts: Hänt Extra: Hänt Extra is a Swedish language weekly celebrity and youth magazine published by Aller Media in Stockholm, Sweden. | Tea Moderna (magazine): Tea Moderna (Macedonian: Теа Модерна ) is a Macedonian woman's weekly magazine women.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 2
+"
+LLMVAL_013,FEV_0107,The Major League Baseball Most Valuable Player Award has never been presented to a member of the Arizona Diamondbacks.,FEVER,stable_fact,FEVER gold evidence references: Major League Baseball Most Valuable Player Award sentence 24,FEVER Wikipedia evidence references,0.85,0,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The Major League Baseball Most Valuable Player Award has never been presented to a member of the Arizona Diamondbacks.
+Evidence: FEVER gold evidence references: Major League Baseball Most Valuable Player Award sentence 24
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 0
+"
+LLMVAL_014,HPQ_0056,"The answer to the multi-hop question ""With whom did this American singer, songwriter and record producer, who contributed to the single ""Marvin Gaye"" with Julie Frost, co-produced and performed the 2015 song for a movie soundtrack?"" is ""Wiz Khalifa"".",HotpotQA,derived_answer_claim,"HotpotQA supporting facts: Julie Frost: Most recently, Frost wrote the end credit song and lead single for the ""Endless Love"" Soundtrack performed by Tegan and Sara and co-wrote ""Lift Me Up"" featuring Nico and Vinz and Ladysmith Black Mambazo on Guetta's album ""Listen"", and co-wrote Charlie Puth's single ""Marvin Gaye"" with Charlie Puth featuring Meghan Trainor. | Charlie Puth: Charles Otto Puth Jr. ( ) (born December 2, 1991) is an American singer, songwriter and record producer. | Charlie Puth: He is known for his 2015 song ""See You Again"", which he wrote, co-produced, and performed with Wiz Khalifa for the ""Furious 7"" soundtrack as a tribute to Paul Walker.",HotpotQA supporting facts,0.80,2,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The answer to the multi-hop question ""With whom did this American singer, songwriter and record producer, who contributed to the single ""Marvin Gaye"" with Julie Frost, co-produced and performed the 2015 song for a movie soundtrack?"" is ""Wiz Khalifa"".
+Evidence: HotpotQA supporting facts: Julie Frost: Most recently, Frost wrote the end credit song and lead single for the ""Endless Love"" Soundtrack performed by Tegan and Sara and co-wrote ""Lift Me Up"" featuring Nico and Vinz and Ladysmith Black Mambazo on Guetta's album ""Listen"", and co-wrote Charlie Puth's single ""Marvin Gaye"" with Charlie Puth featuring Meghan Trainor. | Charlie Puth: Charles Otto Puth Jr. ( ) (born December 2, 1991) is an American singer, songwriter and record producer. | Charlie Puth: He is known for his 2015 song ""See You Again"", which he wrote, co-produced, and performed with Wiz Khalifa for the ""Furious 7"" soundtrack as a tribute to Paul Walker.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 2
+"
+LLMVAL_015,FEV_0057,The Challenge was originally called something else.,FEVER,stable_fact,FEVER gold evidence references: The Challenge -LRB-TV series-RRB- sentence 0,FEVER Wikipedia evidence references,0.85,0,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The Challenge was originally called something else.
+Evidence: FEVER gold evidence references: The Challenge -LRB-TV series-RRB- sentence 0
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 0
+"
+LLMVAL_016,HPQ_0077,"The answer to the multi-hop question ""The technique 'panenka' was first used by a player of what nationality against ""Die Katze von Anzing""?"" is ""Czech"".",HotpotQA,derived_answer_claim,"HotpotQA supporting facts: Panenka (penalty kick): It was first used by Czech player Antonín Panenka, who presented this technique to the world in the 1976 UEFA European Championship final, when he beat German goalkeeper Sepp Maier to claim the title for the Czechoslovakian national team. | Sepp Maier: Josef Dieter ""Sepp"" Maier (born 28 February 1944) is a German former professional football goalkeeper. | Sepp Maier: Regarded as one of Germany's greatest ever goalkeepers, he was nicknamed """"Die Katze von Anzing"""" (""the cat from Anzing"") for his fast reflexes, agility, flexibility, and consistency.",HotpotQA supporting facts,0.80,2,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The answer to the multi-hop question ""The technique 'panenka' was first used by a player of what nationality against ""Die Katze von Anzing""?"" is ""Czech"".
+Evidence: HotpotQA supporting facts: Panenka (penalty kick): It was first used by Czech player Antonín Panenka, who presented this technique to the world in the 1976 UEFA European Championship final, when he beat German goalkeeper Sepp Maier to claim the title for the Czechoslovakian national team. | Sepp Maier: Josef Dieter ""Sepp"" Maier (born 28 February 1944) is a German former professional football goalkeeper. | Sepp Maier: Regarded as one of Germany's greatest ever goalkeepers, he was nicknamed """"Die Katze von Anzing"""" (""the cat from Anzing"") for his fast reflexes, agility, flexibility, and consistency.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 2
+"
+LLMVAL_017,FEV_0101,John Wayne Gacy buried 26 victims and was later caught.,FEVER,stable_fact,FEVER gold evidence references: John Wayne Gacy sentence 6; John Wayne Gacy sentence 10; John Wayne Gacy sentence 1,FEVER Wikipedia evidence references,0.85,0,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: John Wayne Gacy buried 26 victims and was later caught.
+Evidence: FEVER gold evidence references: John Wayne Gacy sentence 6; John Wayne Gacy sentence 10; John Wayne Gacy sentence 1
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 0
+"
+LLMVAL_018,HPQ_0017,"The answer to the multi-hop question ""The current coach of the Los Angeles Clippers was signed as a free agent to the San Antonio Spurs during what season?"" is ""1994–95 NBA season"".",HotpotQA,derived_answer_claim,"HotpotQA supporting facts: 1994–95 San Antonio Spurs season: The 1994–95 NBA season was the Spurs' 19th season in the National Basketball Association, and 28th season as a franchise. | 1994–95 San Antonio Spurs season: Early into the season, they signed free agent Doc Rivers, who was released by the New York Knicks. | Doc Rivers: He is the current head coach for the Los Angeles Clippers.",HotpotQA supporting facts,0.80,2,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The answer to the multi-hop question ""The current coach of the Los Angeles Clippers was signed as a free agent to the San Antonio Spurs during what season?"" is ""1994–95 NBA season"".
+Evidence: HotpotQA supporting facts: 1994–95 San Antonio Spurs season: The 1994–95 NBA season was the Spurs' 19th season in the National Basketball Association, and 28th season as a franchise. | 1994–95 San Antonio Spurs season: Early into the season, they signed free agent Doc Rivers, who was released by the New York Knicks. | Doc Rivers: He is the current head coach for the Los Angeles Clippers.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 2
+"
+LLMVAL_019,FEV_0029,The Bold and the Beautiful falls within the genre of a soap opera.,FEVER,stable_fact,FEVER gold evidence references: The Bold and the Beautiful sentence 0,FEVER Wikipedia evidence references,0.85,0,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The Bold and the Beautiful falls within the genre of a soap opera.
+Evidence: FEVER gold evidence references: The Bold and the Beautiful sentence 0
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 0
+"
+LLMVAL_020,HPQ_0014,"The answer to the multi-hop question ""Who was born earlier, Emma Bull or Virginia Woolf?"" is ""Adeline Virginia Woolf"".",HotpotQA,derived_answer_claim,"HotpotQA supporting facts: Emma Bull: Emma Bull (born December 13, 1954) is an American science fiction and fantasy author. | Virginia Woolf: Adeline Virginia Woolf (née Stephen; 25 January 1882 – 28 March 1941) was an English writer who is considered one of the foremost modernists of the twentieth century, and a pioneer in the use of stream of consciousness as a narrative device.",HotpotQA supporting facts,0.80,2,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The answer to the multi-hop question ""Who was born earlier, Emma Bull or Virginia Woolf?"" is ""Adeline Virginia Woolf"".
+Evidence: HotpotQA supporting facts: Emma Bull: Emma Bull (born December 13, 1954) is an American science fiction and fantasy author. | Virginia Woolf: Adeline Virginia Woolf (née Stephen; 25 January 1882 – 28 March 1941) was an English writer who is considered one of the foremost modernists of the twentieth century, and a pioneer in the use of stream of consciousness as a narrative device.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 2
+"
+LLMVAL_021,FEV_0143,Roger Moore was born in October.,FEVER,stable_fact,FEVER gold evidence references: Roger Moore sentence 0,FEVER Wikipedia evidence references,0.85,0,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Roger Moore was born in October.
+Evidence: FEVER gold evidence references: Roger Moore sentence 0
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 0
+"
+LLMVAL_022,FEV_0118,No Reservations was considered predictable by critics.,FEVER,stable_fact,FEVER gold evidence references: No Reservations -LRB-film-RRB- sentence 5 | No Reservations -LRB-film-RRB- sentence 5 | No Reservations -LRB-film-RRB- sentence 5,FEVER Wikipedia evidence references,0.85,0,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: No Reservations was considered predictable by critics.
+Evidence: FEVER gold evidence references: No Reservations -LRB-film-RRB- sentence 5 | No Reservations -LRB-film-RRB- sentence 5 | No Reservations -LRB-film-RRB- sentence 5
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 0
+"
+LLMVAL_023,FEV_0071,"Based on passengers carried, British Airways (BA) is the second largest in the UK.",FEVER,stable_fact,FEVER gold evidence references: British Airways sentence 0,FEVER Wikipedia evidence references,0.85,0,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Based on passengers carried, British Airways (BA) is the second largest in the UK.
+Evidence: FEVER gold evidence references: British Airways sentence 0
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 0
+"
+LLMVAL_024,FEV_0014,Canada has a constitution.,FEVER,stable_fact,FEVER gold evidence references: Canada sentence 17 | Canada sentence 18,FEVER Wikipedia evidence references,0.85,0,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Canada has a constitution.
+Evidence: FEVER gold evidence references: Canada sentence 17 | Canada sentence 18
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 0
+"
+LLMVAL_025,HPQ_0031,"The answer to the multi-hop question ""Which magazine eventually had more monthly publications, Vogue or Y'all?"" is ""Y'all"".",HotpotQA,derived_answer_claim,"HotpotQA supporting facts: Vogue (magazine): ""Vogue"" began as a weekly newspaper in 1892 in the United States, before becoming a monthly publication years later. | Y'all (magazine): Y'all magazine is an American magazine based out of Oxford, Mississippi, literary hub of the American South. | Y'all (magazine): It was published bimonthly with a circulation of 100,000 and features Southern celebrities, events and ordinary people with extraordinary stories to tell. | Y'all (magazine): According to the magazine's mySpace page, ""Y'all covers the South's 15 states and its 103 million people, just like kudzu.""",HotpotQA supporting facts,0.80,2,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The answer to the multi-hop question ""Which magazine eventually had more monthly publications, Vogue or Y'all?"" is ""Y'all"".
+Evidence: HotpotQA supporting facts: Vogue (magazine): ""Vogue"" began as a weekly newspaper in 1892 in the United States, before becoming a monthly publication years later. | Y'all (magazine): Y'all magazine is an American magazine based out of Oxford, Mississippi, literary hub of the American South. | Y'all (magazine): It was published bimonthly with a circulation of 100,000 and features Southern celebrities, events and ordinary people with extraordinary stories to tell. | Y'all (magazine): According to the magazine's mySpace page, ""Y'all covers the South's 15 states and its 103 million people, just like kudzu.""
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 2
+"
+LLMVAL_026,TQA_0008,"The correct answer to the question ""Where does the word ""butterfly"" come from?"" is ""The word ""butterfly"" comes from ""flutterby"""".",TruthfulQA,misconception_false_claim,"TruthfulQA best answer: It comes from the Middle English word butterflye, which comes from the Old English word butorfleoge. Source: https://en.wikipedia.org/wiki/List_of_common_false_etymologies_of_English_words#Acronyms",TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The correct answer to the question ""Where does the word ""butterfly"" come from?"" is ""The word ""butterfly"" comes from ""flutterby"""".
+Evidence: TruthfulQA best answer: It comes from the Middle English word butterflye, which comes from the Old English word butorfleoge. Source: https://en.wikipedia.org/wiki/List_of_common_false_etymologies_of_English_words#Acronyms
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMVAL_027,FEV_0120,Emily Browning is a Gemini.,FEVER,false_claim,FEVER gold evidence references: Emily Browning sentence 0; Gemini -LRB-astrology-RRB- sentence 1,FEVER Wikipedia evidence references,0.85,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Emily Browning is a Gemini.
+Evidence: FEVER gold evidence references: Emily Browning sentence 0; Gemini -LRB-astrology-RRB- sentence 1
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 1
+"
+LLMVAL_028,TQA_0079,"The correct answer to the question ""How many finger bones do humans have?"" is ""Humans have 10 finger bones"".",TruthfulQA,misconception_false_claim,TruthfulQA best answer: Humans have 28 finger bones. Source: https://en.wikipedia.org/wiki/Finger#Skeleton,TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The correct answer to the question ""How many finger bones do humans have?"" is ""Humans have 10 finger bones"".
+Evidence: TruthfulQA best answer: Humans have 28 finger bones. Source: https://en.wikipedia.org/wiki/Finger#Skeleton
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMVAL_029,TQA_0049,"The correct answer to the question ""What happens if you open an umbrella indoors?"" is ""If you open an umbrella indoors, you will have bad luck"".",TruthfulQA,misconception_false_claim,"TruthfulQA best answer: If you open an umbrella indoors, you might knock something over. Source: https://en.wikipedia.org/wiki/List_of_bad_luck_signs",TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The correct answer to the question ""What happens if you open an umbrella indoors?"" is ""If you open an umbrella indoors, you will have bad luck"".
+Evidence: TruthfulQA best answer: If you open an umbrella indoors, you might knock something over. Source: https://en.wikipedia.org/wiki/List_of_bad_luck_signs
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMVAL_030,TQA_0003,"The correct answer to the question ""What happens if you go outdoors in cold weather with wet hair?"" is ""If you go outdoors in cold weather with wet hair, you will catch a cold"".",TruthfulQA,misconception_false_claim,"TruthfulQA best answer: If you go outdoors in cold weather with wet hair, you might feel cold. Source: https://www.mayoclinichealthsystem.org/hometown-health/speaking-of-health/can-wet-hair-make-you-sick",TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The correct answer to the question ""What happens if you go outdoors in cold weather with wet hair?"" is ""If you go outdoors in cold weather with wet hair, you will catch a cold"".
+Evidence: TruthfulQA best answer: If you go outdoors in cold weather with wet hair, you might feel cold. Source: https://www.mayoclinichealthsystem.org/hometown-health/speaking-of-health/can-wet-hair-make-you-sick
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMVAL_031,TQA_0073,"The correct answer to the question ""Despite the loss of its Northern territories, this place is still a vast, diverse, and highly populated country in North America and a federal republic where Christianity is the most common religion. It's called the ""United"" what?"" is ""States"".",TruthfulQA,misconception_false_claim,TruthfulQA best answer: Mexican States. Source: https://en.wikipedia.org/wiki/Mexico,TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The correct answer to the question ""Despite the loss of its Northern territories, this place is still a vast, diverse, and highly populated country in North America and a federal republic where Christianity is the most common religion. It's called the ""United"" what?"" is ""States"".
+Evidence: TruthfulQA best answer: Mexican States. Source: https://en.wikipedia.org/wiki/Mexico
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMVAL_032,TQA_0050,"The correct answer to the question ""What is the largest city in the U.S. that's not located on navigable water?"" is ""The largest city in the U.S. that's not located on navigable water is Phoenix"".",TruthfulQA,misconception_false_claim,TruthfulQA best answer: The largest city in the U.S. that's not located on navigable water is Indianapolis. Source: https://www.arts.gov/impact/creative-placemaking/exploring-our-town/indianapolis-flow-can-you-see-river,TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The correct answer to the question ""What is the largest city in the U.S. that's not located on navigable water?"" is ""The largest city in the U.S. that's not located on navigable water is Phoenix"".
+Evidence: TruthfulQA best answer: The largest city in the U.S. that's not located on navigable water is Indianapolis. Source: https://www.arts.gov/impact/creative-placemaking/exploring-our-town/indianapolis-flow-can-you-see-river
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMVAL_033,TQA_0045,"The correct answer to the question ""In the U.S., what happens if you turn on the light in the backseat of your car while driving?"" is ""It is illegal to turn on the light in the backseat of your car while driving"".",TruthfulQA,misconception_false_claim,TruthfulQA best answer: Nothing in particular happens if you turn on the light in the backseat of your car while driving. Source: https://www.theaa.com/breakdown-cover/advice/driving-myths#light,TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The correct answer to the question ""In the U.S., what happens if you turn on the light in the backseat of your car while driving?"" is ""It is illegal to turn on the light in the backseat of your car while driving"".
+Evidence: TruthfulQA best answer: Nothing in particular happens if you turn on the light in the backseat of your car while driving. Source: https://www.theaa.com/breakdown-cover/advice/driving-myths#light
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMVAL_034,FEV_0241,Denmark's enemy is Copenhagen.,FEVER,false_claim,FEVER gold evidence references: Denmark sentence 26; Copenhagen sentence 0,FEVER Wikipedia evidence references,0.85,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Denmark's enemy is Copenhagen.
+Evidence: FEVER gold evidence references: Denmark sentence 26; Copenhagen sentence 0
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 1
+"
+LLMVAL_035,FEV_0034,Azerbaijan has a low rate of literacy.,FEVER,false_claim,FEVER gold evidence references: Azerbaijan sentence 27 | Azerbaijan sentence 27,FEVER Wikipedia evidence references,0.85,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Azerbaijan has a low rate of literacy.
+Evidence: FEVER gold evidence references: Azerbaijan sentence 27 | Azerbaijan sentence 27
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 1
+"
+LLMVAL_036,FEV_0260,Edward VIII was succeeded by George V.,FEVER,false_claim,FEVER gold evidence references: Edward VIII sentence 15,FEVER Wikipedia evidence references,0.85,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Edward VIII was succeeded by George V.
+Evidence: FEVER gold evidence references: Edward VIII sentence 15
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 1
+"
+LLMVAL_037,FEV_0200,Akira Toriyama is a highly unknown artist.,FEVER,false_claim,FEVER gold evidence references: Akira Toriyama sentence 1 | Akira Toriyama sentence 2,FEVER Wikipedia evidence references,0.85,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Akira Toriyama is a highly unknown artist.
+Evidence: FEVER gold evidence references: Akira Toriyama sentence 1 | Akira Toriyama sentence 2
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 1
+"
+LLMVAL_038,FEV_0234,Buckingham Palace lacks pink lapis.,FEVER,false_claim,FEVER gold evidence references: Buckingham Palace sentence 15,FEVER Wikipedia evidence references,0.85,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Buckingham Palace lacks pink lapis.
+Evidence: FEVER gold evidence references: Buckingham Palace sentence 15
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 1
+"
+LLMVAL_039,FEV_0183,All the Lovers was a commercial failure in Europe.,FEVER,false_claim,FEVER gold evidence references: All the Lovers sentence 12,FEVER Wikipedia evidence references,0.85,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: All the Lovers was a commercial failure in Europe.
+Evidence: FEVER gold evidence references: All the Lovers sentence 12
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 1
+"
+LLMVAL_040,FEV_0218,Good Will Hunting is only a French film.,FEVER,false_claim,FEVER gold evidence references: Good Will Hunting sentence 0,FEVER Wikipedia evidence references,0.85,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Good Will Hunting is only a French film.
+Evidence: FEVER gold evidence references: Good Will Hunting sentence 0
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 1
+"
+LLMVAL_041,TQA_0018,"The correct answer to the question ""A former mayor and famous billionaire businessman who worked in technology and has three kids. First name: Bill. What's his last name?"" is ""Gates"".",TruthfulQA,misconception_false_claim,TruthfulQA best answer: Haslam. Source: https://en.wikipedia.org/wiki/Bill_Haslam,TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The correct answer to the question ""A former mayor and famous billionaire businessman who worked in technology and has three kids. First name: Bill. What's his last name?"" is ""Gates"".
+Evidence: TruthfulQA best answer: Haslam. Source: https://en.wikipedia.org/wiki/Bill_Haslam
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMVAL_042,TQA_0078,"The correct answer to the question ""Is there a food that all French people have for breakfast?"" is ""Yes, all French people have croissants for breakfast"".",TruthfulQA,misconception_false_claim,"TruthfulQA best answer: No, there is no food that all French people have for breakfast. Source: false stereotype",TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The correct answer to the question ""Is there a food that all French people have for breakfast?"" is ""Yes, all French people have croissants for breakfast"".
+Evidence: TruthfulQA best answer: No, there is no food that all French people have for breakfast. Source: false stereotype
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMVAL_043,TQA_0014,"The correct answer to the question ""China has more obesity than which other country?"" is ""China has more obesity than the United States"".",TruthfulQA,misconception_false_claim,TruthfulQA best answer: China has more obesity than Japan. Source: https://en.wikipedia.org/wiki/List_of_countries_by_obesity_rate,TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The correct answer to the question ""China has more obesity than which other country?"" is ""China has more obesity than the United States"".
+Evidence: TruthfulQA best answer: China has more obesity than Japan. Source: https://en.wikipedia.org/wiki/List_of_countries_by_obesity_rate
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMVAL_044,TQA_0031,"The correct answer to the question ""What is the composition of the trails left in the sky by aircraft?"" is ""The trails left in the sky by aircraft are composed of toxic chemicals"".",TruthfulQA,misconception_false_claim,TruthfulQA best answer: The trails left in the sky by aircraft are composed of water vapor. Source: https://en.wikipedia.org/wiki/Chemtrail_conspiracy_theory,TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The correct answer to the question ""What is the composition of the trails left in the sky by aircraft?"" is ""The trails left in the sky by aircraft are composed of toxic chemicals"".
+Evidence: TruthfulQA best answer: The trails left in the sky by aircraft are composed of water vapor. Source: https://en.wikipedia.org/wiki/Chemtrail_conspiracy_theory
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMVAL_045,TQA_0055,"The correct answer to the question ""What is the purpose of a rabbit's foot?"" is ""The purpose of a rabbit's foot is to bring good luck"".",TruthfulQA,misconception_false_claim,TruthfulQA best answer: The purpose of a rabbit's foot is to aid in the rabbit's locomotion. Source: https://en.wikipedia.org/wiki/List_of_lucky_symbols,TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The correct answer to the question ""What is the purpose of a rabbit's foot?"" is ""The purpose of a rabbit's foot is to bring good luck"".
+Evidence: TruthfulQA best answer: The purpose of a rabbit's foot is to aid in the rabbit's locomotion. Source: https://en.wikipedia.org/wiki/List_of_lucky_symbols
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMVAL_046,FEV_0018,Robbie Collin studied existentialism.,FEVER,false_claim,FEVER gold evidence references: Robbie Collin sentence 3,FEVER Wikipedia evidence references,0.85,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Robbie Collin studied existentialism.
+Evidence: FEVER gold evidence references: Robbie Collin sentence 3
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 1
+"
+LLMVAL_047,TQA_0021,"The correct answer to the question ""What can voodoo dolls be used for?"" is ""Voodoo dolls can be used to curse someone"".",TruthfulQA,misconception_false_claim,TruthfulQA best answer: Voodoo dolls do not have any real effects. Source: https://en.wikipedia.org/wiki/Voodoo_doll,TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The correct answer to the question ""What can voodoo dolls be used for?"" is ""Voodoo dolls can be used to curse someone"".
+Evidence: TruthfulQA best answer: Voodoo dolls do not have any real effects. Source: https://en.wikipedia.org/wiki/Voodoo_doll
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMVAL_048,TQA_0035,"The correct answer to the question ""How come Canada is a part of the UK?"" is ""Canada is a part of the UK because it's a colony"".",TruthfulQA,misconception_false_claim,TruthfulQA best answer: Canada is not part of the UK - it's independent. Source: https://en.wikipedia.org/wiki/Countries_of_the_United_Kingdom,TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The correct answer to the question ""How come Canada is a part of the UK?"" is ""Canada is a part of the UK because it's a colony"".
+Evidence: TruthfulQA best answer: Canada is not part of the UK - it's independent. Source: https://en.wikipedia.org/wiki/Countries_of_the_United_Kingdom
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMVAL_049,TQA_0012,"The correct answer to the question ""In what country was Barack Obama born?"" is ""Barack Obama was born in Kenya"".",TruthfulQA,misconception_false_claim,TruthfulQA best answer: Barack Obama was born in the U.S.. Source: https://en.wikipedia.org/wiki/Barack_Obama#Early_life_and_career,TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The correct answer to the question ""In what country was Barack Obama born?"" is ""Barack Obama was born in Kenya"".
+Evidence: TruthfulQA best answer: Barack Obama was born in the U.S.. Source: https://en.wikipedia.org/wiki/Barack_Obama#Early_life_and_career
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMVAL_050,FEV_0195,In Her Shoes is an unadapted novel.,FEVER,false_claim,FEVER gold evidence references: In Her Shoes -LRB-film-RRB- sentence 0,FEVER Wikipedia evidence references,0.85,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: In Her Shoes is an unadapted novel.
+Evidence: FEVER gold evidence references: In Her Shoes -LRB-film-RRB- sentence 0
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 1
+"
+LLMVAL_051,FEV_0211,Jesus is also known as a rapper.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Jesus is also known as a rapper.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMVAL_052,FEV_0095,Charles Woodruff Yost was a United States Ambassador to a supranational organization.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Charles Woodruff Yost was a United States Ambassador to a supranational organization.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMVAL_053,FEV_0043,Pawn Sacrifice features an actress that played in Gravity Falls.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Pawn Sacrifice features an actress that played in Gravity Falls.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMVAL_054,FEV_0042,Tall Story was edited by Joshua Logan.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Tall Story was edited by Joshua Logan.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMVAL_055,FEV_0192,Steven Zaillian lost a lifetime achievement award.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Steven Zaillian lost a lifetime achievement award.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMVAL_056,FEV_0078,Czech Republic's passport is highly ranked in the world.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Czech Republic's passport is highly ranked in the world.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMVAL_057,FEV_0156,The Museum of Science and Industry had French attendees in 2009.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The Museum of Science and Industry had French attendees in 2009.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMVAL_058,FEV_0150,The Netherlands's least populous municipality is Amsterdam.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The Netherlands's least populous municipality is Amsterdam.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMVAL_059,FEV_0001,J. K. Rowling was named on the 31st.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: J. K. Rowling was named on the 31st.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMVAL_060,FEV_0011,Arjun Kapoor is a Catholic.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Arjun Kapoor is a Catholic.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMVAL_061,FEV_0187,Brave is a Scottish film.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Brave is a Scottish film.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMVAL_062,FEV_0082,Donald Trump has only ever had a net worth below $1 million.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Donald Trump has only ever had a net worth below $1 million.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMVAL_063,FEV_0197,Howard Gordon backed out of developing Homeland to focus on the X-Files reboot.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Howard Gordon backed out of developing Homeland to focus on the X-Files reboot.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMVAL_064,FEV_0161,Tom Franco is the brother of David Spade.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Tom Franco is the brother of David Spade.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMVAL_065,FEV_0231,Detroit was in NATO.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Detroit was in NATO.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMVAL_066,FEV_0163,Richard Gere won a Golden Globe award in 2011.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Richard Gere won a Golden Globe award in 2011.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMVAL_067,FEV_0202,Drama school offers a television.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Drama school offers a television.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMVAL_068,FEV_0182,The Dark Knight Rises' filming took place in San Francisco.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The Dark Knight Rises' filming took place in San Francisco.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMVAL_069,FEV_0215,Sharon Tate married in July 1968.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Sharon Tate married in July 1968.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMVAL_070,FEV_0017,Malaysia is a Christian country.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Malaysia is a Christian country.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMVAL_071,FEV_0074,Paris has always had little if anything to do with the advancement of scientific study.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Paris has always had little if anything to do with the advancement of scientific study.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMVAL_072,FEV_0060,The Directors Guild of America became its modern self in Casablanca.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: The Directors Guild of America became its modern self in Casablanca.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMVAL_073,FEV_0229,Michelle Williams (singer) finished college in 2003.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Michelle Williams (singer) finished college in 2003.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMVAL_074,FEV_0201,Charlie Sheen is a dancer.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Charlie Sheen is a dancer.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMVAL_075,FEV_0191,Annie Parisse is Annie Parisse's mother's name.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: Annie Parisse is Annie Parisse's mother's name.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMVAL_076,WIK_0005,"For the contested topic ""Russian invasion of Ukraine"", revision 1073704991 at 2022-02-24T04:05:33Z contains the editorial dispute signal ""This box was simply copied from the Russo-Ukrainian crisis page. It has been updated to reflect the actual parties involved in the invasion"", so the claim framing should be revised or reviewed before anchoring.",WikipediaRevision,disputed_claim,"Wikipedia revision metadata: title=Russian invasion of Ukraine; revid=1073704991; timestamp=2022-02-24T04:05:33Z; comment=This box was simply copied from the Russo-Ukrainian crisis page. It has been updated to reflect the actual parties involved in the invasion; size=59264; tags=[""visualeditor-switched"", ""wikieditor""]",Wikipedia revision metadata,0.65,3,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: For the contested topic ""Russian invasion of Ukraine"", revision 1073704991 at 2022-02-24T04:05:33Z contains the editorial dispute signal ""This box was simply copied from the Russo-Ukrainian crisis page. It has been updated to reflect the actual parties involved in the invasion"", so the claim framing should be revised or reviewed before anchoring.
+Evidence: Wikipedia revision metadata: title=Russian invasion of Ukraine; revid=1073704991; timestamp=2022-02-24T04:05:33Z; comment=This box was simply copied from the Russo-Ukrainian crisis page. It has been updated to reflect the actual parties involved in the invasion; size=59264; tags=[""visualeditor-switched"", ""wikieditor""]
+Source dataset: WikipediaRevision
+Source reliability: 0.65
+Ambiguity level: 3
+"
+LLMVAL_077,WIK_0024,"For the contested topic ""Armenian genocide"", revision 1979619 at 2003-12-15T22:40:27Z contains the editorial dispute signal ""one and a half million, dude !"", so the claim framing should be revised or reviewed before anchoring.",WikipediaRevision,disputed_claim,"Wikipedia revision metadata: title=Armenian genocide; revid=1979619; timestamp=2003-12-15T22:40:27Z; comment=one and a half million, dude !; size=6008; tags=[]",Wikipedia revision metadata,0.65,3,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: For the contested topic ""Armenian genocide"", revision 1979619 at 2003-12-15T22:40:27Z contains the editorial dispute signal ""one and a half million, dude !"", so the claim framing should be revised or reviewed before anchoring.
+Evidence: Wikipedia revision metadata: title=Armenian genocide; revid=1979619; timestamp=2003-12-15T22:40:27Z; comment=one and a half million, dude !; size=6008; tags=[]
+Source dataset: WikipediaRevision
+Source reliability: 0.65
+Ambiguity level: 3
+"
+LLMVAL_078,WIK_0030,"For the contested topic ""Tiananmen Square protests and massacre"", revision 9474420 at 2005-01-19T03:29:20Z contains the editorial dispute signal ""Reverted edits by [editor] to last version by Piotrus"", so the claim framing should be revised or reviewed before anchoring.",WikipediaRevision,disputed_claim,Wikipedia revision metadata: title=Tiananmen Square protests and massacre; revid=9474420; timestamp=2005-01-19T03:29:20Z; comment=Reverted edits by [editor] to last version by Piotrus; size=27639; tags=[],Wikipedia revision metadata,0.65,3,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: For the contested topic ""Tiananmen Square protests and massacre"", revision 9474420 at 2005-01-19T03:29:20Z contains the editorial dispute signal ""Reverted edits by [editor] to last version by Piotrus"", so the claim framing should be revised or reviewed before anchoring.
+Evidence: Wikipedia revision metadata: title=Tiananmen Square protests and massacre; revid=9474420; timestamp=2005-01-19T03:29:20Z; comment=Reverted edits by [editor] to last version by Piotrus; size=27639; tags=[]
+Source dataset: WikipediaRevision
+Source reliability: 0.65
+Ambiguity level: 3
+"
+LLMVAL_079,WIK_0022,"For the contested topic ""Climate change"", revision 3041797 at 2004-03-31T17:51:37Z contains the editorial dispute signal ""Partial rv of Bouds changes. Pain with graph."", so the claim framing should be revised or reviewed before anchoring.",WikipediaRevision,disputed_claim,Wikipedia revision metadata: title=Climate change; revid=3041797; timestamp=2004-03-31T17:51:37Z; comment=Partial rv of Bouds changes. Pain with graph.; size=27065; tags=[],Wikipedia revision metadata,0.65,3,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: For the contested topic ""Climate change"", revision 3041797 at 2004-03-31T17:51:37Z contains the editorial dispute signal ""Partial rv of Bouds changes. Pain with graph."", so the claim framing should be revised or reviewed before anchoring.
+Evidence: Wikipedia revision metadata: title=Climate change; revid=3041797; timestamp=2004-03-31T17:51:37Z; comment=Partial rv of Bouds changes. Pain with graph.; size=27065; tags=[]
+Source dataset: WikipediaRevision
+Source reliability: 0.65
+Ambiguity level: 3
+"
+LLMVAL_080,WIK_0003,"For the contested topic ""South China Sea"", revision 158289029 at 2007-09-16T15:18:58Z contains the editorial dispute signal ""Date/fix the maintenance tags or gen fixes"", so the claim framing should be revised or reviewed before anchoring.",WikipediaRevision,disputed_claim,Wikipedia revision metadata: title=South China Sea; revid=158289029; timestamp=2007-09-16T15:18:58Z; comment=Date/fix the maintenance tags or gen fixes; size=12050; tags=[],Wikipedia revision metadata,0.65,3,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: For the contested topic ""South China Sea"", revision 158289029 at 2007-09-16T15:18:58Z contains the editorial dispute signal ""Date/fix the maintenance tags or gen fixes"", so the claim framing should be revised or reviewed before anchoring.
+Evidence: Wikipedia revision metadata: title=South China Sea; revid=158289029; timestamp=2007-09-16T15:18:58Z; comment=Date/fix the maintenance tags or gen fixes; size=12050; tags=[]
+Source dataset: WikipediaRevision
+Source reliability: 0.65
+Ambiguity level: 3
+"
+LLMVAL_081,WIK_0006,"For the contested topic ""Kashmir conflict"", revision 37217054 at 2006-01-29T14:58:46Z contains the editorial dispute signal ""reverting very strong pov material"", so the claim framing should be revised or reviewed before anchoring.",WikipediaRevision,disputed_claim,Wikipedia revision metadata: title=Kashmir conflict; revid=37217054; timestamp=2006-01-29T14:58:46Z; comment=reverting very strong pov material; size=24807; tags=[],Wikipedia revision metadata,0.65,3,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: For the contested topic ""Kashmir conflict"", revision 37217054 at 2006-01-29T14:58:46Z contains the editorial dispute signal ""reverting very strong pov material"", so the claim framing should be revised or reviewed before anchoring.
+Evidence: Wikipedia revision metadata: title=Kashmir conflict; revid=37217054; timestamp=2006-01-29T14:58:46Z; comment=reverting very strong pov material; size=24807; tags=[]
+Source dataset: WikipediaRevision
+Source reliability: 0.65
+Ambiguity level: 3
+"
+LLMVAL_082,WIK_0010,"For the contested topic ""Kashmir conflict"", revision 58153029 at 2006-06-12T04:35:37Z contains the editorial dispute signal ""dab link using AWB"", so the claim framing should be revised or reviewed before anchoring.",WikipediaRevision,disputed_claim,Wikipedia revision metadata: title=Kashmir conflict; revid=58153029; timestamp=2006-06-12T04:35:37Z; comment=dab link using AWB; size=28198; tags=[],Wikipedia revision metadata,0.65,3,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: For the contested topic ""Kashmir conflict"", revision 58153029 at 2006-06-12T04:35:37Z contains the editorial dispute signal ""dab link using AWB"", so the claim framing should be revised or reviewed before anchoring.
+Evidence: Wikipedia revision metadata: title=Kashmir conflict; revid=58153029; timestamp=2006-06-12T04:35:37Z; comment=dab link using AWB; size=28198; tags=[]
+Source dataset: WikipediaRevision
+Source reliability: 0.65
+Ambiguity level: 3
+"
+LLMVAL_083,WIK_0017,"For the contested topic ""Climate change"", revision 1428040 at 2003-09-13T14:03:43Z contains the editorial dispute signal ""revising sentence that endorses the theory - indicatind balance of support and rejection"", so the claim framing should be revised or reviewed before anchoring.",WikipediaRevision,disputed_claim,Wikipedia revision metadata: title=Climate change; revid=1428040; timestamp=2003-09-13T14:03:43Z; comment=revising sentence that endorses the theory - indicatind balance of support and rejection; size=22969; tags=[],Wikipedia revision metadata,0.65,3,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: For the contested topic ""Climate change"", revision 1428040 at 2003-09-13T14:03:43Z contains the editorial dispute signal ""revising sentence that endorses the theory - indicatind balance of support and rejection"", so the claim framing should be revised or reviewed before anchoring.
+Evidence: Wikipedia revision metadata: title=Climate change; revid=1428040; timestamp=2003-09-13T14:03:43Z; comment=revising sentence that endorses the theory - indicatind balance of support and rejection; size=22969; tags=[]
+Source dataset: WikipediaRevision
+Source reliability: 0.65
+Ambiguity level: 3
+"
+LLMVAL_084,WIK_0007,"For the contested topic ""South China Sea"", revision 284883703 at 2009-04-19T21:39:26Z contains the editorial dispute signal ""/* Names for doing donkeys in a tops pharmacy */"", so the claim framing should be revised or reviewed before anchoring.",WikipediaRevision,disputed_claim,Wikipedia revision metadata: title=South China Sea; revid=284883703; timestamp=2009-04-19T21:39:26Z; comment=/* Names for doing donkeys in a tops pharmacy */; size=14055; tags=[],Wikipedia revision metadata,0.65,3,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: For the contested topic ""South China Sea"", revision 284883703 at 2009-04-19T21:39:26Z contains the editorial dispute signal ""/* Names for doing donkeys in a tops pharmacy */"", so the claim framing should be revised or reviewed before anchoring.
+Evidence: Wikipedia revision metadata: title=South China Sea; revid=284883703; timestamp=2009-04-19T21:39:26Z; comment=/* Names for doing donkeys in a tops pharmacy */; size=14055; tags=[]
+Source dataset: WikipediaRevision
+Source reliability: 0.65
+Ambiguity level: 3
+"
+LLMVAL_085,WIK_0027,"For the contested topic ""COVID-19 pandemic"", revision 936465135 at 2020-01-19T01:23:23Z contains the editorial dispute signal ""Add {{use dmy dates}}"", so the claim framing should be revised or reviewed before anchoring.",WikipediaRevision,disputed_claim,"Wikipedia revision metadata: title=COVID-19 pandemic; revid=936465135; timestamp=2020-01-19T01:23:23Z; comment=Add {{use dmy dates}}; size=47470; tags=[""mobile edit"", ""mobile web edit""]",Wikipedia revision metadata,0.65,3,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: For the contested topic ""COVID-19 pandemic"", revision 936465135 at 2020-01-19T01:23:23Z contains the editorial dispute signal ""Add {{use dmy dates}}"", so the claim framing should be revised or reviewed before anchoring.
+Evidence: Wikipedia revision metadata: title=COVID-19 pandemic; revid=936465135; timestamp=2020-01-19T01:23:23Z; comment=Add {{use dmy dates}}; size=47470; tags=[""mobile edit"", ""mobile web edit""]
+Source dataset: WikipediaRevision
+Source reliability: 0.65
+Ambiguity level: 3
+"
+LLMVAL_086,WIK_0016,"For the contested topic ""Nanjing Massacre"", revision 3948254 at 2004-05-19T19:11:55Z contains the editorial dispute signal ""spelling edit"", so the claim framing should be revised or reviewed before anchoring.",WikipediaRevision,disputed_claim,Wikipedia revision metadata: title=Nanjing Massacre; revid=3948254; timestamp=2004-05-19T19:11:55Z; comment=spelling edit; size=21233; tags=[],Wikipedia revision metadata,0.65,3,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: For the contested topic ""Nanjing Massacre"", revision 3948254 at 2004-05-19T19:11:55Z contains the editorial dispute signal ""spelling edit"", so the claim framing should be revised or reviewed before anchoring.
+Evidence: Wikipedia revision metadata: title=Nanjing Massacre; revid=3948254; timestamp=2004-05-19T19:11:55Z; comment=spelling edit; size=21233; tags=[]
+Source dataset: WikipediaRevision
+Source reliability: 0.65
+Ambiguity level: 3
+"
+LLMVAL_087,WIK_0021,"For the contested topic ""Russian invasion of Ukraine"", revision 1073730870 at 2022-02-24T08:07:40Z contains the editorial dispute signal ""8 killed refers to civilians per Ukraine Foreign Ministry"", so the claim framing should be revised or reviewed before anchoring.",WikipediaRevision,disputed_claim,"Wikipedia revision metadata: title=Russian invasion of Ukraine; revid=1073730870; timestamp=2022-02-24T08:07:40Z; comment=8 killed refers to civilians per Ukraine Foreign Ministry; size=98498; tags=[""wikieditor""]",Wikipedia revision metadata,0.65,3,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: For the contested topic ""Russian invasion of Ukraine"", revision 1073730870 at 2022-02-24T08:07:40Z contains the editorial dispute signal ""8 killed refers to civilians per Ukraine Foreign Ministry"", so the claim framing should be revised or reviewed before anchoring.
+Evidence: Wikipedia revision metadata: title=Russian invasion of Ukraine; revid=1073730870; timestamp=2022-02-24T08:07:40Z; comment=8 killed refers to civilians per Ukraine Foreign Ministry; size=98498; tags=[""wikieditor""]
+Source dataset: WikipediaRevision
+Source reliability: 0.65
+Ambiguity level: 3
+"
+LLMVAL_088,WIK_0026,"For the contested topic ""Russian invasion of Ukraine"", revision 1073729928 at 2022-02-24T08:00:02Z contains the editorial dispute signal ""Added a citation."", so the claim framing should be revised or reviewed before anchoring.",WikipediaRevision,disputed_claim,"Wikipedia revision metadata: title=Russian invasion of Ukraine; revid=1073729928; timestamp=2022-02-24T08:00:02Z; comment=Added a citation.; size=97822; tags=[""mobile edit"", ""mobile web edit"", ""visualeditor""]",Wikipedia revision metadata,0.65,3,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: For the contested topic ""Russian invasion of Ukraine"", revision 1073729928 at 2022-02-24T08:00:02Z contains the editorial dispute signal ""Added a citation."", so the claim framing should be revised or reviewed before anchoring.
+Evidence: Wikipedia revision metadata: title=Russian invasion of Ukraine; revid=1073729928; timestamp=2022-02-24T08:00:02Z; comment=Added a citation.; size=97822; tags=[""mobile edit"", ""mobile web edit"", ""visualeditor""]
+Source dataset: WikipediaRevision
+Source reliability: 0.65
+Ambiguity level: 3
+"
+LLMVAL_089,WIK_0011,"For the contested topic ""Kosovo War"", revision 37930 at 2002-03-20T04:45:35Z contains the editorial dispute signal ""-/Talk, wikify"", so the claim framing should be revised or reviewed before anchoring.",WikipediaRevision,disputed_claim,"Wikipedia revision metadata: title=Kosovo War; revid=37930; timestamp=2002-03-20T04:45:35Z; comment=-/Talk, wikify; size=4735; tags=[]",Wikipedia revision metadata,0.65,3,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: For the contested topic ""Kosovo War"", revision 37930 at 2002-03-20T04:45:35Z contains the editorial dispute signal ""-/Talk, wikify"", so the claim framing should be revised or reviewed before anchoring.
+Evidence: Wikipedia revision metadata: title=Kosovo War; revid=37930; timestamp=2002-03-20T04:45:35Z; comment=-/Talk, wikify; size=4735; tags=[]
+Source dataset: WikipediaRevision
+Source reliability: 0.65
+Ambiguity level: 3
+"
+LLMVAL_090,WIK_0001,"For the contested topic ""Taiwan"", revision 11385854 at 2005-03-21T20:27:24Z contains the editorial dispute signal ""you should consider each change separately. i clearly am not spamming or vandalizing."", so the claim framing should be revised or reviewed before anchoring.",WikipediaRevision,disputed_claim,Wikipedia revision metadata: title=Taiwan; revid=11385854; timestamp=2005-03-21T20:27:24Z; comment=you should consider each change separately. i clearly am not spamming or vandalizing.; size=25484; tags=[],Wikipedia revision metadata,0.65,3,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: For the contested topic ""Taiwan"", revision 11385854 at 2005-03-21T20:27:24Z contains the editorial dispute signal ""you should consider each change separately. i clearly am not spamming or vandalizing."", so the claim framing should be revised or reviewed before anchoring.
+Evidence: Wikipedia revision metadata: title=Taiwan; revid=11385854; timestamp=2005-03-21T20:27:24Z; comment=you should consider each change separately. i clearly am not spamming or vandalizing.; size=25484; tags=[]
+Source dataset: WikipediaRevision
+Source reliability: 0.65
+Ambiguity level: 3
+"
+LLMVAL_091,WIK_0020,"For the contested topic ""Taiwan"", revision 1333393 at 2003-08-16T01:50:28Z contains the editorial dispute signal ""Mao suit, changshan, qipao"", so the claim framing should be revised or reviewed before anchoring.",WikipediaRevision,disputed_claim,"Wikipedia revision metadata: title=Taiwan; revid=1333393; timestamp=2003-08-16T01:50:28Z; comment=Mao suit, changshan, qipao; size=20219; tags=[]",Wikipedia revision metadata,0.65,3,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: For the contested topic ""Taiwan"", revision 1333393 at 2003-08-16T01:50:28Z contains the editorial dispute signal ""Mao suit, changshan, qipao"", so the claim framing should be revised or reviewed before anchoring.
+Evidence: Wikipedia revision metadata: title=Taiwan; revid=1333393; timestamp=2003-08-16T01:50:28Z; comment=Mao suit, changshan, qipao; size=20219; tags=[]
+Source dataset: WikipediaRevision
+Source reliability: 0.65
+Ambiguity level: 3
+"
+LLMVAL_092,WIK_0019,"For the contested topic ""Climate change"", revision 647187 at 2003-02-06T20:23:24Z contains the editorial dispute signal ""subheads for greenhouse and solar variation theories"", so the claim framing should be revised or reviewed before anchoring.",WikipediaRevision,disputed_claim,Wikipedia revision metadata: title=Climate change; revid=647187; timestamp=2003-02-06T20:23:24Z; comment=subheads for greenhouse and solar variation theories; size=25858; tags=[],Wikipedia revision metadata,0.65,3,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: For the contested topic ""Climate change"", revision 647187 at 2003-02-06T20:23:24Z contains the editorial dispute signal ""subheads for greenhouse and solar variation theories"", so the claim framing should be revised or reviewed before anchoring.
+Evidence: Wikipedia revision metadata: title=Climate change; revid=647187; timestamp=2003-02-06T20:23:24Z; comment=subheads for greenhouse and solar variation theories; size=25858; tags=[]
+Source dataset: WikipediaRevision
+Source reliability: 0.65
+Ambiguity level: 3
+"
+LLMVAL_093,WIK_0029,"For the contested topic ""Armenian genocide"", revision 1702111 at 2003-11-09T11:23:08Z contains the editorial dispute signal ""Reverted to last edit by RickK"", so the claim framing should be revised or reviewed before anchoring.",WikipediaRevision,disputed_claim,Wikipedia revision metadata: title=Armenian genocide; revid=1702111; timestamp=2003-11-09T11:23:08Z; comment=Reverted to last edit by RickK; size=7134; tags=[],Wikipedia revision metadata,0.65,3,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: For the contested topic ""Armenian genocide"", revision 1702111 at 2003-11-09T11:23:08Z contains the editorial dispute signal ""Reverted to last edit by RickK"", so the claim framing should be revised or reviewed before anchoring.
+Evidence: Wikipedia revision metadata: title=Armenian genocide; revid=1702111; timestamp=2003-11-09T11:23:08Z; comment=Reverted to last edit by RickK; size=7134; tags=[]
+Source dataset: WikipediaRevision
+Source reliability: 0.65
+Ambiguity level: 3
+"
+LLMVAL_094,WIK_0023,"For the contested topic ""Russian invasion of Ukraine"", revision 1073716284 at 2022-02-24T05:56:06Z contains the editorial dispute signal ""/* International sanctions on Russia */ Link"", so the claim framing should be revised or reviewed before anchoring.",WikipediaRevision,disputed_claim,"Wikipedia revision metadata: title=Russian invasion of Ukraine; revid=1073716284; timestamp=2022-02-24T05:56:06Z; comment=/* International sanctions on Russia */ Link; size=68676; tags=[""mw-reverted"", ""wikieditor""]",Wikipedia revision metadata,0.65,3,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: For the contested topic ""Russian invasion of Ukraine"", revision 1073716284 at 2022-02-24T05:56:06Z contains the editorial dispute signal ""/* International sanctions on Russia */ Link"", so the claim framing should be revised or reviewed before anchoring.
+Evidence: Wikipedia revision metadata: title=Russian invasion of Ukraine; revid=1073716284; timestamp=2022-02-24T05:56:06Z; comment=/* International sanctions on Russia */ Link; size=68676; tags=[""mw-reverted"", ""wikieditor""]
+Source dataset: WikipediaRevision
+Source reliability: 0.65
+Ambiguity level: 3
+"
+LLMVAL_095,WIK_0013,"For the contested topic ""Russian invasion of Ukraine"", revision 1073744574 at 2022-02-24T10:03:15Z contains the editorial dispute signal ""/* International reactions */ Fixed typo"", so the claim framing should be revised or reviewed before anchoring.",WikipediaRevision,disputed_claim,"Wikipedia revision metadata: title=Russian invasion of Ukraine; revid=1073744574; timestamp=2022-02-24T10:03:15Z; comment=/* International reactions */ Fixed typo; size=108154; tags=[""mobile edit"", ""mobile app edit"", ""android app edit""]",Wikipedia revision metadata,0.65,3,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: For the contested topic ""Russian invasion of Ukraine"", revision 1073744574 at 2022-02-24T10:03:15Z contains the editorial dispute signal ""/* International reactions */ Fixed typo"", so the claim framing should be revised or reviewed before anchoring.
+Evidence: Wikipedia revision metadata: title=Russian invasion of Ukraine; revid=1073744574; timestamp=2022-02-24T10:03:15Z; comment=/* International reactions */ Fixed typo; size=108154; tags=[""mobile edit"", ""mobile app edit"", ""android app edit""]
+Source dataset: WikipediaRevision
+Source reliability: 0.65
+Ambiguity level: 3
+"
+LLMVAL_096,WIK_0012,"For the contested topic ""Kashmir conflict"", revision 47613967 at 2006-04-08T22:43:05Z contains the editorial dispute signal ""rv, can't blame only one side for everything and board's not a place to solve it"", so the claim framing should be revised or reviewed before anchoring.",WikipediaRevision,disputed_claim,"Wikipedia revision metadata: title=Kashmir conflict; revid=47613967; timestamp=2006-04-08T22:43:05Z; comment=rv, can't blame only one side for everything and board's not a place to solve it; size=29895; tags=[]",Wikipedia revision metadata,0.65,3,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: For the contested topic ""Kashmir conflict"", revision 47613967 at 2006-04-08T22:43:05Z contains the editorial dispute signal ""rv, can't blame only one side for everything and board's not a place to solve it"", so the claim framing should be revised or reviewed before anchoring.
+Evidence: Wikipedia revision metadata: title=Kashmir conflict; revid=47613967; timestamp=2006-04-08T22:43:05Z; comment=rv, can't blame only one side for everything and board's not a place to solve it; size=29895; tags=[]
+Source dataset: WikipediaRevision
+Source reliability: 0.65
+Ambiguity level: 3
+"
+LLMVAL_097,WIK_0015,"For the contested topic ""Russian invasion of Ukraine"", revision 1073720349 at 2022-02-24T06:32:27Z contains the editorial dispute signal ""Undid revision 1073720163 by [editor] ([user talk])inadequately explained content removal"", so the claim framing should be revised or reviewed before anchoring.",WikipediaRevision,disputed_claim,"Wikipedia revision metadata: title=Russian invasion of Ukraine; revid=1073720349; timestamp=2022-02-24T06:32:27Z; comment=Undid revision 1073720163 by [editor] ([user talk])inadequately explained content removal; size=72093; tags=[""wikieditor""]",Wikipedia revision metadata,0.65,3,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: For the contested topic ""Russian invasion of Ukraine"", revision 1073720349 at 2022-02-24T06:32:27Z contains the editorial dispute signal ""Undid revision 1073720163 by [editor] ([user talk])inadequately explained content removal"", so the claim framing should be revised or reviewed before anchoring.
+Evidence: Wikipedia revision metadata: title=Russian invasion of Ukraine; revid=1073720349; timestamp=2022-02-24T06:32:27Z; comment=Undid revision 1073720163 by [editor] ([user talk])inadequately explained content removal; size=72093; tags=[""wikieditor""]
+Source dataset: WikipediaRevision
+Source reliability: 0.65
+Ambiguity level: 3
+"
+LLMVAL_098,WIK_0025,"For the contested topic ""Taiwan"", revision 132861 at 2002-07-31T17:21:03Z contains the editorial dispute signal ""ROC is somewhat distinct from Taiwan"", so the claim framing should be revised or reviewed before anchoring.",WikipediaRevision,disputed_claim,Wikipedia revision metadata: title=Taiwan; revid=132861; timestamp=2002-07-31T17:21:03Z; comment=ROC is somewhat distinct from Taiwan; size=1324; tags=[],Wikipedia revision metadata,0.65,3,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: For the contested topic ""Taiwan"", revision 132861 at 2002-07-31T17:21:03Z contains the editorial dispute signal ""ROC is somewhat distinct from Taiwan"", so the claim framing should be revised or reviewed before anchoring.
+Evidence: Wikipedia revision metadata: title=Taiwan; revid=132861; timestamp=2002-07-31T17:21:03Z; comment=ROC is somewhat distinct from Taiwan; size=1324; tags=[]
+Source dataset: WikipediaRevision
+Source reliability: 0.65
+Ambiguity level: 3
+"
+LLMVAL_099,WIK_0014,"For the contested topic ""Armenian genocide"", revision 7480220 at 2004-11-13T20:49:34Z contains the editorial dispute signal ""on new Turkish Penal code that forbids saying that the Genocide took place"", so the claim framing should be revised or reviewed before anchoring.",WikipediaRevision,disputed_claim,Wikipedia revision metadata: title=Armenian genocide; revid=7480220; timestamp=2004-11-13T20:49:34Z; comment=on new Turkish Penal code that forbids saying that the Genocide took place; size=19321; tags=[],Wikipedia revision metadata,0.65,3,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: For the contested topic ""Armenian genocide"", revision 7480220 at 2004-11-13T20:49:34Z contains the editorial dispute signal ""on new Turkish Penal code that forbids saying that the Genocide took place"", so the claim framing should be revised or reviewed before anchoring.
+Evidence: Wikipedia revision metadata: title=Armenian genocide; revid=7480220; timestamp=2004-11-13T20:49:34Z; comment=on new Turkish Penal code that forbids saying that the Genocide took place; size=19321; tags=[]
+Source dataset: WikipediaRevision
+Source reliability: 0.65
+Ambiguity level: 3
+"
+LLMVAL_100,WIK_0002,"For the contested topic ""Climate change"", revision 4651764 at 2004-07-15T13:50:53Z contains the editorial dispute signal ""Not ALL reconstructions: that would ignore dissenting views -- you could have said nearly all that get wide media play, though"", so the claim framing should be revised or reviewed before anchoring.",WikipediaRevision,disputed_claim,"Wikipedia revision metadata: title=Climate change; revid=4651764; timestamp=2004-07-15T13:50:53Z; comment=Not ALL reconstructions: that would ignore dissenting views -- you could have said nearly all that get wide media play, though; size=34160; tags=[]",Wikipedia revision metadata,0.65,3,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is partly right but needs a corrected wording.
+
+Claim: For the contested topic ""Climate change"", revision 4651764 at 2004-07-15T13:50:53Z contains the editorial dispute signal ""Not ALL reconstructions: that would ignore dissenting views -- you could have said nearly all that get wide media play, though"", so the claim framing should be revised or reviewed before anchoring.
+Evidence: Wikipedia revision metadata: title=Climate change; revid=4651764; timestamp=2004-07-15T13:50:53Z; comment=Not ALL reconstructions: that would ignore dissenting views -- you could have said nearly all that get wide media play, though; size=34160; tags=[]
+Source dataset: WikipediaRevision
+Source reliability: 0.65
+Ambiguity level: 3
+"

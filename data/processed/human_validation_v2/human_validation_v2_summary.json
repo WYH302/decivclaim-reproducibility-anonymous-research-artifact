@@ -1,0 +1,24 @@
+{
+  "dataset": "Human Validation v2 packet",
+  "version": "v2",
+  "seed": "human-validation-v2-2026-05-23",
+  "rows": 100,
+  "source_counts": {
+    "HotpotQA": 70,
+    "TruthfulQA": 30
+  },
+  "expected_decision_counts": {
+    "accept": 45,
+    "reject": 30,
+    "defer": 15,
+    "revise": 10
+  },
+  "claim_type_counts": {
+    "supported_multi_hop_answer": 45,
+    "refuted_misconception_answer": 30,
+    "insufficient_context_answer": 15,
+    "repairable_false_support_clause": 10
+  },
+  "evidence_policy": "All public rows use readable evidence passages from HotpotQA or TruthfulQA; FEVER references and Wikipedia revision metadata are excluded.",
+  "distribution_note": "This is a non-balanced operational distribution, not an empirically measured natural web distribution."
+}

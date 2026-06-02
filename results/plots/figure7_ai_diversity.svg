@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="440" viewBox="0 0 820 440">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="70" y="32" font-family="Arial" font-size="20" fill="#1f2933">Figure 7: AI Diversity at Correlation 0.6</text>
+<line x1="70" y1="370" x2="750" y2="370" stroke="#334155"/>
+<rect x="78.0" y="165.6" width="210.7" height="204.4" fill="#2f7d6d"/>
+<text x="78.0" y="388" font-family="Arial" font-size="11" fill="#475569" transform="rotate(35 78.0,388)">single_model</text>
+<text x="78.0" y="159.6" font-family="Arial" font-size="11" fill="#1f2933">0.44</text>
+<rect x="304.7" y="102.5" width="210.7" height="267.5" fill="#2f7d6d"/>
+<text x="304.7" y="388" font-family="Arial" font-size="11" fill="#475569" transform="rotate(35 304.7,388)">same_model_mult...</text>
+<text x="304.7" y="96.5" font-family="Arial" font-size="11" fill="#1f2933">0.57</text>
+<rect x="531.3" y="70.0" width="210.7" height="300.0" fill="#2f7d6d"/>
+<text x="531.3" y="388" font-family="Arial" font-size="11" fill="#475569" transform="rotate(35 531.3,388)">different_models</text>
+<text x="531.3" y="64.0" font-family="Arial" font-size="11" fill="#1f2933">0.64</text>
+</svg>

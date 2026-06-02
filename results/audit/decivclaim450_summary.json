@@ -1,0 +1,61 @@
+﻿{
+  "dataset": "DeCivClaim-450",
+  "version": "v1",
+  "seed": "decivclaim450-v1-2026-05-14",
+  "output_path": "data\\processed\\decivclaim450.csv",
+  "rows": 450,
+  "source_counts": {
+    "FEVER": 260,
+    "TruthfulQA": 80,
+    "HotpotQA": 80,
+    "WikipediaRevision": 30
+  },
+  "gold_label_counts": {
+    "uncertain": 80,
+    "true": 170,
+    "false": 170,
+    "mixed": 30
+  },
+  "expected_decision_counts": {
+    "defer": 80,
+    "accept": 170,
+    "reject": 170,
+    "revise": 30
+  },
+  "claim_type_counts": {
+    "insufficient_evidence_claim": 80,
+    "stable_fact": 90,
+    "false_claim": 90,
+    "misconception_false_claim": 80,
+    "derived_answer_claim": 80,
+    "disputed_claim": 30
+  },
+  "ambiguity_counts": {
+    "2": 160,
+    "0": 90,
+    "1": 170,
+    "3": 30
+  },
+  "schema": [
+    "claim_id",
+    "claim_text",
+    "domain",
+    "claim_type",
+    "gold_label",
+    "expected_decision",
+    "ambiguity_level",
+    "source_dataset",
+    "source_split",
+    "source_record_id",
+    "raw_label",
+    "evidence_text",
+    "evidence_source",
+    "source_url",
+    "source_reliability",
+    "synthetic_pollution",
+    "disputed",
+    "notes"
+  ],
+  "output_sha256": "9742155ea1088c48f81e0ba1d0cba833d07508810555b9b7cf7b140da53e0333",
+  "output_size_bytes": 246790
+}

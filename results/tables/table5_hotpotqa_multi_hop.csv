@@ -1,0 +1,3 @@
+method,accuracy,precision,recall,false_acceptance_rate,stability,condition,examples
+hotpot_raw_context,0.5953,1.0000,0.5953,0.0000,0.9616,Raw distractor context,500
+hotpot_filtered_support,0.7600,1.0000,0.7600,0.0000,0.9313,Filtered supporting facts,500

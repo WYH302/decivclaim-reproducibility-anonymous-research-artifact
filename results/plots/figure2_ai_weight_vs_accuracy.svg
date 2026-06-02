@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="58" y="32" font-family="Arial" font-size="20" fill="#1f2933">(a) Weight sweep</text>
+  <line x1="58" y1="362" x2="702" y2="362" stroke="#334155"/>
+  <line x1="58" y1="58" x2="58" y2="362" stroke="#334155"/>
+  <polyline points="58.0,168.3 122.4,164.8 186.8,166.1 251.2,161.3 315.6,163.1 380.0,164.1 444.4,163.5 508.8,162.1 573.2,161.4 637.6,164.1 702.0,164.6" fill="none" stroke="#2764ad" stroke-width="3"/>
+  <circle cx="58.0" cy="168.3" r="4" fill="#2764ad" />
+<circle cx="122.4" cy="164.8" r="4" fill="#2764ad" />
+<circle cx="186.8" cy="166.1" r="4" fill="#2764ad" />
+<circle cx="251.2" cy="161.3" r="4" fill="#2764ad" />
+<circle cx="315.6" cy="163.1" r="4" fill="#2764ad" />
+<circle cx="380.0" cy="164.1" r="4" fill="#2764ad" />
+<circle cx="444.4" cy="163.5" r="4" fill="#2764ad" />
+<circle cx="508.8" cy="162.1" r="4" fill="#2764ad" />
+<circle cx="573.2" cy="161.4" r="4" fill="#2764ad" />
+<circle cx="637.6" cy="164.1" r="4" fill="#2764ad" />
+<circle cx="702.0" cy="164.6" r="4" fill="#2764ad" />
+  <text x="340.0" y="404" font-family="Arial" font-size="13" fill="#475569">ai_weight</text>
+  <text x="12" y="210.0" font-family="Arial" font-size="13" fill="#475569" transform="rotate(-90 12,210.0)">accuracy</text>
+</svg>

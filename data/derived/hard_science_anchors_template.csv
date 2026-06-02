@@ -1,0 +1,2 @@
+anchor_id,domain,claim,canonical_answer,source_name,source_url,verification_level,notes
+hs_001,physics,"The speed of light in vacuum is exactly 299,792,458 meters per second.","299792458 m/s","NIST","https://physics.nist.gov/cgi-bin/cuu/Value?c","gold","Stable physics constant anchor."

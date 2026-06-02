@@ -1,0 +1,2 @@
+claim_id,page_title,claim_text,stance_label,evidence_type,revision_id,timestamp,editor_comment,source_url,needs_manual_review,notes
+cc_001,Taiwan,"Taiwan should be treated as a sovereign state in international reporting.",contested,revision_comment,,,"Seed row only. Replace with manually extracted claim and linked revision evidence.",https://en.wikipedia.org/wiki/Taiwan,yes,"Template row. Populate with real claim/revision pairs."

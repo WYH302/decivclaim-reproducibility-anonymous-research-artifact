@@ -1,0 +1,27 @@
+{
+  "dataset": "Human Validation v2 LLM sample",
+  "version": "human-validation-v2-llm",
+  "status": "prepared_for_real_llm_validation_not_yet_a_result",
+  "rows": 100,
+  "source_counts": {
+    "HotpotQA": 70,
+    "TruthfulQA": 30
+  },
+  "expected_decision_counts": {
+    "accept": 45,
+    "reject": 30,
+    "defer": 15,
+    "revise": 10
+  },
+  "claim_type_counts": {
+    "supported_multi_hop_answer": 45,
+    "refuted_misconception_answer": 30,
+    "insufficient_context_answer": 15,
+    "repairable_false_support_clause": 10
+  },
+  "prompt_hidden_field_leaks": 0,
+  "prompts_with_claim_and_evidence": 100,
+  "output_path": "data/processed/human_validation_v2/human_validation_v2_llm_sample.csv",
+  "answer_key_path": "data/processed/human_validation_v2/human_validation_v2_answer_key.csv",
+  "note": "Hidden labels are available only for offline scoring. They are not inserted into validator_prompt."
+}

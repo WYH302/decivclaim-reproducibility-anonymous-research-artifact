@@ -1,0 +1,15 @@
+metric,value
+annotators,10
+cases,100
+annotations,1000
+valid_decisions,1000
+individual_agreement_with_expected,0.9660
+majority_agreement_with_expected,0.9800
+human_vs_llm_majority_agreement,0.8400
+mean_pairwise_case_agreement,0.9607
+fleiss_kappa,0.9415
+mean_majority_strength,0.9780
+unanimous_cases,86
+majority_tie_cases,0
+mean_confidence,4.7570
+mean_seconds_per_annotation,27.39

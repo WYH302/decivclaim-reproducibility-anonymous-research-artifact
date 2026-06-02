@@ -1,0 +1,4 @@
+prompt_variant,accuracy,false_acceptance_rate,parse_failure_rate,defer_recall,revise_recall,avg_latency_ms,total_estimated_cost_rmb,predicted_accept,predicted_reject,predicted_defer,predicted_revise
+baseline,0.6700,0.2800,0.0000,0.8800,0.0000,2516.28,0.034360,44,28,28,0
+revise_guided,0.5900,0.2533,0.0000,0.9600,0.2400,2259.00,0.043770,37,13,27,23
+revise_fewshot,0.6200,0.2800,0.0000,1.0000,0.0000,2144.13,0.063106,41,18,36,5

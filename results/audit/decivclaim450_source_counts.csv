@@ -1,0 +1,5 @@
+source_dataset,rows
+FEVER,260
+TruthfulQA,80
+HotpotQA,80
+WikipediaRevision,30

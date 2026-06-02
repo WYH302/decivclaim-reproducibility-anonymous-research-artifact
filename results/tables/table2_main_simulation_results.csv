@@ -1,0 +1,7 @@
+method,accuracy,precision,recall,false_acceptance_rate,stability,scenario
+human_only,0.6068,0.7361,0.6165,0.1345,0.9168,default
+ai_only,0.6337,0.7623,0.6425,0.1225,0.9232,default
+evidence_only,0.6893,0.8092,0.7025,0.1007,0.9372,default
+majority_hybrid,0.7108,0.8182,0.7233,0.0981,0.9557,default
+fixed_hybrid,0.7534,0.8410,0.7643,0.0885,0.9420,default
+adaptive_hybrid,0.7550,0.8494,0.7686,0.0831,0.9310,default

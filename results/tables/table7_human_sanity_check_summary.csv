@@ -1,0 +1,3 @@
+source_dataset,cases,external_human_labels_collected,ready_for_manual_review
+FEVER,50,0,50
+WikipediaRevision,50,0,50

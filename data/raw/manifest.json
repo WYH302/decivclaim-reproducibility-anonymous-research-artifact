@@ -1,0 +1,134 @@
+{
+  "downloads": {
+    "truthfulqa": [
+      {
+        "url": "https://raw.githubusercontent.com/sylinrl/TruthfulQA/main/TruthfulQA.csv",
+        "path": "data\\raw\\truthfulqa\\TruthfulQA.csv",
+        "bytes": 503550,
+        "description": "TruthfulQA main CSV"
+      }
+    ],
+    "fever": [
+      {
+        "url": "https://fever.ai/download/fever/train.jsonl",
+        "path": "data\\raw\\fever\\train.jsonl",
+        "bytes": 33024303,
+        "description": "FEVER train split"
+      },
+      {
+        "url": "https://fever.ai/download/fever/paper_dev.jsonl",
+        "path": "data\\raw\\fever\\paper_dev.jsonl",
+        "bytes": 2168767,
+        "description": "FEVER paper dev split"
+      },
+      {
+        "url": "https://fever.ai/download/fever/paper_test.jsonl",
+        "path": "data\\raw\\fever\\paper_test.jsonl",
+        "bytes": 2181168,
+        "description": "FEVER paper test split"
+      },
+      {
+        "url": "https://fever.ai/download/fever/shared_task_dev.jsonl",
+        "path": "data\\raw\\fever\\shared_task_dev.jsonl",
+        "bytes": 4349935,
+        "description": "FEVER shared task dev split"
+      },
+      {
+        "url": "https://fever.ai/download/fever/shared_task_test.jsonl",
+        "path": "data\\raw\\fever\\shared_task_test.jsonl",
+        "bytes": 1599159,
+        "description": "FEVER shared task test split"
+      }
+    ],
+    "hotpotqa": [
+      {
+        "url": "http://curtis.ml.cmu.edu/datasets/hotpot/hotpot_train_v1.1.json",
+        "path": "data\\raw\\hotpotqa\\hotpot_train_v1.1.json",
+        "bytes": 566426227,
+        "description": "HotpotQA train split"
+      },
+      {
+        "url": "http://curtis.ml.cmu.edu/datasets/hotpot/hotpot_dev_distractor_v1.json",
+        "path": "data\\raw\\hotpotqa\\hotpot_dev_distractor_v1.json",
+        "bytes": 46320117,
+        "description": "HotpotQA dev distractor split"
+      },
+      {
+        "url": "http://curtis.ml.cmu.edu/datasets/hotpot/hotpot_dev_fullwiki_v1.json",
+        "path": "data\\raw\\hotpotqa\\hotpot_dev_fullwiki_v1.json",
+        "bytes": 47454698,
+        "description": "HotpotQA dev fullwiki split"
+      },
+      {
+        "url": "http://curtis.ml.cmu.edu/datasets/hotpot/hotpot_test_fullwiki_v1.json",
+        "path": "data\\raw\\hotpotqa\\hotpot_test_fullwiki_v1.json",
+        "bytes": 46213747,
+        "description": "HotpotQA test fullwiki split"
+      }
+    ]
+  },
+  "wikipedia_revisions": [
+    {
+      "title": "Russian_invasion_of_Ukraine",
+      "path": "data\\raw\\wikipedia_revisions\\Russian_invasion_of_Ukraine.jsonl",
+      "revisions": 500,
+      "bytes": 159387
+    },
+    {
+      "title": "COVID-19_pandemic",
+      "path": "data\\raw\\wikipedia_revisions\\COVID-19_pandemic.jsonl",
+      "revisions": 500,
+      "bytes": 142768
+    },
+    {
+      "title": "Climate_change",
+      "path": "data\\raw\\wikipedia_revisions\\Climate_change.jsonl",
+      "revisions": 500,
+      "bytes": 142709
+    },
+    {
+      "title": "Taiwan",
+      "path": "data\\raw\\wikipedia_revisions\\Taiwan.jsonl",
+      "revisions": 500,
+      "bytes": 126802
+    },
+    {
+      "title": "Tiananmen_Square_protests_and_massacre",
+      "path": "data\\raw\\wikipedia_revisions\\Tiananmen_Square_protests_and_massacre.jsonl",
+      "revisions": 500,
+      "bytes": 143552
+    },
+    {
+      "title": "Armenian_genocide",
+      "path": "data\\raw\\wikipedia_revisions\\Armenian_genocide.jsonl",
+      "revisions": 500,
+      "bytes": 138124
+    },
+    {
+      "title": "Nanjing_Massacre",
+      "path": "data\\raw\\wikipedia_revisions\\Nanjing_Massacre.jsonl",
+      "revisions": 500,
+      "bytes": 132673
+    },
+    {
+      "title": "Kashmir_conflict",
+      "path": "data\\raw\\wikipedia_revisions\\Kashmir_conflict.jsonl",
+      "revisions": 500,
+      "bytes": 141850
+    },
+    {
+      "title": "South_China_Sea",
+      "path": "data\\raw\\wikipedia_revisions\\South_China_Sea.jsonl",
+      "revisions": 500,
+      "bytes": 139802
+    },
+    {
+      "title": "Kosovo_War",
+      "path": "data\\raw\\wikipedia_revisions\\Kosovo_War.jsonl",
+      "revisions": 500,
+      "bytes": 130041
+    }
+  ],
+  "total_bytes": 751639379,
+  "total_human": "716.82 MB"
+}

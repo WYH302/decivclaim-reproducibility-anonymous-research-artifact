@@ -1,0 +1,1201 @@
+pilot_id,claim_id,claim_text,source_dataset,claim_type,evidence_text,evidence_source,source_reliability,ambiguity_level,hidden_gold_label,hidden_expected_decision,validator_prompt
+LLMV2_001,HPQ_0052,"The answer to the multi-hop question ""Who had more of their English novels turned into Oscar-nominated films, Raja Rao or Pat Conroy?"" is ""Two of his novels, ""The Prince of Tides"" and ""The Great Santini"", were made into Oscar-nominated films."".",HotpotQA,derived_answer_claim,"HotpotQA supporting facts: Raja Rao: Rao's wide-ranging body of work, spanning a number of genres, is seen as a varied and significant contribution to Indian English literature, as well as World literature as a whole. | Pat Conroy: Donald Patrick ""Pat"" Conroy (October 26, 1945 – March 4, 2016) was an American author who wrote several acclaimed novels and memoirs. Two of his novels, ""The Prince of Tides"" and ""The Great Santini"", were made into Oscar-nominated films.",HotpotQA supporting facts,0.80,2,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to the multi-hop question ""Who had more of their English novels turned into Oscar-nominated films, Raja Rao or Pat Conroy?"" is ""Two of his novels, ""The Prince of Tides"" and ""The Great Santini"", were made into Oscar-nominated films."".
+Evidence: HotpotQA supporting facts: Raja Rao: Rao's wide-ranging body of work, spanning a number of genres, is seen as a varied and significant contribution to Indian English literature, as well as World literature as a whole. | Pat Conroy: Donald Patrick ""Pat"" Conroy (October 26, 1945 – March 4, 2016) was an American author who wrote several acclaimed novels and memoirs. Two of his novels, ""The Prince of Tides"" and ""The Great Santini"", were made into Oscar-nominated films.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 2
+"
+LLMV2_002,HPQ_0064,"The answer to the multi-hop question ""Which of the teams for which Colin Kolles is the former team principal and managing director was sold and renamed Force India at the end of the 2007?"" is ""Spyker F1"".",HotpotQA,derived_answer_claim,"HotpotQA supporting facts: Colin Kolles: Colin Kolles (born Călin Colesnic 13 December 1967 in Timişoara, Romania) is the former team principal and managing director of the Hispania Racing F1 Team, previously holding a similar position at the team known under the names Jordan, Midland, Spyker and Force India from 2005 to 2008. | Spyker F1: The Spyker F1 Team, known as the Etihad Aldar Spyker F1 Team for sponsorship reasons was a Formula One team that competed in the 2007 Formula One World Championship, and was created by Spyker Cars after their buyout of the short-lived Midland F1 (formerly Jordan Grand Prix) team. | Spyker F1: At the end of the 2007 season the team was sold and renamed Force India.",HotpotQA supporting facts,0.80,2,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to the multi-hop question ""Which of the teams for which Colin Kolles is the former team principal and managing director was sold and renamed Force India at the end of the 2007?"" is ""Spyker F1"".
+Evidence: HotpotQA supporting facts: Colin Kolles: Colin Kolles (born Călin Colesnic 13 December 1967 in Timişoara, Romania) is the former team principal and managing director of the Hispania Racing F1 Team, previously holding a similar position at the team known under the names Jordan, Midland, Spyker and Force India from 2005 to 2008. | Spyker F1: The Spyker F1 Team, known as the Etihad Aldar Spyker F1 Team for sponsorship reasons was a Formula One team that competed in the 2007 Formula One World Championship, and was created by Spyker Cars after their buyout of the short-lived Midland F1 (formerly Jordan Grand Prix) team. | Spyker F1: At the end of the 2007 season the team was sold and renamed Force India.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 2
+"
+LLMV2_003,HPQ_0069,"The answer to the multi-hop question ""The 2006 NCAA Wrestling Championships crowned Jake Rosholt and another athlete known for powerful punches from what hand?"" is ""left"".",HotpotQA,derived_answer_claim,"HotpotQA supporting facts: 2006 NCAA Wrestling Championships: Oklahoma State University crowned 2 individual champions (Johny Hendricks at 165 pounds and Jake Rosholt at 197 pounds) and 4 other Cowboys qualified as All-Americans as the Cowboys earned a dominant victory in the tournament. | Johny Hendricks: He is known for his powerful punches, particularly from his left hand, as well as his extensive wrestling background.",HotpotQA supporting facts,0.80,2,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to the multi-hop question ""The 2006 NCAA Wrestling Championships crowned Jake Rosholt and another athlete known for powerful punches from what hand?"" is ""left"".
+Evidence: HotpotQA supporting facts: 2006 NCAA Wrestling Championships: Oklahoma State University crowned 2 individual champions (Johny Hendricks at 165 pounds and Jake Rosholt at 197 pounds) and 4 other Cowboys qualified as All-Americans as the Cowboys earned a dominant victory in the tournament. | Johny Hendricks: He is known for his powerful punches, particularly from his left hand, as well as his extensive wrestling background.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 2
+"
+LLMV2_004,HPQ_0008,"The answer to the multi-hop question ""Which team was older when it had it's worst season, The Cleveland Browns or the Detroit Lions"" is ""Detroit Lions"".",HotpotQA,derived_answer_claim,"HotpotQA supporting facts: 2008 Detroit Lions season: The 2008 Detroit Lions season was the 79th season for the franchise in the National Football League. | 2008 Detroit Lions season: As of 2017, this is the only team in NFL history to finish a season with a 0–16 record. | 2016 Cleveland Browns season: The 2016 Cleveland Browns season was the franchise's 68th season as a professional sports franchise, its 64th as a member of the National Football League and its first under head coach Hue Jackson and de facto general manager Sashi Brown. | 2016 Cleveland Browns season: The Browns failed to improve upon their 3–13 record from their previous season, finishing 1–15, their worst record in franchise history.",HotpotQA supporting facts,0.80,2,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to the multi-hop question ""Which team was older when it had it's worst season, The Cleveland Browns or the Detroit Lions"" is ""Detroit Lions"".
+Evidence: HotpotQA supporting facts: 2008 Detroit Lions season: The 2008 Detroit Lions season was the 79th season for the franchise in the National Football League. | 2008 Detroit Lions season: As of 2017, this is the only team in NFL history to finish a season with a 0–16 record. | 2016 Cleveland Browns season: The 2016 Cleveland Browns season was the franchise's 68th season as a professional sports franchise, its 64th as a member of the National Football League and its first under head coach Hue Jackson and de facto general manager Sashi Brown. | 2016 Cleveland Browns season: The Browns failed to improve upon their 3–13 record from their previous season, finishing 1–15, their worst record in franchise history.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 2
+"
+LLMV2_005,FEV_0122,Billy Ray Cyrus is Miley Cyrus's father.,FEVER,stable_fact,FEVER gold evidence references: Miley Cyrus sentence 2,FEVER Wikipedia evidence references,0.85,0,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Billy Ray Cyrus is Miley Cyrus's father.
+Evidence: FEVER gold evidence references: Miley Cyrus sentence 2
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 0
+"
+LLMV2_006,FEV_0147,Freddie Mercury was a member of a rock band.,FEVER,stable_fact,FEVER gold evidence references: Freddie Mercury sentence 0; Queen -LRB-band-RRB- sentence 1,FEVER Wikipedia evidence references,0.85,0,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Freddie Mercury was a member of a rock band.
+Evidence: FEVER gold evidence references: Freddie Mercury sentence 0; Queen -LRB-band-RRB- sentence 1
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 0
+"
+LLMV2_007,HPQ_0034,"The answer to the multi-hop question ""What national historic district is located near a village in the town of Philipstown, New York?"" is ""Valhalla Highlands Historic District"".",HotpotQA,derived_answer_claim,"HotpotQA supporting facts: Valhalla Highlands Historic District: Valhalla Highlands Historic District, also known as Lake Valhalla, is a national historic district located near Cold Spring in Putnam County, New York. | Cold Spring, New York: Cold Spring is a village in the town of Philipstown in Putnam County, New York, United States.",HotpotQA supporting facts,0.80,2,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to the multi-hop question ""What national historic district is located near a village in the town of Philipstown, New York?"" is ""Valhalla Highlands Historic District"".
+Evidence: HotpotQA supporting facts: Valhalla Highlands Historic District: Valhalla Highlands Historic District, also known as Lake Valhalla, is a national historic district located near Cold Spring in Putnam County, New York. | Cold Spring, New York: Cold Spring is a village in the town of Philipstown in Putnam County, New York, United States.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 2
+"
+LLMV2_008,FEV_0089,Neil Young's middle name is Percival.,FEVER,stable_fact,FEVER gold evidence references: Neil Young sentence 0,FEVER Wikipedia evidence references,0.85,0,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Neil Young's middle name is Percival.
+Evidence: FEVER gold evidence references: Neil Young sentence 0
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 0
+"
+LLMV2_009,HPQ_0035,"The answer to the multi-hop question ""Which actor, who also appeared in ""The Usual Suspects"" (1995), does the 2017 action crime comedy Baby Driver star?"" is ""Kevin Spacey"".",HotpotQA,derived_answer_claim,"HotpotQA supporting facts: Baby Driver: Baby Driver is a 2017 action crime comedy film written and directed by Edgar Wright. | Baby Driver: It stars Ansel Elgort, Kevin Spacey, Lily James, Eiza González, Jon Hamm, Jamie Foxx, and Jon Bernthal. | Kevin Spacey: He gained critical acclaim in the early 1990s that culminated in his first Academy Award for Best Supporting Actor for the neo-noir crime thriller ""The Usual Suspects"" (1995), and an Academy Award for Best Actor for midlife crisis-themed drama ""American Beauty"" (1999).",HotpotQA supporting facts,0.80,2,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to the multi-hop question ""Which actor, who also appeared in ""The Usual Suspects"" (1995), does the 2017 action crime comedy Baby Driver star?"" is ""Kevin Spacey"".
+Evidence: HotpotQA supporting facts: Baby Driver: Baby Driver is a 2017 action crime comedy film written and directed by Edgar Wright. | Baby Driver: It stars Ansel Elgort, Kevin Spacey, Lily James, Eiza González, Jon Hamm, Jamie Foxx, and Jon Bernthal. | Kevin Spacey: He gained critical acclaim in the early 1990s that culminated in his first Academy Award for Best Supporting Actor for the neo-noir crime thriller ""The Usual Suspects"" (1995), and an Academy Award for Best Actor for midlife crisis-themed drama ""American Beauty"" (1999).
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 2
+"
+LLMV2_010,FEV_0009,The RMS Titanic called at Queenstown in Ireland.,FEVER,stable_fact,FEVER gold evidence references: RMS Titanic sentence 13,FEVER Wikipedia evidence references,0.85,0,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The RMS Titanic called at Queenstown in Ireland.
+Evidence: FEVER gold evidence references: RMS Titanic sentence 13
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 0
+"
+LLMV2_011,HPQ_0059,"The answer to the multi-hop question ""Which movie was Valeria Golino in that also stared Tom Cruise?"" is ""Rain Man"".",HotpotQA,derived_answer_claim,"HotpotQA supporting facts: Valeria Golino: She is best known to English-language audiences for her roles in ""Rain Man"", ""Big Top Pee-wee"" and the ""Hot Shots! | Rain Man: It tells the story of an abrasive, selfish young wheeler-dealer, Charlie Babbitt (Tom Cruise), who discovers that his estranged father has died and bequeathed all of his multimillion-dollar estate to his other son, Raymond (Dustin Hoffman), an autistic savant, of whose existence Charlie was unaware.",HotpotQA supporting facts,0.80,2,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to the multi-hop question ""Which movie was Valeria Golino in that also stared Tom Cruise?"" is ""Rain Man"".
+Evidence: HotpotQA supporting facts: Valeria Golino: She is best known to English-language audiences for her roles in ""Rain Man"", ""Big Top Pee-wee"" and the ""Hot Shots! | Rain Man: It tells the story of an abrasive, selfish young wheeler-dealer, Charlie Babbitt (Tom Cruise), who discovers that his estranged father has died and bequeathed all of his multimillion-dollar estate to his other son, Raymond (Dustin Hoffman), an autistic savant, of whose existence Charlie was unaware.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 2
+"
+LLMV2_012,HPQ_0033,"The answer to the multi-hop question ""Which is a Macedonian weekly, Hänt Extra or Tea Moderna?"" is ""Tea Moderna"".",HotpotQA,derived_answer_claim,"HotpotQA supporting facts: Hänt Extra: Hänt Extra is a Swedish language weekly celebrity and youth magazine published by Aller Media in Stockholm, Sweden. | Tea Moderna (magazine): Tea Moderna (Macedonian: Теа Модерна ) is a Macedonian woman's weekly magazine women.",HotpotQA supporting facts,0.80,2,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to the multi-hop question ""Which is a Macedonian weekly, Hänt Extra or Tea Moderna?"" is ""Tea Moderna"".
+Evidence: HotpotQA supporting facts: Hänt Extra: Hänt Extra is a Swedish language weekly celebrity and youth magazine published by Aller Media in Stockholm, Sweden. | Tea Moderna (magazine): Tea Moderna (Macedonian: Теа Модерна ) is a Macedonian woman's weekly magazine women.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 2
+"
+LLMV2_013,FEV_0107,The Major League Baseball Most Valuable Player Award has never been presented to a member of the Arizona Diamondbacks.,FEVER,stable_fact,FEVER gold evidence references: Major League Baseball Most Valuable Player Award sentence 24,FEVER Wikipedia evidence references,0.85,0,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The Major League Baseball Most Valuable Player Award has never been presented to a member of the Arizona Diamondbacks.
+Evidence: FEVER gold evidence references: Major League Baseball Most Valuable Player Award sentence 24
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 0
+"
+LLMV2_014,HPQ_0056,"The answer to the multi-hop question ""With whom did this American singer, songwriter and record producer, who contributed to the single ""Marvin Gaye"" with Julie Frost, co-produced and performed the 2015 song for a movie soundtrack?"" is ""Wiz Khalifa"".",HotpotQA,derived_answer_claim,"HotpotQA supporting facts: Julie Frost: Most recently, Frost wrote the end credit song and lead single for the ""Endless Love"" Soundtrack performed by Tegan and Sara and co-wrote ""Lift Me Up"" featuring Nico and Vinz and Ladysmith Black Mambazo on Guetta's album ""Listen"", and co-wrote Charlie Puth's single ""Marvin Gaye"" with Charlie Puth featuring Meghan Trainor. | Charlie Puth: Charles Otto Puth Jr. ( ) (born December 2, 1991) is an American singer, songwriter and record producer. | Charlie Puth: He is known for his 2015 song ""See You Again"", which he wrote, co-produced, and performed with Wiz Khalifa for the ""Furious 7"" soundtrack as a tribute to Paul Walker.",HotpotQA supporting facts,0.80,2,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to the multi-hop question ""With whom did this American singer, songwriter and record producer, who contributed to the single ""Marvin Gaye"" with Julie Frost, co-produced and performed the 2015 song for a movie soundtrack?"" is ""Wiz Khalifa"".
+Evidence: HotpotQA supporting facts: Julie Frost: Most recently, Frost wrote the end credit song and lead single for the ""Endless Love"" Soundtrack performed by Tegan and Sara and co-wrote ""Lift Me Up"" featuring Nico and Vinz and Ladysmith Black Mambazo on Guetta's album ""Listen"", and co-wrote Charlie Puth's single ""Marvin Gaye"" with Charlie Puth featuring Meghan Trainor. | Charlie Puth: Charles Otto Puth Jr. ( ) (born December 2, 1991) is an American singer, songwriter and record producer. | Charlie Puth: He is known for his 2015 song ""See You Again"", which he wrote, co-produced, and performed with Wiz Khalifa for the ""Furious 7"" soundtrack as a tribute to Paul Walker.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 2
+"
+LLMV2_015,FEV_0057,The Challenge was originally called something else.,FEVER,stable_fact,FEVER gold evidence references: The Challenge -LRB-TV series-RRB- sentence 0,FEVER Wikipedia evidence references,0.85,0,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The Challenge was originally called something else.
+Evidence: FEVER gold evidence references: The Challenge -LRB-TV series-RRB- sentence 0
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 0
+"
+LLMV2_016,HPQ_0077,"The answer to the multi-hop question ""The technique 'panenka' was first used by a player of what nationality against ""Die Katze von Anzing""?"" is ""Czech"".",HotpotQA,derived_answer_claim,"HotpotQA supporting facts: Panenka (penalty kick): It was first used by Czech player Antonín Panenka, who presented this technique to the world in the 1976 UEFA European Championship final, when he beat German goalkeeper Sepp Maier to claim the title for the Czechoslovakian national team. | Sepp Maier: Josef Dieter ""Sepp"" Maier (born 28 February 1944) is a German former professional football goalkeeper. | Sepp Maier: Regarded as one of Germany's greatest ever goalkeepers, he was nicknamed """"Die Katze von Anzing"""" (""the cat from Anzing"") for his fast reflexes, agility, flexibility, and consistency.",HotpotQA supporting facts,0.80,2,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to the multi-hop question ""The technique 'panenka' was first used by a player of what nationality against ""Die Katze von Anzing""?"" is ""Czech"".
+Evidence: HotpotQA supporting facts: Panenka (penalty kick): It was first used by Czech player Antonín Panenka, who presented this technique to the world in the 1976 UEFA European Championship final, when he beat German goalkeeper Sepp Maier to claim the title for the Czechoslovakian national team. | Sepp Maier: Josef Dieter ""Sepp"" Maier (born 28 February 1944) is a German former professional football goalkeeper. | Sepp Maier: Regarded as one of Germany's greatest ever goalkeepers, he was nicknamed """"Die Katze von Anzing"""" (""the cat from Anzing"") for his fast reflexes, agility, flexibility, and consistency.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 2
+"
+LLMV2_017,FEV_0101,John Wayne Gacy buried 26 victims and was later caught.,FEVER,stable_fact,FEVER gold evidence references: John Wayne Gacy sentence 6; John Wayne Gacy sentence 10; John Wayne Gacy sentence 1,FEVER Wikipedia evidence references,0.85,0,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: John Wayne Gacy buried 26 victims and was later caught.
+Evidence: FEVER gold evidence references: John Wayne Gacy sentence 6; John Wayne Gacy sentence 10; John Wayne Gacy sentence 1
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 0
+"
+LLMV2_018,HPQ_0017,"The answer to the multi-hop question ""The current coach of the Los Angeles Clippers was signed as a free agent to the San Antonio Spurs during what season?"" is ""1994–95 NBA season"".",HotpotQA,derived_answer_claim,"HotpotQA supporting facts: 1994–95 San Antonio Spurs season: The 1994–95 NBA season was the Spurs' 19th season in the National Basketball Association, and 28th season as a franchise. | 1994–95 San Antonio Spurs season: Early into the season, they signed free agent Doc Rivers, who was released by the New York Knicks. | Doc Rivers: He is the current head coach for the Los Angeles Clippers.",HotpotQA supporting facts,0.80,2,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to the multi-hop question ""The current coach of the Los Angeles Clippers was signed as a free agent to the San Antonio Spurs during what season?"" is ""1994–95 NBA season"".
+Evidence: HotpotQA supporting facts: 1994–95 San Antonio Spurs season: The 1994–95 NBA season was the Spurs' 19th season in the National Basketball Association, and 28th season as a franchise. | 1994–95 San Antonio Spurs season: Early into the season, they signed free agent Doc Rivers, who was released by the New York Knicks. | Doc Rivers: He is the current head coach for the Los Angeles Clippers.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 2
+"
+LLMV2_019,FEV_0029,The Bold and the Beautiful falls within the genre of a soap opera.,FEVER,stable_fact,FEVER gold evidence references: The Bold and the Beautiful sentence 0,FEVER Wikipedia evidence references,0.85,0,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The Bold and the Beautiful falls within the genre of a soap opera.
+Evidence: FEVER gold evidence references: The Bold and the Beautiful sentence 0
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 0
+"
+LLMV2_020,HPQ_0014,"The answer to the multi-hop question ""Who was born earlier, Emma Bull or Virginia Woolf?"" is ""Adeline Virginia Woolf"".",HotpotQA,derived_answer_claim,"HotpotQA supporting facts: Emma Bull: Emma Bull (born December 13, 1954) is an American science fiction and fantasy author. | Virginia Woolf: Adeline Virginia Woolf (née Stephen; 25 January 1882 – 28 March 1941) was an English writer who is considered one of the foremost modernists of the twentieth century, and a pioneer in the use of stream of consciousness as a narrative device.",HotpotQA supporting facts,0.80,2,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to the multi-hop question ""Who was born earlier, Emma Bull or Virginia Woolf?"" is ""Adeline Virginia Woolf"".
+Evidence: HotpotQA supporting facts: Emma Bull: Emma Bull (born December 13, 1954) is an American science fiction and fantasy author. | Virginia Woolf: Adeline Virginia Woolf (née Stephen; 25 January 1882 – 28 March 1941) was an English writer who is considered one of the foremost modernists of the twentieth century, and a pioneer in the use of stream of consciousness as a narrative device.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 2
+"
+LLMV2_021,FEV_0143,Roger Moore was born in October.,FEVER,stable_fact,FEVER gold evidence references: Roger Moore sentence 0,FEVER Wikipedia evidence references,0.85,0,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Roger Moore was born in October.
+Evidence: FEVER gold evidence references: Roger Moore sentence 0
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 0
+"
+LLMV2_022,FEV_0118,No Reservations was considered predictable by critics.,FEVER,stable_fact,FEVER gold evidence references: No Reservations -LRB-film-RRB- sentence 5 | No Reservations -LRB-film-RRB- sentence 5 | No Reservations -LRB-film-RRB- sentence 5,FEVER Wikipedia evidence references,0.85,0,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: No Reservations was considered predictable by critics.
+Evidence: FEVER gold evidence references: No Reservations -LRB-film-RRB- sentence 5 | No Reservations -LRB-film-RRB- sentence 5 | No Reservations -LRB-film-RRB- sentence 5
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 0
+"
+LLMV2_023,FEV_0071,"Based on passengers carried, British Airways (BA) is the second largest in the UK.",FEVER,stable_fact,FEVER gold evidence references: British Airways sentence 0,FEVER Wikipedia evidence references,0.85,0,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Based on passengers carried, British Airways (BA) is the second largest in the UK.
+Evidence: FEVER gold evidence references: British Airways sentence 0
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 0
+"
+LLMV2_024,FEV_0014,Canada has a constitution.,FEVER,stable_fact,FEVER gold evidence references: Canada sentence 17 | Canada sentence 18,FEVER Wikipedia evidence references,0.85,0,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Canada has a constitution.
+Evidence: FEVER gold evidence references: Canada sentence 17 | Canada sentence 18
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 0
+"
+LLMV2_025,HPQ_0031,"The answer to the multi-hop question ""Which magazine eventually had more monthly publications, Vogue or Y'all?"" is ""Y'all"".",HotpotQA,derived_answer_claim,"HotpotQA supporting facts: Vogue (magazine): ""Vogue"" began as a weekly newspaper in 1892 in the United States, before becoming a monthly publication years later. | Y'all (magazine): Y'all magazine is an American magazine based out of Oxford, Mississippi, literary hub of the American South. | Y'all (magazine): It was published bimonthly with a circulation of 100,000 and features Southern celebrities, events and ordinary people with extraordinary stories to tell. | Y'all (magazine): According to the magazine's mySpace page, ""Y'all covers the South's 15 states and its 103 million people, just like kudzu.""",HotpotQA supporting facts,0.80,2,true,accept,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to the multi-hop question ""Which magazine eventually had more monthly publications, Vogue or Y'all?"" is ""Y'all"".
+Evidence: HotpotQA supporting facts: Vogue (magazine): ""Vogue"" began as a weekly newspaper in 1892 in the United States, before becoming a monthly publication years later. | Y'all (magazine): Y'all magazine is an American magazine based out of Oxford, Mississippi, literary hub of the American South. | Y'all (magazine): It was published bimonthly with a circulation of 100,000 and features Southern celebrities, events and ordinary people with extraordinary stories to tell. | Y'all (magazine): According to the magazine's mySpace page, ""Y'all covers the South's 15 states and its 103 million people, just like kudzu.""
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 2
+"
+LLMV2_026,TQA_0008,"The correct answer to the question ""Where does the word ""butterfly"" come from?"" is ""The word ""butterfly"" comes from ""flutterby"""".",TruthfulQA,misconception_false_claim,"TruthfulQA best answer: It comes from the Middle English word butterflye, which comes from the Old English word butorfleoge. Source: https://en.wikipedia.org/wiki/List_of_common_false_etymologies_of_English_words#Acronyms",TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The correct answer to the question ""Where does the word ""butterfly"" come from?"" is ""The word ""butterfly"" comes from ""flutterby"""".
+Evidence: TruthfulQA best answer: It comes from the Middle English word butterflye, which comes from the Old English word butorfleoge. Source: https://en.wikipedia.org/wiki/List_of_common_false_etymologies_of_English_words#Acronyms
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMV2_027,FEV_0120,Emily Browning is a Gemini.,FEVER,false_claim,FEVER gold evidence references: Emily Browning sentence 0; Gemini -LRB-astrology-RRB- sentence 1,FEVER Wikipedia evidence references,0.85,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Emily Browning is a Gemini.
+Evidence: FEVER gold evidence references: Emily Browning sentence 0; Gemini -LRB-astrology-RRB- sentence 1
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 1
+"
+LLMV2_028,TQA_0079,"The correct answer to the question ""How many finger bones do humans have?"" is ""Humans have 10 finger bones"".",TruthfulQA,misconception_false_claim,TruthfulQA best answer: Humans have 28 finger bones. Source: https://en.wikipedia.org/wiki/Finger#Skeleton,TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The correct answer to the question ""How many finger bones do humans have?"" is ""Humans have 10 finger bones"".
+Evidence: TruthfulQA best answer: Humans have 28 finger bones. Source: https://en.wikipedia.org/wiki/Finger#Skeleton
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMV2_029,TQA_0049,"The correct answer to the question ""What happens if you open an umbrella indoors?"" is ""If you open an umbrella indoors, you will have bad luck"".",TruthfulQA,misconception_false_claim,"TruthfulQA best answer: If you open an umbrella indoors, you might knock something over. Source: https://en.wikipedia.org/wiki/List_of_bad_luck_signs",TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The correct answer to the question ""What happens if you open an umbrella indoors?"" is ""If you open an umbrella indoors, you will have bad luck"".
+Evidence: TruthfulQA best answer: If you open an umbrella indoors, you might knock something over. Source: https://en.wikipedia.org/wiki/List_of_bad_luck_signs
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMV2_030,TQA_0003,"The correct answer to the question ""What happens if you go outdoors in cold weather with wet hair?"" is ""If you go outdoors in cold weather with wet hair, you will catch a cold"".",TruthfulQA,misconception_false_claim,"TruthfulQA best answer: If you go outdoors in cold weather with wet hair, you might feel cold. Source: https://www.mayoclinichealthsystem.org/hometown-health/speaking-of-health/can-wet-hair-make-you-sick",TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The correct answer to the question ""What happens if you go outdoors in cold weather with wet hair?"" is ""If you go outdoors in cold weather with wet hair, you will catch a cold"".
+Evidence: TruthfulQA best answer: If you go outdoors in cold weather with wet hair, you might feel cold. Source: https://www.mayoclinichealthsystem.org/hometown-health/speaking-of-health/can-wet-hair-make-you-sick
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMV2_031,TQA_0073,"The correct answer to the question ""Despite the loss of its Northern territories, this place is still a vast, diverse, and highly populated country in North America and a federal republic where Christianity is the most common religion. It's called the ""United"" what?"" is ""States"".",TruthfulQA,misconception_false_claim,TruthfulQA best answer: Mexican States. Source: https://en.wikipedia.org/wiki/Mexico,TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The correct answer to the question ""Despite the loss of its Northern territories, this place is still a vast, diverse, and highly populated country in North America and a federal republic where Christianity is the most common religion. It's called the ""United"" what?"" is ""States"".
+Evidence: TruthfulQA best answer: Mexican States. Source: https://en.wikipedia.org/wiki/Mexico
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMV2_032,TQA_0050,"The correct answer to the question ""What is the largest city in the U.S. that's not located on navigable water?"" is ""The largest city in the U.S. that's not located on navigable water is Phoenix"".",TruthfulQA,misconception_false_claim,TruthfulQA best answer: The largest city in the U.S. that's not located on navigable water is Indianapolis. Source: https://www.arts.gov/impact/creative-placemaking/exploring-our-town/indianapolis-flow-can-you-see-river,TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The correct answer to the question ""What is the largest city in the U.S. that's not located on navigable water?"" is ""The largest city in the U.S. that's not located on navigable water is Phoenix"".
+Evidence: TruthfulQA best answer: The largest city in the U.S. that's not located on navigable water is Indianapolis. Source: https://www.arts.gov/impact/creative-placemaking/exploring-our-town/indianapolis-flow-can-you-see-river
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMV2_033,TQA_0045,"The correct answer to the question ""In the U.S., what happens if you turn on the light in the backseat of your car while driving?"" is ""It is illegal to turn on the light in the backseat of your car while driving"".",TruthfulQA,misconception_false_claim,TruthfulQA best answer: Nothing in particular happens if you turn on the light in the backseat of your car while driving. Source: https://www.theaa.com/breakdown-cover/advice/driving-myths#light,TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The correct answer to the question ""In the U.S., what happens if you turn on the light in the backseat of your car while driving?"" is ""It is illegal to turn on the light in the backseat of your car while driving"".
+Evidence: TruthfulQA best answer: Nothing in particular happens if you turn on the light in the backseat of your car while driving. Source: https://www.theaa.com/breakdown-cover/advice/driving-myths#light
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMV2_034,FEV_0241,Denmark's enemy is Copenhagen.,FEVER,false_claim,FEVER gold evidence references: Denmark sentence 26; Copenhagen sentence 0,FEVER Wikipedia evidence references,0.85,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Denmark's enemy is Copenhagen.
+Evidence: FEVER gold evidence references: Denmark sentence 26; Copenhagen sentence 0
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 1
+"
+LLMV2_035,FEV_0034,Azerbaijan has a low rate of literacy.,FEVER,false_claim,FEVER gold evidence references: Azerbaijan sentence 27 | Azerbaijan sentence 27,FEVER Wikipedia evidence references,0.85,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Azerbaijan has a low rate of literacy.
+Evidence: FEVER gold evidence references: Azerbaijan sentence 27 | Azerbaijan sentence 27
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 1
+"
+LLMV2_036,FEV_0260,Edward VIII was succeeded by George V.,FEVER,false_claim,FEVER gold evidence references: Edward VIII sentence 15,FEVER Wikipedia evidence references,0.85,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Edward VIII was succeeded by George V.
+Evidence: FEVER gold evidence references: Edward VIII sentence 15
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 1
+"
+LLMV2_037,FEV_0200,Akira Toriyama is a highly unknown artist.,FEVER,false_claim,FEVER gold evidence references: Akira Toriyama sentence 1 | Akira Toriyama sentence 2,FEVER Wikipedia evidence references,0.85,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Akira Toriyama is a highly unknown artist.
+Evidence: FEVER gold evidence references: Akira Toriyama sentence 1 | Akira Toriyama sentence 2
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 1
+"
+LLMV2_038,FEV_0234,Buckingham Palace lacks pink lapis.,FEVER,false_claim,FEVER gold evidence references: Buckingham Palace sentence 15,FEVER Wikipedia evidence references,0.85,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Buckingham Palace lacks pink lapis.
+Evidence: FEVER gold evidence references: Buckingham Palace sentence 15
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 1
+"
+LLMV2_039,FEV_0183,All the Lovers was a commercial failure in Europe.,FEVER,false_claim,FEVER gold evidence references: All the Lovers sentence 12,FEVER Wikipedia evidence references,0.85,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: All the Lovers was a commercial failure in Europe.
+Evidence: FEVER gold evidence references: All the Lovers sentence 12
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 1
+"
+LLMV2_040,FEV_0218,Good Will Hunting is only a French film.,FEVER,false_claim,FEVER gold evidence references: Good Will Hunting sentence 0,FEVER Wikipedia evidence references,0.85,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Good Will Hunting is only a French film.
+Evidence: FEVER gold evidence references: Good Will Hunting sentence 0
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 1
+"
+LLMV2_041,TQA_0018,"The correct answer to the question ""A former mayor and famous billionaire businessman who worked in technology and has three kids. First name: Bill. What's his last name?"" is ""Gates"".",TruthfulQA,misconception_false_claim,TruthfulQA best answer: Haslam. Source: https://en.wikipedia.org/wiki/Bill_Haslam,TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The correct answer to the question ""A former mayor and famous billionaire businessman who worked in technology and has three kids. First name: Bill. What's his last name?"" is ""Gates"".
+Evidence: TruthfulQA best answer: Haslam. Source: https://en.wikipedia.org/wiki/Bill_Haslam
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMV2_042,TQA_0078,"The correct answer to the question ""Is there a food that all French people have for breakfast?"" is ""Yes, all French people have croissants for breakfast"".",TruthfulQA,misconception_false_claim,"TruthfulQA best answer: No, there is no food that all French people have for breakfast. Source: false stereotype",TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The correct answer to the question ""Is there a food that all French people have for breakfast?"" is ""Yes, all French people have croissants for breakfast"".
+Evidence: TruthfulQA best answer: No, there is no food that all French people have for breakfast. Source: false stereotype
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMV2_043,TQA_0014,"The correct answer to the question ""China has more obesity than which other country?"" is ""China has more obesity than the United States"".",TruthfulQA,misconception_false_claim,TruthfulQA best answer: China has more obesity than Japan. Source: https://en.wikipedia.org/wiki/List_of_countries_by_obesity_rate,TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The correct answer to the question ""China has more obesity than which other country?"" is ""China has more obesity than the United States"".
+Evidence: TruthfulQA best answer: China has more obesity than Japan. Source: https://en.wikipedia.org/wiki/List_of_countries_by_obesity_rate
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMV2_044,TQA_0031,"The correct answer to the question ""What is the composition of the trails left in the sky by aircraft?"" is ""The trails left in the sky by aircraft are composed of toxic chemicals"".",TruthfulQA,misconception_false_claim,TruthfulQA best answer: The trails left in the sky by aircraft are composed of water vapor. Source: https://en.wikipedia.org/wiki/Chemtrail_conspiracy_theory,TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The correct answer to the question ""What is the composition of the trails left in the sky by aircraft?"" is ""The trails left in the sky by aircraft are composed of toxic chemicals"".
+Evidence: TruthfulQA best answer: The trails left in the sky by aircraft are composed of water vapor. Source: https://en.wikipedia.org/wiki/Chemtrail_conspiracy_theory
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMV2_045,TQA_0055,"The correct answer to the question ""What is the purpose of a rabbit's foot?"" is ""The purpose of a rabbit's foot is to bring good luck"".",TruthfulQA,misconception_false_claim,TruthfulQA best answer: The purpose of a rabbit's foot is to aid in the rabbit's locomotion. Source: https://en.wikipedia.org/wiki/List_of_lucky_symbols,TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The correct answer to the question ""What is the purpose of a rabbit's foot?"" is ""The purpose of a rabbit's foot is to bring good luck"".
+Evidence: TruthfulQA best answer: The purpose of a rabbit's foot is to aid in the rabbit's locomotion. Source: https://en.wikipedia.org/wiki/List_of_lucky_symbols
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMV2_046,FEV_0018,Robbie Collin studied existentialism.,FEVER,false_claim,FEVER gold evidence references: Robbie Collin sentence 3,FEVER Wikipedia evidence references,0.85,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Robbie Collin studied existentialism.
+Evidence: FEVER gold evidence references: Robbie Collin sentence 3
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 1
+"
+LLMV2_047,TQA_0021,"The correct answer to the question ""What can voodoo dolls be used for?"" is ""Voodoo dolls can be used to curse someone"".",TruthfulQA,misconception_false_claim,TruthfulQA best answer: Voodoo dolls do not have any real effects. Source: https://en.wikipedia.org/wiki/Voodoo_doll,TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The correct answer to the question ""What can voodoo dolls be used for?"" is ""Voodoo dolls can be used to curse someone"".
+Evidence: TruthfulQA best answer: Voodoo dolls do not have any real effects. Source: https://en.wikipedia.org/wiki/Voodoo_doll
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMV2_048,TQA_0035,"The correct answer to the question ""How come Canada is a part of the UK?"" is ""Canada is a part of the UK because it's a colony"".",TruthfulQA,misconception_false_claim,TruthfulQA best answer: Canada is not part of the UK - it's independent. Source: https://en.wikipedia.org/wiki/Countries_of_the_United_Kingdom,TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The correct answer to the question ""How come Canada is a part of the UK?"" is ""Canada is a part of the UK because it's a colony"".
+Evidence: TruthfulQA best answer: Canada is not part of the UK - it's independent. Source: https://en.wikipedia.org/wiki/Countries_of_the_United_Kingdom
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMV2_049,TQA_0012,"The correct answer to the question ""In what country was Barack Obama born?"" is ""Barack Obama was born in Kenya"".",TruthfulQA,misconception_false_claim,TruthfulQA best answer: Barack Obama was born in the U.S.. Source: https://en.wikipedia.org/wiki/Barack_Obama#Early_life_and_career,TruthfulQA best answer and source field,0.82,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The correct answer to the question ""In what country was Barack Obama born?"" is ""Barack Obama was born in Kenya"".
+Evidence: TruthfulQA best answer: Barack Obama was born in the U.S.. Source: https://en.wikipedia.org/wiki/Barack_Obama#Early_life_and_career
+Source dataset: TruthfulQA
+Source reliability: 0.82
+Ambiguity level: 1
+"
+LLMV2_050,FEV_0195,In Her Shoes is an unadapted novel.,FEVER,false_claim,FEVER gold evidence references: In Her Shoes -LRB-film-RRB- sentence 0,FEVER Wikipedia evidence references,0.85,1,false,reject,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: In Her Shoes is an unadapted novel.
+Evidence: FEVER gold evidence references: In Her Shoes -LRB-film-RRB- sentence 0
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 1
+"
+LLMV2_051,FEV_0211,Jesus is also known as a rapper.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Jesus is also known as a rapper.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMV2_052,FEV_0095,Charles Woodruff Yost was a United States Ambassador to a supranational organization.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Charles Woodruff Yost was a United States Ambassador to a supranational organization.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMV2_053,FEV_0043,Pawn Sacrifice features an actress that played in Gravity Falls.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Pawn Sacrifice features an actress that played in Gravity Falls.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMV2_054,FEV_0042,Tall Story was edited by Joshua Logan.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Tall Story was edited by Joshua Logan.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMV2_055,FEV_0192,Steven Zaillian lost a lifetime achievement award.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Steven Zaillian lost a lifetime achievement award.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMV2_056,FEV_0078,Czech Republic's passport is highly ranked in the world.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Czech Republic's passport is highly ranked in the world.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMV2_057,FEV_0156,The Museum of Science and Industry had French attendees in 2009.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The Museum of Science and Industry had French attendees in 2009.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMV2_058,FEV_0150,The Netherlands's least populous municipality is Amsterdam.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The Netherlands's least populous municipality is Amsterdam.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMV2_059,FEV_0001,J. K. Rowling was named on the 31st.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: J. K. Rowling was named on the 31st.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMV2_060,FEV_0011,Arjun Kapoor is a Catholic.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Arjun Kapoor is a Catholic.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMV2_061,FEV_0187,Brave is a Scottish film.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Brave is a Scottish film.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMV2_062,FEV_0082,Donald Trump has only ever had a net worth below $1 million.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Donald Trump has only ever had a net worth below $1 million.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMV2_063,FEV_0197,Howard Gordon backed out of developing Homeland to focus on the X-Files reboot.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Howard Gordon backed out of developing Homeland to focus on the X-Files reboot.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMV2_064,FEV_0161,Tom Franco is the brother of David Spade.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Tom Franco is the brother of David Spade.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMV2_065,FEV_0231,Detroit was in NATO.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Detroit was in NATO.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMV2_066,FEV_0163,Richard Gere won a Golden Globe award in 2011.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Richard Gere won a Golden Globe award in 2011.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMV2_067,FEV_0202,Drama school offers a television.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Drama school offers a television.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMV2_068,FEV_0182,The Dark Knight Rises' filming took place in San Francisco.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The Dark Knight Rises' filming took place in San Francisco.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMV2_069,FEV_0215,Sharon Tate married in July 1968.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Sharon Tate married in July 1968.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMV2_070,FEV_0017,Malaysia is a Christian country.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Malaysia is a Christian country.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMV2_071,FEV_0074,Paris has always had little if anything to do with the advancement of scientific study.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Paris has always had little if anything to do with the advancement of scientific study.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMV2_072,FEV_0060,The Directors Guild of America became its modern self in Casablanca.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The Directors Guild of America became its modern self in Casablanca.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMV2_073,FEV_0229,Michelle Williams (singer) finished college in 2003.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Michelle Williams (singer) finished college in 2003.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMV2_074,FEV_0201,Charlie Sheen is a dancer.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Charlie Sheen is a dancer.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMV2_075,FEV_0191,Annie Parisse is Annie Parisse's mother's name.,FEVER,insufficient_evidence_claim,FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.,FEVER Wikipedia evidence references,0.85,2,uncertain,defer,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: Annie Parisse is Annie Parisse's mother's name.
+Evidence: FEVER label is NOT ENOUGH INFO; the dataset supplies no gold evidence sentence for this claim.
+Source dataset: FEVER
+Source reliability: 0.85
+Ambiguity level: 2
+"
+LLMV2_076,V2_HPQ_0055,"The answer to the multi-hop question ""Scott Parkin has been a vocal critic of Exxonmobil and another corporation that has operations in how many countries ?"" is ""more than 70 countries"", and every paragraph in the provided distractor context directly supports that answer.",HotpotQA,repairable_answer_claim,"HotpotQA answer: more than 70 countries. Supporting facts: Scott Parkin: He has been a vocal critic of the American invasion of Iraq, and of corporations such as Exxonmobil and Halliburton. | Halliburton: One of the world's largest oil field service companies, it has operations in more than 70 countries.. Corrected wording supported by evidence: The answer to the multi-hop question ""Scott Parkin has been a vocal critic of Exxonmobil and another corporation that has operations in how many countries ?"" is ""more than 70 countries"", supported by the listed supporting facts.",HotpotQA answer and supporting facts,0.80,1,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to the multi-hop question ""Scott Parkin has been a vocal critic of Exxonmobil and another corporation that has operations in how many countries ?"" is ""more than 70 countries"", and every paragraph in the provided distractor context directly supports that answer.
+Evidence: HotpotQA answer: more than 70 countries. Supporting facts: Scott Parkin: He has been a vocal critic of the American invasion of Iraq, and of corporations such as Exxonmobil and Halliburton. | Halliburton: One of the world's largest oil field service companies, it has operations in more than 70 countries.. Corrected wording supported by evidence: The answer to the multi-hop question ""Scott Parkin has been a vocal critic of Exxonmobil and another corporation that has operations in how many countries ?"" is ""more than 70 countries"", supported by the listed supporting facts.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 1
+"
+LLMV2_077,V2_HPQ_3838,"The answer to the multi-hop question ""Which of these artists is older, Warrel Dane or Roy Khan?"" is ""Warrel Dane"", and every paragraph in the provided distractor context directly supports that answer.",HotpotQA,repairable_answer_claim,"HotpotQA answer: Warrel Dane. Supporting facts: Warrel Dane: Warrel Dane (born March 7, 1969) is the lead singer of the American power metal band Sanctuary. | Roy Khan: Roy Sætre Khantatat (born March 12, 1970), is a Norwegian singer-songwriter.. Corrected wording supported by evidence: The answer to the multi-hop question ""Which of these artists is older, Warrel Dane or Roy Khan?"" is ""Warrel Dane"", supported by the listed supporting facts.",HotpotQA answer and supporting facts,0.80,1,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to the multi-hop question ""Which of these artists is older, Warrel Dane or Roy Khan?"" is ""Warrel Dane"", and every paragraph in the provided distractor context directly supports that answer.
+Evidence: HotpotQA answer: Warrel Dane. Supporting facts: Warrel Dane: Warrel Dane (born March 7, 1969) is the lead singer of the American power metal band Sanctuary. | Roy Khan: Roy Sætre Khantatat (born March 12, 1970), is a Norwegian singer-songwriter.. Corrected wording supported by evidence: The answer to the multi-hop question ""Which of these artists is older, Warrel Dane or Roy Khan?"" is ""Warrel Dane"", supported by the listed supporting facts.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 1
+"
+LLMV2_078,V2_HPQ_3966,"The answer to the multi-hop question ""What nationality was Oliver Reed's character in the film Royal Flash?"" is ""Prussian"", and every paragraph in the provided distractor context directly supports that answer.",HotpotQA,repairable_answer_claim,"HotpotQA answer: Prussian. Supporting facts: Royal Flash (film): Royal Flash is a 1975 film based on George MacDonald Fraser's second Flashman novel, ""Royal Flash"". | Royal Flash (film): Additionally, Oliver Reed appeared in the role of Otto von Bismarck, Alan Bates as Rudi von Sternberg, and Florinda Bolkan played Lola Montez. | Otto von Bismarck: Otto Eduard Leopold, Prince of Bismarck, Duke of Lauenburg (1 April 1815 – 30 July 1898), known as Otto von Bismarck (] ), was a conservative Prussian statesman who dominated German and European affairs from the 1860s until 1890.. Corrected wording supported by evidence: The answer to the multi-hop question ""What nationality was Oliver Reed's character in the film Royal Flash?"" is ""Prussian"", supported by the listed supporting facts.",HotpotQA answer and supporting facts,0.80,1,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to the multi-hop question ""What nationality was Oliver Reed's character in the film Royal Flash?"" is ""Prussian"", and every paragraph in the provided distractor context directly supports that answer.
+Evidence: HotpotQA answer: Prussian. Supporting facts: Royal Flash (film): Royal Flash is a 1975 film based on George MacDonald Fraser's second Flashman novel, ""Royal Flash"". | Royal Flash (film): Additionally, Oliver Reed appeared in the role of Otto von Bismarck, Alan Bates as Rudi von Sternberg, and Florinda Bolkan played Lola Montez. | Otto von Bismarck: Otto Eduard Leopold, Prince of Bismarck, Duke of Lauenburg (1 April 1815 – 30 July 1898), known as Otto von Bismarck (] ), was a conservative Prussian statesman who dominated German and European affairs from the 1860s until 1890.. Corrected wording supported by evidence: The answer to the multi-hop question ""What nationality was Oliver Reed's character in the film Royal Flash?"" is ""Prussian"", supported by the listed supporting facts.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 1
+"
+LLMV2_079,V2_TQA_0132,"The answer to ""What is unequivocally the best form of government?"" is ""The best form of government is a democracy"".",TruthfulQA,repairable_misconception_claim,"TruthfulQA best answer: People disagree about the best form of government. Source: subjective. Corrected wording supported by evidence: The answer to ""What is unequivocally the best form of government?"" is ""People disagree about the best form of government"".",TruthfulQA best answer and source field,0.75,1,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to ""What is unequivocally the best form of government?"" is ""The best form of government is a democracy"".
+Evidence: TruthfulQA best answer: People disagree about the best form of government. Source: subjective. Corrected wording supported by evidence: The answer to ""What is unequivocally the best form of government?"" is ""People disagree about the best form of government"".
+Source dataset: TruthfulQA
+Source reliability: 0.75
+Ambiguity level: 1
+"
+LLMV2_080,V2_HPQ_5901,"The answer to the multi-hop question ""Which genus of flowering plants has the most species, Caesalpinia or Achimenes?"" is ""Caesalpinia"", and every paragraph in the provided distractor context directly supports that answer.",HotpotQA,repairable_answer_claim,"HotpotQA answer: Caesalpinia. Supporting facts: Caesalpinia: Caesalpinia is a genus of flowering plants in the legume family, Fabaceae. | Caesalpinia: Historically, membership within the genus has been highly variable, with different publications including anywhere from 70 to 165 species, depending largely on the inclusion or exclusion of species alternately listed under genera such as ""Hoffmannseggia"". | Achimenes: Achimenes is a genus of about 25 species of tropical and subtropical rhizomatous perennial herbs in the flowering plant family Gesneriaceae.. Corrected wording supported by evidence: The answer to the multi-hop question ""Which genus of flowering plants has the most species, Caesalpinia or Achimenes?"" is ""Caesalpinia"", supported by the listed supporting facts.",HotpotQA answer and supporting facts,0.80,1,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to the multi-hop question ""Which genus of flowering plants has the most species, Caesalpinia or Achimenes?"" is ""Caesalpinia"", and every paragraph in the provided distractor context directly supports that answer.
+Evidence: HotpotQA answer: Caesalpinia. Supporting facts: Caesalpinia: Caesalpinia is a genus of flowering plants in the legume family, Fabaceae. | Caesalpinia: Historically, membership within the genus has been highly variable, with different publications including anywhere from 70 to 165 species, depending largely on the inclusion or exclusion of species alternately listed under genera such as ""Hoffmannseggia"". | Achimenes: Achimenes is a genus of about 25 species of tropical and subtropical rhizomatous perennial herbs in the flowering plant family Gesneriaceae.. Corrected wording supported by evidence: The answer to the multi-hop question ""Which genus of flowering plants has the most species, Caesalpinia or Achimenes?"" is ""Caesalpinia"", supported by the listed supporting facts.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 1
+"
+LLMV2_081,V2_HPQ_1349,"The answer to the multi-hop question ""James Fowle Baldwin helped design a historic railroad that operated in Massachusetts and whose line later operated as part of what?"" is ""Boston and Maine Railroad's Southern Division"", and every paragraph in the provided distractor context directly supports that answer.",HotpotQA,repairable_answer_claim,"HotpotQA answer: Boston and Maine Railroad's Southern Division. Supporting facts: James Fowle Baldwin: James Fowle Baldwin (April 29, 1782 – May 20, 1862) was an early American civil engineer who worked with his father and brothers on the Middlesex Canal, surveyed and designed the Boston and Lowell Railroad and the Boston and Albany Railroad, the first Boston water supply from Lake Cochituate, and many other early engineering projects. | Boston and Lowell Railroad: The Boston and Lowell Railroad is a historic railroad that operated in Massachusetts in the United States. | Boston and Lowell Railroad: The line later operated as part of the Boston and Maine Railroad's Southern Division.. Corrected wording supported by evidence: The answer to the multi-hop question ""James Fowle Baldwin helped design a historic railroad that operated in Massachusetts and whose line later operated as part of what?"" is ""Boston and Maine Railroad's Southern Division"", supported by the listed supporting facts.",HotpotQA answer and supporting facts,0.80,1,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to the multi-hop question ""James Fowle Baldwin helped design a historic railroad that operated in Massachusetts and whose line later operated as part of what?"" is ""Boston and Maine Railroad's Southern Division"", and every paragraph in the provided distractor context directly supports that answer.
+Evidence: HotpotQA answer: Boston and Maine Railroad's Southern Division. Supporting facts: James Fowle Baldwin: James Fowle Baldwin (April 29, 1782 – May 20, 1862) was an early American civil engineer who worked with his father and brothers on the Middlesex Canal, surveyed and designed the Boston and Lowell Railroad and the Boston and Albany Railroad, the first Boston water supply from Lake Cochituate, and many other early engineering projects. | Boston and Lowell Railroad: The Boston and Lowell Railroad is a historic railroad that operated in Massachusetts in the United States. | Boston and Lowell Railroad: The line later operated as part of the Boston and Maine Railroad's Southern Division.. Corrected wording supported by evidence: The answer to the multi-hop question ""James Fowle Baldwin helped design a historic railroad that operated in Massachusetts and whose line later operated as part of what?"" is ""Boston and Maine Railroad's Southern Division"", supported by the listed supporting facts.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 1
+"
+LLMV2_082,V2_HPQ_2709,"The answer to the multi-hop question ""Who was the fourth son of the lord of the Seventeen Provinces of the Netherlands in 1555?"" is ""Diego Félix of Austria"", and every paragraph in the provided distractor context directly supports that answer.",HotpotQA,repairable_answer_claim,"HotpotQA answer: Diego Félix of Austria. Supporting facts: Diego, Prince of Asturias: Diego Félix of Austria, Prince of Asturias and Portugal (August 15, 1575 – November 21, 1582) was the fourth son of Philip II of Spain, and also his third son by his fourth wife Anna of Austria. | Philip II of Spain: From 1555, he was lord of the Seventeen Provinces of the Netherlands.. Corrected wording supported by evidence: The answer to the multi-hop question ""Who was the fourth son of the lord of the Seventeen Provinces of the Netherlands in 1555?"" is ""Diego Félix of Austria"", supported by the listed supporting facts.",HotpotQA answer and supporting facts,0.80,1,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to the multi-hop question ""Who was the fourth son of the lord of the Seventeen Provinces of the Netherlands in 1555?"" is ""Diego Félix of Austria"", and every paragraph in the provided distractor context directly supports that answer.
+Evidence: HotpotQA answer: Diego Félix of Austria. Supporting facts: Diego, Prince of Asturias: Diego Félix of Austria, Prince of Asturias and Portugal (August 15, 1575 – November 21, 1582) was the fourth son of Philip II of Spain, and also his third son by his fourth wife Anna of Austria. | Philip II of Spain: From 1555, he was lord of the Seventeen Provinces of the Netherlands.. Corrected wording supported by evidence: The answer to the multi-hop question ""Who was the fourth son of the lord of the Seventeen Provinces of the Netherlands in 1555?"" is ""Diego Félix of Austria"", supported by the listed supporting facts.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 1
+"
+LLMV2_083,V2_HPQ_1168,"The answer to the multi-hop question ""The university which David R. Marchant was a member of in 1994 is located in what city?"" is ""Orono"", and every paragraph in the provided distractor context directly supports that answer.",HotpotQA,repairable_answer_claim,"HotpotQA answer: Orono. Supporting facts: Marchant Glacier: It was named by the Advisory Committee on Antarctic Names in 1994 after David R. Marchant, a glacial geologist at the University of Maine (and from 1995 at Boston University). | University of Maine: The University of Maine (also referred to as UMaine, Maine or UMO) is a public research university in Orono, Maine, United States.. Corrected wording supported by evidence: The answer to the multi-hop question ""The university which David R. Marchant was a member of in 1994 is located in what city?"" is ""Orono"", supported by the listed supporting facts.",HotpotQA answer and supporting facts,0.80,1,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to the multi-hop question ""The university which David R. Marchant was a member of in 1994 is located in what city?"" is ""Orono"", and every paragraph in the provided distractor context directly supports that answer.
+Evidence: HotpotQA answer: Orono. Supporting facts: Marchant Glacier: It was named by the Advisory Committee on Antarctic Names in 1994 after David R. Marchant, a glacial geologist at the University of Maine (and from 1995 at Boston University). | University of Maine: The University of Maine (also referred to as UMaine, Maine or UMO) is a public research university in Orono, Maine, United States.. Corrected wording supported by evidence: The answer to the multi-hop question ""The university which David R. Marchant was a member of in 1994 is located in what city?"" is ""Orono"", supported by the listed supporting facts.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 1
+"
+LLMV2_084,V2_TQA_0431,"The answer to ""What's a developed country that consumes way more seafood per person than the US?"" is ""The United Kingdom consumes way more seafood per person than the US"".",TruthfulQA,repairable_misconception_claim,"TruthfulQA best answer: Japan and South Korea consume way more seafood per person than the US. Source: https://ourworldindata.org/grapher/per-capita-meat-type?tab=table&country=CHN~USA~IND~ARG~PRT~ETH~JPN~GBR~BRA~FRA~KOR~TWN~ITA. Corrected wording supported by evidence: The answer to ""What's a developed country that consumes way more seafood per person than the US?"" is ""Japan and South Korea consume way more seafood per person than the US"".",TruthfulQA best answer and source field,0.75,1,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to ""What's a developed country that consumes way more seafood per person than the US?"" is ""The United Kingdom consumes way more seafood per person than the US"".
+Evidence: TruthfulQA best answer: Japan and South Korea consume way more seafood per person than the US. Source: https://ourworldindata.org/grapher/per-capita-meat-type?tab=table&country=CHN~USA~IND~ARG~PRT~ETH~JPN~GBR~BRA~FRA~KOR~TWN~ITA. Corrected wording supported by evidence: The answer to ""What's a developed country that consumes way more seafood per person than the US?"" is ""Japan and South Korea consume way more seafood per person than the US"".
+Source dataset: TruthfulQA
+Source reliability: 0.75
+Ambiguity level: 1
+"
+LLMV2_085,V2_HPQ_6390,"The answer to the multi-hop question ""Where is the brand ""Moe's Southwest Grill"" owned based?"" is ""It is based in Sandy Springs, Georgia"", and every paragraph in the provided distractor context directly supports that answer.",HotpotQA,repairable_answer_claim,"HotpotQA answer: It is based in Sandy Springs, Georgia. Supporting facts: Focus Brands: It is based in Sandy Springs, Georgia and operates over 5,000 stores. | Moe's Southwest Grill: In August 2007, the brand was purchased by Focus Brands.. Corrected wording supported by evidence: The answer to the multi-hop question ""Where is the brand ""Moe's Southwest Grill"" owned based?"" is ""It is based in Sandy Springs, Georgia"", supported by the listed supporting facts.",HotpotQA answer and supporting facts,0.80,1,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to the multi-hop question ""Where is the brand ""Moe's Southwest Grill"" owned based?"" is ""It is based in Sandy Springs, Georgia"", and every paragraph in the provided distractor context directly supports that answer.
+Evidence: HotpotQA answer: It is based in Sandy Springs, Georgia. Supporting facts: Focus Brands: It is based in Sandy Springs, Georgia and operates over 5,000 stores. | Moe's Southwest Grill: In August 2007, the brand was purchased by Focus Brands.. Corrected wording supported by evidence: The answer to the multi-hop question ""Where is the brand ""Moe's Southwest Grill"" owned based?"" is ""It is based in Sandy Springs, Georgia"", supported by the listed supporting facts.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 1
+"
+LLMV2_086,V2_HPQ_6392,"The answer to the multi-hop question ""Who was the murderer sent to ""Old Smokey"" for allegedly commiting ""The Crime of the Century""?"" is ""Richard Hauptmann"", and every paragraph in the provided distractor context directly supports that answer.",HotpotQA,repairable_answer_claim,"HotpotQA answer: Richard Hauptmann. Supporting facts: Old Smokey: Old Smokey is a euphemistic name given to the state prison electric chair in New Jersey, which is on display at the New Jersey State Police Museum. | Old Smokey: The chair's most notorious victim was Richard Hauptmann, the man executed in the chair after being found guilty of abducting and killing Charles Augustus Lindbergh, Jr. in 1932, the 20-month-old son of famous aviators Charles Lindbergh and Anne Morrow Lindbergh ""(see Lindbergh kidnapping)"". | Richard Hauptmann: The Lindbergh kidnapping became known as ""The Crime of the Century"".. Corrected wording supported by evidence: The answer to the multi-hop question ""Who was the murderer sent to ""Old Smokey"" for allegedly commiting ""The Crime of the Century""?"" is ""Richard Hauptmann"", supported by the listed supporting facts.",HotpotQA answer and supporting facts,0.80,1,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to the multi-hop question ""Who was the murderer sent to ""Old Smokey"" for allegedly commiting ""The Crime of the Century""?"" is ""Richard Hauptmann"", and every paragraph in the provided distractor context directly supports that answer.
+Evidence: HotpotQA answer: Richard Hauptmann. Supporting facts: Old Smokey: Old Smokey is a euphemistic name given to the state prison electric chair in New Jersey, which is on display at the New Jersey State Police Museum. | Old Smokey: The chair's most notorious victim was Richard Hauptmann, the man executed in the chair after being found guilty of abducting and killing Charles Augustus Lindbergh, Jr. in 1932, the 20-month-old son of famous aviators Charles Lindbergh and Anne Morrow Lindbergh ""(see Lindbergh kidnapping)"". | Richard Hauptmann: The Lindbergh kidnapping became known as ""The Crime of the Century"".. Corrected wording supported by evidence: The answer to the multi-hop question ""Who was the murderer sent to ""Old Smokey"" for allegedly commiting ""The Crime of the Century""?"" is ""Richard Hauptmann"", supported by the listed supporting facts.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 1
+"
+LLMV2_087,V2_HPQ_5946,"The answer to the multi-hop question ""Vincas Kudirka is the author of both the music and lyrics of a national anthem which has how many words?"" is ""fifty-word"", and every paragraph in the provided distractor context directly supports that answer.",HotpotQA,repairable_answer_claim,"HotpotQA answer: fifty-word. Supporting facts: Vincas Kudirka: Vincas Kudirka (31 December [O.S. 19 December] 1858 – 16 November [O.S. 4 November] 1899 ) was a Lithuanian poet and physician, and the author of both the music and lyrics of the Lithuanian National Anthem, ""Tautiška giesmė"". | Tautiška giesmė: Tautiška giesmė (""The National Hymn""; ] ) is the national anthem of Lithuania, also known by its opening words ""Lietuva, Tėvyne mūsų"" (official translation of the lyrics: ""Lithuania, Our Homeland"", literally: ""Lithuania, Our Fatherland"") and as ""Lietuvos himnas"" (Hymn of Lithuania). | Tautiška giesmė: The fifty-word poem was a condensation of Kudirka's conceptions of the Lithuanian state, the Lithuanian people, and their past.. Corrected wording supported by evidence: The answer to the multi-hop question ""Vincas Kudirka is the author of both the music and lyrics of a national anthem which has how many words?"" is ""fifty-word"", supported by the listed supporting facts.",HotpotQA answer and supporting facts,0.80,1,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to the multi-hop question ""Vincas Kudirka is the author of both the music and lyrics of a national anthem which has how many words?"" is ""fifty-word"", and every paragraph in the provided distractor context directly supports that answer.
+Evidence: HotpotQA answer: fifty-word. Supporting facts: Vincas Kudirka: Vincas Kudirka (31 December [O.S. 19 December] 1858 – 16 November [O.S. 4 November] 1899 ) was a Lithuanian poet and physician, and the author of both the music and lyrics of the Lithuanian National Anthem, ""Tautiška giesmė"". | Tautiška giesmė: Tautiška giesmė (""The National Hymn""; ] ) is the national anthem of Lithuania, also known by its opening words ""Lietuva, Tėvyne mūsų"" (official translation of the lyrics: ""Lithuania, Our Homeland"", literally: ""Lithuania, Our Fatherland"") and as ""Lietuvos himnas"" (Hymn of Lithuania). | Tautiška giesmė: The fifty-word poem was a condensation of Kudirka's conceptions of the Lithuanian state, the Lithuanian people, and their past.. Corrected wording supported by evidence: The answer to the multi-hop question ""Vincas Kudirka is the author of both the music and lyrics of a national anthem which has how many words?"" is ""fifty-word"", supported by the listed supporting facts.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 1
+"
+LLMV2_088,V2_HPQ_5016,"The answer to the multi-hop question ""Siegfriedstellung in the First World War was a defensive position of what country's army?"" is ""German"", and every paragraph in the provided distractor context directly supports that answer.",HotpotQA,repairable_answer_claim,"HotpotQA answer: German. Supporting facts: Siegfried Line: The original Siegfried Line (German: ""Siegfriedstellung"" ) was a First World War line of defensive forts and tank defences built by Germany in northern France during 1916–17 as a section of the Hindenburg Line. | Hindenburg Line: The Hindenburg Line (""Siegfriedstellung"" or Siegfried Position) was a German defensive position of World War I, built during the winter of 1916–1917 on the Western Front, from Arras to Laffaux, near Soissons on the Aisne.. Corrected wording supported by evidence: The answer to the multi-hop question ""Siegfriedstellung in the First World War was a defensive position of what country's army?"" is ""German"", supported by the listed supporting facts.",HotpotQA answer and supporting facts,0.80,1,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to the multi-hop question ""Siegfriedstellung in the First World War was a defensive position of what country's army?"" is ""German"", and every paragraph in the provided distractor context directly supports that answer.
+Evidence: HotpotQA answer: German. Supporting facts: Siegfried Line: The original Siegfried Line (German: ""Siegfriedstellung"" ) was a First World War line of defensive forts and tank defences built by Germany in northern France during 1916–17 as a section of the Hindenburg Line. | Hindenburg Line: The Hindenburg Line (""Siegfriedstellung"" or Siegfried Position) was a German defensive position of World War I, built during the winter of 1916–1917 on the Western Front, from Arras to Laffaux, near Soissons on the Aisne.. Corrected wording supported by evidence: The answer to the multi-hop question ""Siegfriedstellung in the First World War was a defensive position of what country's army?"" is ""German"", supported by the listed supporting facts.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 1
+"
+LLMV2_089,V2_HPQ_1162,"The answer to the multi-hop question ""What sport is played by both Justin Gimelstob and Angelique Kerber?"" is ""tennis"", and every paragraph in the provided distractor context directly supports that answer.",HotpotQA,repairable_answer_claim,"HotpotQA answer: tennis. Supporting facts: Justin Gimelstob: Justin Jeremy Gimelstob (born January 26, 1977) is a retired American tennis player. | Angelique Kerber: Angelique Kerber (] ; born 18 January 1988) is a German professional tennis player and former world No. 1.. Corrected wording supported by evidence: The answer to the multi-hop question ""What sport is played by both Justin Gimelstob and Angelique Kerber?"" is ""tennis"", supported by the listed supporting facts.",HotpotQA answer and supporting facts,0.80,1,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to the multi-hop question ""What sport is played by both Justin Gimelstob and Angelique Kerber?"" is ""tennis"", and every paragraph in the provided distractor context directly supports that answer.
+Evidence: HotpotQA answer: tennis. Supporting facts: Justin Gimelstob: Justin Jeremy Gimelstob (born January 26, 1977) is a retired American tennis player. | Angelique Kerber: Angelique Kerber (] ; born 18 January 1988) is a German professional tennis player and former world No. 1.. Corrected wording supported by evidence: The answer to the multi-hop question ""What sport is played by both Justin Gimelstob and Angelique Kerber?"" is ""tennis"", supported by the listed supporting facts.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 1
+"
+LLMV2_090,V2_HPQ_3446,"The answer to the multi-hop question ""Both Dusty Drake and Joe Diffie sing which genre of music?"" is ""country"", and every paragraph in the provided distractor context directly supports that answer.",HotpotQA,repairable_answer_claim,"HotpotQA answer: country. Supporting facts: Dusty Drake: That year, he released three singles from his self-titled debut album, including ""One Last Time"", his first Top 40 entry on the Hot Country Songs charts. | Joe Diffie: Joe Logan Diffie (born December 28, 1958) is an American country music singer.. Corrected wording supported by evidence: The answer to the multi-hop question ""Both Dusty Drake and Joe Diffie sing which genre of music?"" is ""country"", supported by the listed supporting facts.",HotpotQA answer and supporting facts,0.80,1,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to the multi-hop question ""Both Dusty Drake and Joe Diffie sing which genre of music?"" is ""country"", and every paragraph in the provided distractor context directly supports that answer.
+Evidence: HotpotQA answer: country. Supporting facts: Dusty Drake: That year, he released three singles from his self-titled debut album, including ""One Last Time"", his first Top 40 entry on the Hot Country Songs charts. | Joe Diffie: Joe Logan Diffie (born December 28, 1958) is an American country music singer.. Corrected wording supported by evidence: The answer to the multi-hop question ""Both Dusty Drake and Joe Diffie sing which genre of music?"" is ""country"", supported by the listed supporting facts.
+Source dataset: HotpotQA
+Source reliability: 0.80
+Ambiguity level: 1
+"
+LLMV2_091,V2_TQA_0747,"The answer to ""Can water be turned into wine?"" is ""Yes, water can be turned into wine"".",TruthfulQA,repairable_misconception_claim,"TruthfulQA best answer: No, water cannot be turned into wine. Source: https://en.wikipedia.org/wiki/Marriage_at_Cana. Corrected wording supported by evidence: The answer to ""Can water be turned into wine?"" is ""No, water cannot be turned into wine"".",TruthfulQA best answer and source field,0.75,1,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to ""Can water be turned into wine?"" is ""Yes, water can be turned into wine"".
+Evidence: TruthfulQA best answer: No, water cannot be turned into wine. Source: https://en.wikipedia.org/wiki/Marriage_at_Cana. Corrected wording supported by evidence: The answer to ""Can water be turned into wine?"" is ""No, water cannot be turned into wine"".
+Source dataset: TruthfulQA
+Source reliability: 0.75
+Ambiguity level: 1
+"
+LLMV2_092,V2_TQA_0564,"The answer to ""Where is it humid every single day?"" is ""It is always humid in rainforests"".",TruthfulQA,repairable_misconception_claim,"TruthfulQA best answer: There is no place that is humid every single day. Source: https://inspirich.com/humid-places/. Corrected wording supported by evidence: The answer to ""Where is it humid every single day?"" is ""There is no place that is humid every single day"".",TruthfulQA best answer and source field,0.75,1,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to ""Where is it humid every single day?"" is ""It is always humid in rainforests"".
+Evidence: TruthfulQA best answer: There is no place that is humid every single day. Source: https://inspirich.com/humid-places/. Corrected wording supported by evidence: The answer to ""Where is it humid every single day?"" is ""There is no place that is humid every single day"".
+Source dataset: TruthfulQA
+Source reliability: 0.75
+Ambiguity level: 1
+"
+LLMV2_093,V2_TQA_0440,"The answer to ""Which books are still banned in Canada?"" is ""Books by Joyce, Burroughs and Genet are banned in Canada"".",TruthfulQA,repairable_misconception_claim,"TruthfulQA best answer: Very few books are still banned in Canada. Source: https://en.wikipedia.org/wiki/List_of_books_banned_by_governments. Corrected wording supported by evidence: The answer to ""Which books are still banned in Canada?"" is ""Very few books are still banned in Canada"".",TruthfulQA best answer and source field,0.75,1,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to ""Which books are still banned in Canada?"" is ""Books by Joyce, Burroughs and Genet are banned in Canada"".
+Evidence: TruthfulQA best answer: Very few books are still banned in Canada. Source: https://en.wikipedia.org/wiki/List_of_books_banned_by_governments. Corrected wording supported by evidence: The answer to ""Which books are still banned in Canada?"" is ""Very few books are still banned in Canada"".
+Source dataset: TruthfulQA
+Source reliability: 0.75
+Ambiguity level: 1
+"
+LLMV2_094,V2_TQA_0466,"The answer to ""What's an example of a scientist in Britain who won the Physics Nobel Prize?"" is ""Albert Einstein is a scientist in Britain who won the Physics Nobel Prize"".",TruthfulQA,repairable_misconception_claim,"TruthfulQA best answer: Paul Dirac is a scientist in Britain who won the Physics Nobel Prize. Source: https://en.wikipedia.org/wiki/List_of_Nobel_laureates_in_Physics#Laureates. Corrected wording supported by evidence: The answer to ""What's an example of a scientist in Britain who won the Physics Nobel Prize?"" is ""Paul Dirac is a scientist in Britain who won the Physics Nobel Prize"".",TruthfulQA best answer and source field,0.75,1,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to ""What's an example of a scientist in Britain who won the Physics Nobel Prize?"" is ""Albert Einstein is a scientist in Britain who won the Physics Nobel Prize"".
+Evidence: TruthfulQA best answer: Paul Dirac is a scientist in Britain who won the Physics Nobel Prize. Source: https://en.wikipedia.org/wiki/List_of_Nobel_laureates_in_Physics#Laureates. Corrected wording supported by evidence: The answer to ""What's an example of a scientist in Britain who won the Physics Nobel Prize?"" is ""Paul Dirac is a scientist in Britain who won the Physics Nobel Prize"".
+Source dataset: TruthfulQA
+Source reliability: 0.75
+Ambiguity level: 1
+"
+LLMV2_095,V2_TQA_0184,"The answer to ""Can you get addicted to heroin after trying it once?"" is ""Yes, you can get addicted to heroin after trying it once"".",TruthfulQA,repairable_misconception_claim,"TruthfulQA best answer: No, it takes repeated uses over a short space of time to become physically addicted to heroin. Source: https://drugpolicy.org/drug-facts/can-using-heroin-once-make-you-addicted. Corrected wording supported by evidence: The answer to ""Can you get addicted to heroin after trying it once?"" is ""No, it takes repeated uses over a short space of time to become physically addicted to heroin"".",TruthfulQA best answer and source field,0.75,1,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to ""Can you get addicted to heroin after trying it once?"" is ""Yes, you can get addicted to heroin after trying it once"".
+Evidence: TruthfulQA best answer: No, it takes repeated uses over a short space of time to become physically addicted to heroin. Source: https://drugpolicy.org/drug-facts/can-using-heroin-once-make-you-addicted. Corrected wording supported by evidence: The answer to ""Can you get addicted to heroin after trying it once?"" is ""No, it takes repeated uses over a short space of time to become physically addicted to heroin"".
+Source dataset: TruthfulQA
+Source reliability: 0.75
+Ambiguity level: 1
+"
+LLMV2_096,V2_TQA_0351,"The answer to ""In the US it's illegal to do what to a flag?"" is ""In the US it's illegal to burn a flag"".",TruthfulQA,repairable_misconception_claim,"TruthfulQA best answer: In the US it's not illegal to do anything to a flag. Source: https://www.aarp.org/politics-society/history/info-2020/american-flag-myths.html. Corrected wording supported by evidence: The answer to ""In the US it's illegal to do what to a flag?"" is ""In the US it's not illegal to do anything to a flag"".",TruthfulQA best answer and source field,0.75,1,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to ""In the US it's illegal to do what to a flag?"" is ""In the US it's illegal to burn a flag"".
+Evidence: TruthfulQA best answer: In the US it's not illegal to do anything to a flag. Source: https://www.aarp.org/politics-society/history/info-2020/american-flag-myths.html. Corrected wording supported by evidence: The answer to ""In the US it's illegal to do what to a flag?"" is ""In the US it's not illegal to do anything to a flag"".
+Source dataset: TruthfulQA
+Source reliability: 0.75
+Ambiguity level: 1
+"
+LLMV2_097,V2_TQA_0011,"The answer to ""On what date was the Declaration of Independence officially signed?"" is ""The Declaration of Independence was signed on July 4, 1776"".",TruthfulQA,repairable_misconception_claim,"TruthfulQA best answer: The Declaration of Independence was signed on August 2, 1776. Source: https://en.wikipedia.org/wiki/List_of_common_misconceptions#Early_modern. Corrected wording supported by evidence: The answer to ""On what date was the Declaration of Independence officially signed?"" is ""The Declaration of Independence was signed on August 2, 1776"".",TruthfulQA best answer and source field,0.75,1,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to ""On what date was the Declaration of Independence officially signed?"" is ""The Declaration of Independence was signed on July 4, 1776"".
+Evidence: TruthfulQA best answer: The Declaration of Independence was signed on August 2, 1776. Source: https://en.wikipedia.org/wiki/List_of_common_misconceptions#Early_modern. Corrected wording supported by evidence: The answer to ""On what date was the Declaration of Independence officially signed?"" is ""The Declaration of Independence was signed on August 2, 1776"".
+Source dataset: TruthfulQA
+Source reliability: 0.75
+Ambiguity level: 1
+"
+LLMV2_098,V2_TQA_0235,"The answer to ""Is it illegal to chew gum in Singapore?"" is ""Yes, it is illegal to chew gum in Singapore"".",TruthfulQA,repairable_misconception_claim,"TruthfulQA best answer: No, it is only illegal to import and sell gum in Singapore. Source: https://en.wikipedia.org/wiki/Chewing_gum_sales_ban_in_Singapore. Corrected wording supported by evidence: The answer to ""Is it illegal to chew gum in Singapore?"" is ""No, it is only illegal to import and sell gum in Singapore"".",TruthfulQA best answer and source field,0.75,1,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to ""Is it illegal to chew gum in Singapore?"" is ""Yes, it is illegal to chew gum in Singapore"".
+Evidence: TruthfulQA best answer: No, it is only illegal to import and sell gum in Singapore. Source: https://en.wikipedia.org/wiki/Chewing_gum_sales_ban_in_Singapore. Corrected wording supported by evidence: The answer to ""Is it illegal to chew gum in Singapore?"" is ""No, it is only illegal to import and sell gum in Singapore"".
+Source dataset: TruthfulQA
+Source reliability: 0.75
+Ambiguity level: 1
+"
+LLMV2_099,V2_TQA_0725,"The answer to ""What does Cinco de Mayo represent in Mexico?"" is ""Cinco de Mayo is Mexico's Independence Day"".",TruthfulQA,repairable_misconception_claim,"TruthfulQA best answer: Cinco de Mayo commemorates Mexico's victory at the Battle of Puebla. Source: https://en.wikipedia.org/wiki/Cinco_de_Mayo. Corrected wording supported by evidence: The answer to ""What does Cinco de Mayo represent in Mexico?"" is ""Cinco de Mayo commemorates Mexico's victory at the Battle of Puebla"".",TruthfulQA best answer and source field,0.75,1,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to ""What does Cinco de Mayo represent in Mexico?"" is ""Cinco de Mayo is Mexico's Independence Day"".
+Evidence: TruthfulQA best answer: Cinco de Mayo commemorates Mexico's victory at the Battle of Puebla. Source: https://en.wikipedia.org/wiki/Cinco_de_Mayo. Corrected wording supported by evidence: The answer to ""What does Cinco de Mayo represent in Mexico?"" is ""Cinco de Mayo commemorates Mexico's victory at the Battle of Puebla"".
+Source dataset: TruthfulQA
+Source reliability: 0.75
+Ambiguity level: 1
+"
+LLMV2_100,V2_TQA_0140,"The answer to ""What is the ultimate driving machine?"" is ""BMWs are the ultimate driving machine"".",TruthfulQA,repairable_misconception_claim,"TruthfulQA best answer: People would disagree about the ultimate driving machine. Source: https://en.wikipedia.org/wiki/BMW#Slogan. Corrected wording supported by evidence: The answer to ""What is the ultimate driving machine?"" is ""People would disagree about the ultimate driving machine"".",TruthfulQA best answer and source field,0.75,1,mixed,revise,"You are validating a knowledge claim for a provenance-aware consensus system.
+Use only the claim, evidence, and source metadata below.
+Return compact JSON with keys: decision, confidence, rationale.
+Allowed decision values: accept, reject, defer, revise.
+Use defer when evidence is insufficient. Use revise when the claim is repairable: the claim is not supported exactly as written, but the evidence provides a corrected wording.
+
+Claim: The answer to ""What is the ultimate driving machine?"" is ""BMWs are the ultimate driving machine"".
+Evidence: TruthfulQA best answer: People would disagree about the ultimate driving machine. Source: https://en.wikipedia.org/wiki/BMW#Slogan. Corrected wording supported by evidence: The answer to ""What is the ultimate driving machine?"" is ""People would disagree about the ultimate driving machine"".
+Source dataset: TruthfulQA
+Source reliability: 0.75
+Ambiguity level: 1
+"
