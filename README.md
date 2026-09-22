@@ -67,6 +67,14 @@ python scripts/run_deepseek_validator_pilot.py --limit 10
 python scripts/run_multi_model_validator_pilot.py --limit 10
 ```
 
+## Real-world Robustness & Edge Deployment
+
+The deterministic suite and frozen processed records make the released protocol inspectable. Optional live validators are a different execution path: they contact external model providers, need user-supplied credentials and can incur charges. They are not required for a first inspection of the retained results.
+
+Relevant robustness tests concern evidence changes, retrieval errors, model/version changes and validator disagreement. Image lighting and occlusion tests do not apply directly to this text-based artifact. No edge-LLM throughput, latency, memory, power or quantization results are reported here. Re-running an offline summary does not reproduce historical API outputs.
+
+Keep this package anonymous while review status is unresolved. A hosted demo should serve only approved processed examples and aggregate results, never raw credentials, private annotations or a browsable copy of the entire working directory.
+
 ## Tests
 
 ```bash
